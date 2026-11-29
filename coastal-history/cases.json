@@ -1445,6 +1445,783 @@
           }
         ]
       }
+    },
+    {
+      "id": "EP_AUDIT_20011209_NE",
+      "winter": "2001–02",
+      "winterEnd": 2002,
+      "start": "2001-12-08",
+      "end": "2001-12-09",
+      "title": "Dec 8–9, 2001 Southern New England Snowstorm",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS storm reports record 6–9 inches in interior Massachusetts and lower totals near the coast.",
+      "notes": "The December 8 inland segment follows a frontal low from the southern Plains through the Ohio Valley and West Virginia. WPC analyses at 00Z and 06Z December 9 show multiple lows along the front. The exact center handoff is unresolved, so the atlas draws a gap before the offshore segment.",
+      "sources": [
+        {
+          "label": "NWS southern New England snow report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=5274589"
+        },
+        {
+          "label": "NWS inland-to-coastal evolution report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=5276028"
+        },
+        {
+          "label": "NWS Tennessee-to-Maine evolution report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=5275238"
+        },
+        {
+          "label": "WPC December 9 00Z transition chart",
+          "url": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001120900z.gif"
+        },
+        {
+          "label": "Chen et al. ERA5 track 12092001-06-72-43",
+          "url": "https://raw.githubusercontent.com/mann-research/KC-PNAS/c18aa47929a2e76c33304794208103e876d3cef1/noreasters/2001_tracks_final.csv"
+        },
+        {
+          "label": "NOAA NCEI 2001 Storm Events annual file",
+          "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2001_c20260323.csv.gz"
+        }
+      ],
+      "track": {
+        "method": "Six-hour final ERA5 mean sea-level pressure minima on a 0.25° grid. The inland fixes were selected with WPC analysis comparisons. The December 9–10 offshore segment matches the published Chen et al. track and was read back from final ERA5 pressure fields. WPC links show independent surface analyses.",
+        "positionResolutionDegrees": 0.25,
+        "sourceUrl": "https://raw.githubusercontent.com/mann-research/KC-PNAS/c18aa47929a2e76c33304794208103e876d3cef1/noreasters/2001_tracks_final.csv",
+        "sourceSha256": "2e89c3d7657a8f2252662911971cbf86bd5d686a95c6b2af29438e7c34a68f8b",
+        "points": [
+          {
+            "validUtc": "2001-12-08T00:00:00Z",
+            "lat": 35.5,
+            "lon": -95.0,
+            "hpa": 1010.9,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001120800z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "14895d2a8afec7fd3d9ffc1ef67ade65e61ce9f652dcb4756573f1ffcbfccbcf",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893544.0.0"
+          },
+          {
+            "validUtc": "2001-12-08T06:00:00Z",
+            "lat": 36.75,
+            "lon": -89.25,
+            "hpa": 1010.8,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001120806z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "f8474ebe9d6023a0adcbcdcba54b5a89feaf5558295250092c89df8c87506ff6",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893550.0.0"
+          },
+          {
+            "validUtc": "2001-12-08T12:00:00Z",
+            "lat": 37.0,
+            "lon": -86.25,
+            "hpa": 1010.8,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001120812z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "feb0aef7fe38c709506a1d8c5434c94eea4d99ff558083ced6854c90d85a0ae1",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893556.0.0"
+          },
+          {
+            "validUtc": "2001-12-08T18:00:00Z",
+            "lat": 38.5,
+            "lon": -81.5,
+            "hpa": 1009.8,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001120818z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "89a08226180efbefc5cf7add772e584fdbddb3b87916edf1282f0fc4a6d6aa8b",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893562.0.0"
+          },
+          {
+            "validUtc": "2001-12-09T06:00:00Z",
+            "lat": 39.25,
+            "lon": -72.0,
+            "hpa": 1008.0,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001120906z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "e5ab53f5d54091a9850cbaa6749085372f2f0ff51de72a4444ef26e78a26ae53",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893574.0.0",
+            "breakBefore": true
+          },
+          {
+            "validUtc": "2001-12-09T12:00:00Z",
+            "lat": 39.75,
+            "lon": -67.5,
+            "hpa": 1004.2,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001120912z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "3e4c9bdd01d7f8d614831d6e446901445c4865c462e39506d068f3c31347bfb4",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893580.0.0"
+          },
+          {
+            "validUtc": "2001-12-09T18:00:00Z",
+            "lat": 40.5,
+            "lon": -63.0,
+            "hpa": 999.9,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001120918z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "47fa2a6218c8dafe521a21fc39587f67ce8652dd43a5094046b2463e2fb1004e",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893586.0.0"
+          },
+          {
+            "validUtc": "2001-12-10T00:00:00Z",
+            "lat": 41.5,
+            "lon": -59.0,
+            "hpa": 994.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893592.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "5661de289b8c2687fd354e1091200eb45ca0dc2780eb4eac3b5218592e59c235"
+          },
+          {
+            "validUtc": "2001-12-10T06:00:00Z",
+            "lat": 41.75,
+            "lon": -55.25,
+            "hpa": 986.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893598.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "d6b4eb7d34b7b9f529b6e33abee685da1db0e7e331a139c14988bea498260db2"
+          },
+          {
+            "validUtc": "2001-12-10T12:00:00Z",
+            "lat": 41.25,
+            "lon": -51.75,
+            "hpa": 979.8,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893604.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "4769f78640d12c0c7ae2ca632178e4ee6ec0372022ff56e9b31edc0ec5cc2050"
+          }
+        ],
+        "coverage": "Inland fixes span Dec 8 00–18Z. Atlantic fixes span Dec 9 06Z to Dec 10 12Z. The intervening center handoff is unresolved."
+      }
+    },
+    {
+      "id": "EP_B36D_20011218",
+      "winter": "2001–02",
+      "winterEnd": 2002,
+      "start": "2001-12-17",
+      "end": "2001-12-18",
+      "title": "Dec 17–18, 2001 Downeast Maine Snowstorm",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS attributed 5–8 inches in coastal Washington County, Maine, to an intensifying low south of the Gulf of Maine.",
+      "notes": "The analyzed main center moved from the lower Mississippi Valley through the Ohio Valley and Pennsylvania to waters near Long Island and south of the Gulf of Maine. Other lows on the December 18 analyses and the separate December 20 event are outside this path.",
+      "sources": [
+        {
+          "label": "NWS Downeast Maine snow report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=5274573"
+        },
+        {
+          "label": "NWS Mississippi Valley-to-Long Island evolution report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=5275296"
+        },
+        {
+          "label": "Chen et al. ERA5 track 12172001-06-3-57",
+          "url": "https://raw.githubusercontent.com/mann-research/KC-PNAS/c18aa47929a2e76c33304794208103e876d3cef1/noreasters/2001_tracks_final.csv"
+        },
+        {
+          "label": "NOAA NCEI 2001 Storm Events annual file",
+          "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2001_c20260323.csv.gz"
+        }
+      ],
+      "track": {
+        "method": "Six-hour final ERA5 mean sea-level pressure minima on a 0.25° grid reviewed against archived WPC analyses. The expanded pressure grid resolves the lower Mississippi Valley center and the western tracking-domain boundary. Later fixes agree with the published Chen et al. track.",
+        "positionResolutionDegrees": 0.25,
+        "sourceUrl": "https://raw.githubusercontent.com/mann-research/KC-PNAS/c18aa47929a2e76c33304794208103e876d3cef1/noreasters/2001_tracks_final.csv",
+        "sourceSha256": "2e89c3d7657a8f2252662911971cbf86bd5d686a95c6b2af29438e7c34a68f8b",
+        "points": [
+          {
+            "validUtc": "2001-12-17T06:00:00Z",
+            "lat": 33.75,
+            "lon": -92.0,
+            "hpa": 1005.5,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001121706z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "b12c99aa343494f9fc7784fef65f9d21f0370dc8721c13b87bcdeca46cdeaa1e",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893766.0.0"
+          },
+          {
+            "validUtc": "2001-12-17T12:00:00Z",
+            "lat": 36.0,
+            "lon": -90.25,
+            "hpa": 1004.7,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001121712z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "9a99203c60fe687cb441d1139227558d08dc03d37aa167695bfb0d729a76d11c",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893772.0.0"
+          },
+          {
+            "validUtc": "2001-12-17T18:00:00Z",
+            "lat": 39.0,
+            "lon": -85.0,
+            "hpa": 1002.1,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001121718z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "038dfc39af2d9089bdf4251c77606bf73a148c05d648b8fd6ef6c0cbf613ea53",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893778.0.0"
+          },
+          {
+            "validUtc": "2001-12-18T00:00:00Z",
+            "lat": 40.0,
+            "lon": -81.75,
+            "hpa": 998.1,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001121800z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "fa93dff4adcf8de33fc266fc7afb1fddd1b7524815269e9d9f5f17544e57c3dd",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893784.0.0"
+          },
+          {
+            "validUtc": "2001-12-18T06:00:00Z",
+            "lat": 40.75,
+            "lon": -77.0,
+            "hpa": 993.4,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001121806z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "b8552e82baa42ca0133a6a11f511d3ecf1c5788e124b61c9700127325b9ab03e",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893790.0.0"
+          },
+          {
+            "validUtc": "2001-12-18T12:00:00Z",
+            "lat": 40.5,
+            "lon": -73.5,
+            "hpa": 988.7,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001121812z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "1e8008df6746dbcea5733a4857e46c810aaea8d67a422f7e4bb9b93cdcf69328",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893796.0.0"
+          },
+          {
+            "validUtc": "2001-12-18T18:00:00Z",
+            "lat": 41.5,
+            "lon": -67.75,
+            "hpa": 977.7,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001121818z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "4d6ea7c36fd8b06cba3876337aba959eabebcb8de6a40aed7be71e7c43c5d54b",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893802.0.0"
+          },
+          {
+            "validUtc": "2001-12-19T00:00:00Z",
+            "lat": 43.25,
+            "lon": -63.75,
+            "hpa": 970.8,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001121900z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "4e59a3befef82697c69341984a3b3c6587c4034308bb00ebacf6c56e7aea5ff8",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893808.0.0"
+          },
+          {
+            "validUtc": "2001-12-19T06:00:00Z",
+            "lat": 45.5,
+            "lon": -59.5,
+            "hpa": 966.2,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001121906z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "5f6d8a408e33f2e45a998cd7581b6a5839ffa3d249cec191c2197c8f7d34ff75",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893814.0.0"
+          },
+          {
+            "validUtc": "2001-12-19T12:00:00Z",
+            "lat": 47.25,
+            "lon": -58.75,
+            "hpa": 968.2,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2001/sfc2001121912z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "49c117a74c8ebadca729c854b0d16b3ae19b9c84d3b023fb27a54754d658ff42",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/893820.0.0"
+          }
+        ],
+        "coverage": "Main-center fixes extend from Dec 17 06Z in Arkansas to Dec 19 12Z near Newfoundland. The Dec 17 00Z WPC chart was unavailable in the archive."
+      }
+    },
+    {
+      "id": "EP_B36D_20020103",
+      "winter": "2001–02",
+      "winterEnd": 2002,
+      "start": "2002-01-02",
+      "end": "2002-01-04",
+      "title": "Jan 2–4, 2002 Carolinas Coastal Winter Storm",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS reported 5–12.5 inches in northeastern North Carolina, with numerous vehicle accidents and school closures.",
+      "notes": "NOAA’s Marine Prediction Center traced the frontal wave to the Gulf of Mexico on Jan 1. ERA5 has two minima as the system emerges into the Atlantic early Jan 3, so the map leaves a gap between the Gulf and coastal fixes. The offshore fixes from Jan 3 06Z follow the published ERA5 track. WPC and MPC analyses show a separate center closer to the coast by Jan 4.",
+      "sources": [
+        {
+          "label": "NOAA Storm Events report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=5279292"
+        },
+        {
+          "label": "NOAA Marine Prediction Center ocean storm review",
+          "url": "https://www.vos.noaa.gov/MWL/fall_02/NATLJan.pdf#page=1"
+        },
+        {
+          "label": "South Carolina State Climatology Office storm analysis",
+          "url": "https://www.dnr.sc.gov/climate/sco/Publications/storm_reports/OFR-Winter-Storm-of-January-2-3-2002.pdf"
+        },
+        {
+          "label": "NWS technical analysis",
+          "url": "https://www.weather.gov/media/erh/ta/ta2005-02.pdf"
+        },
+        {
+          "label": "Chen et al. published ERA5 track, 01032002-06-53-65",
+          "url": "https://github.com/mann-research/KC-PNAS/blob/c18aa47929a2e76c33304794208103e876d3cef1/noreasters/2001_tracks_final.csv"
+        }
+      ],
+      "track": {
+        "method": "Final ERA5 0.25° sea-level pressure minima, reviewed against WPC surface charts and the state storm analysis. The January 3 06Z and later plotted positions agree with the Chen et al. track.",
+        "positionResolutionDegrees": 0.25,
+        "sourceUrl": "https://github.com/mann-research/KC-PNAS/blob/c18aa47929a2e76c33304794208103e876d3cef1/noreasters/2001_tracks_final.csv",
+        "coverage": "Verified fixes from the Gulf of Mexico on Jan 1 through the western Atlantic. The gap marks two competing centers during the turn toward the Carolinas.",
+        "points": [
+          {
+            "validUtc": "2002-01-01T12:00:00Z",
+            "lat": 26,
+            "lon": -92,
+            "hpa": 1013.8,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010112z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894132.0.0",
+            "dataSha256": "54c58697f60677c460814a722cbff9dc1a6a7a28c4f28693ebc2fd1c839f60b2"
+          },
+          {
+            "validUtc": "2002-01-01T18:00:00Z",
+            "lat": 26.5,
+            "lon": -91,
+            "hpa": 1013.5,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010118z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894138.0.0",
+            "dataSha256": "3a02504a518a53af5aab074e9c59c967fd91dacdc2e8586ccc5ca1da22fb6ffe"
+          },
+          {
+            "validUtc": "2002-01-02T00:00:00Z",
+            "lat": 26.75,
+            "lon": -89.5,
+            "hpa": 1011.5,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010200z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "223e023690536d9538eb7ae3d029ac5c5c72184da51a2e8f022f9e842247444f",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894144.0.0"
+          },
+          {
+            "validUtc": "2002-01-02T06:00:00Z",
+            "lat": 27,
+            "lon": -87,
+            "hpa": 1011.6,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010206z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "6f8ad955a03c2fa4a231f7aa3695ed61ff931a755b5aac610f4b365638aee949",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894150.0.0"
+          },
+          {
+            "validUtc": "2002-01-02T12:00:00Z",
+            "lat": 27.25,
+            "lon": -85.5,
+            "hpa": 1010.2,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010212z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "39fac1aadcea593e8c11b0cdba24000899bd75ad2db93d07bfdb0b9c530b7504",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894156.0.0"
+          },
+          {
+            "validUtc": "2002-01-02T18:00:00Z",
+            "lat": 27.75,
+            "lon": -84,
+            "hpa": 1010.7,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010218z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "cab5fd5252790359a425c644d0f3bc97b9bf280fb11b1a291a012b1a6469ef80",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894162.0.0"
+          },
+          {
+            "validUtc": "2002-01-03T00:00:00Z",
+            "lat": 31.5,
+            "lon": -79.5,
+            "hpa": 1011.7,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010300z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "bf82d61c9ce4a88a6ddacb6dd8ee9d07d6a6cee301f8c8068bdc9f8d608c263b",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894168.0.0",
+            "breakBefore": true
+          },
+          {
+            "validUtc": "2002-01-03T06:00:00Z",
+            "lat": 33.75,
+            "lon": -76.75,
+            "hpa": 1007.5,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010306z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "4ac2488d96395a7f2e39ebcf6fe0cb5d9d593bb9d9cfa105dcb531c529110a24",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894174.0.0"
+          },
+          {
+            "validUtc": "2002-01-03T12:00:00Z",
+            "lat": 33,
+            "lon": -74.5,
+            "hpa": 1003.4,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010312z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "246eca0243fdf9a3e967ae0ad8e76beeeba10317e0fb342cce5d56c605c758b3",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894180.0.0"
+          },
+          {
+            "validUtc": "2002-01-03T18:00:00Z",
+            "lat": 35.5,
+            "lon": -70.75,
+            "hpa": 998.1,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010318z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "56a4ce5f6e149e4e60674cdb133c45993999dfc69b9d450e436efb69639e690c",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894186.0.0"
+          },
+          {
+            "validUtc": "2002-01-04T00:00:00Z",
+            "lat": 37.75,
+            "lon": -65,
+            "hpa": 995.8,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010400z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "c85822a57839fb6acf801f4e8835091215f8b4b0a6445a4ca80dfac92763a886",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894192.0.0"
+          },
+          {
+            "validUtc": "2002-01-04T06:00:00Z",
+            "lat": 40,
+            "lon": -57.75,
+            "hpa": 988.9,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010406z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "5e008d6c44afd997e075556061cccb2341c8a8a6bc63b134dd5dd878a23ec07d",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894198.0.0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_B36D_20020106",
+      "winter": "2001–02",
+      "winterEnd": 2002,
+      "start": "2002-01-06",
+      "end": "2002-01-07",
+      "title": "Jan 6–7, 2002 Mid-Atlantic Coastal Snowstorm",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NOAA records heavy wet snow in New York and a partial Route 6 closure. Many Pennsylvania locations reported 7–15 inches.",
+      "notes": "WPC charts depict a Gulf and Southeast precursor and two simultaneous surface lows over the Carolinas at 18Z Jan 6. The Gulf and inland fixes are shown separately. The coastal sequence follows the eastward-developing minimum that deepened toward New Jersey and New England.",
+      "sources": [
+        {
+          "label": "NOAA Storm Events report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=5277214"
+        },
+        {
+          "label": "NWS authors’ synoptic case study",
+          "url": "https://doi.org/10.1175/WAF-823.1"
+        },
+        {
+          "label": "Chen et al. published ERA5 track, 01062002-00-0-82",
+          "url": "https://github.com/mann-research/KC-PNAS/blob/c18aa47929a2e76c33304794208103e876d3cef1/noreasters/2001_tracks_final.csv"
+        }
+      ],
+      "track": {
+        "method": "Final ERA5 0.25° sea-level pressure minima, reviewed against WPC surface charts. The coastal branch agrees with the Chen et al. track.",
+        "positionResolutionDegrees": 0.25,
+        "sourceUrl": "https://github.com/mann-research/KC-PNAS/blob/c18aa47929a2e76c33304794208103e876d3cef1/noreasters/2001_tracks_final.csv",
+        "coverage": "Gulf and inland fixes are shown separately from the coastal branch. The two centers coexisted over the Carolinas on Jan 6.",
+        "points": [
+          {
+            "validUtc": "2002-01-06T18:00:00Z",
+            "lat": 35,
+            "lon": -78,
+            "hpa": 1000.5,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010618z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "a98bc8061c9c4fb95e56cb0d166f3eee18c8ee3df6f1045c281ee25b1daf0592",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894258.0.0"
+          },
+          {
+            "validUtc": "2002-01-07T00:00:00Z",
+            "lat": 39.25,
+            "lon": -74.5,
+            "hpa": 992.8,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010700z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "71527e7816a30186c984d2bd674098a297f4070350915701ccba46ffbcd0d95c",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894264.0.0"
+          },
+          {
+            "validUtc": "2002-01-07T06:00:00Z",
+            "lat": 41.25,
+            "lon": -72,
+            "hpa": 989.4,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010706z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "2975a064f6e973fba2a2857b651df8103838ebe5442e33587992e81704dada35",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894270.0.0"
+          },
+          {
+            "validUtc": "2002-01-07T12:00:00Z",
+            "lat": 44.25,
+            "lon": -65.25,
+            "hpa": 990.6,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010712z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "b8f99f288beb9e410e1436c5f5fde9d52d8a24744e6e877f1d8e1b3c9313db00",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894276.0.0"
+          },
+          {
+            "validUtc": "2002-01-07T18:00:00Z",
+            "lat": 47.25,
+            "lon": -58.5,
+            "hpa": 986.8,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010718z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "7a7a15ccbbc936b4715527b3610c13d38a3aa09805a2f9bf9d8740cc83d70cf7",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894282.0.0"
+          }
+        ],
+        "parent": {
+          "points": [
+            {
+              "validUtc": "2002-01-06T00:00:00Z",
+              "lat": 29.25,
+              "lon": -91.5,
+              "hpa": 1007.9,
+              "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010600z.gif",
+              "sourceLabel": "WPC comparison chart",
+              "dataSha256": "42cfede7b1f08dea2c49edb578282c0e6ef60d7b911ceb80e727ac2012939e08",
+              "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894240.0.0"
+            },
+            {
+              "validUtc": "2002-01-06T06:00:00Z",
+              "lat": 30.5,
+              "lon": -87.75,
+              "hpa": 1003.8,
+              "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010606z.gif",
+              "sourceLabel": "WPC comparison chart",
+              "dataSha256": "91b5aa9f8f667fdb2e80e65350dfb71c4186e7e054582d05c6edf0b26e42004a",
+              "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894246.0.0"
+            },
+            {
+              "validUtc": "2002-01-06T12:00:00Z",
+              "lat": 34.25,
+              "lon": -84.75,
+              "hpa": 1003.5,
+              "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010612z.gif",
+              "sourceLabel": "WPC comparison chart",
+              "dataSha256": "50b1fb6a7a9065851b8278cc19eaf289b2b8740507483e6cffa41415150b592b",
+              "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894252.0.0"
+            },
+            {
+              "validUtc": "2002-01-06T18:00:00Z",
+              "lat": 35,
+              "lon": -80,
+              "hpa": 1000.7,
+              "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002010618z.gif",
+              "sourceLabel": "WPC comparison chart",
+              "dataSha256": "a98bc8061c9c4fb95e56cb0d166f3eee18c8ee3df6f1045c281ee25b1daf0592",
+              "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894258.0.0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_B36D_20020113",
+      "winter": "2001–02",
+      "winterEnd": 2002,
+      "start": "2002-01-12",
+      "end": "2002-01-14",
+      "title": "Jan 12–14, 2002 Gulf of Maine Nor’easter",
+      "classification": "noreaster",
+      "hazards": [
+        "snow",
+        "wind"
+      ],
+      "impact": "NWS reported 12 to 20 inches of snow in east-central Maine, with higher local totals. Strong winds and wet snow brought down trees and power lines, leaving tens of thousands without power.",
+      "notes": "NOAA’s Marine Prediction Center traced the storm to the Carolina coast at 00Z Jan 13 and analyzed 954 hPa at 00Z Jan 14. ERA5 shows 957.4 hPa at that time. NWS reported coastal organization on Jan 12. Earlier candidates and the inland Great Lakes low are excluded because their continuity with the coastal center is uncertain.",
+      "sources": [
+        {
+          "label": "NOAA Mariners Weather Log and MPC charts",
+          "url": "https://www.vos.noaa.gov/MWL/fall_02/NATLJan.pdf#page=7"
+        },
+        {
+          "label": "NOAA Storm Data, January 2002",
+          "url": "https://www.weather.gov/media/pub/pdf/sdata/012002.pdf#page=57"
+        }
+      ],
+      "track": {
+        "method": "Six-hour positions and pressures are selected minima in the final 0.25° ERA5 mean sea-level pressure field. WPC surface analyses and NOAA event accounts support the coastal track selection.",
+        "positionResolutionDegrees": 0.25,
+        "sourceUrl": "https://www.vos.noaa.gov/MWL/fall_02/NATLJan.pdf#page=7",
+        "coverage": "Coastal center from the Carolinas at 00Z Jan 13 through the Gulf of Maine and across the Canadian Maritimes. The final offshore fix uses ERA5 because the WPC chart clips the center.",
+        "points": [
+          {
+            "validUtc": "2002-01-13T00:00:00Z",
+            "lat": 33.5,
+            "lon": -78.75,
+            "hpa": 1009.3,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002011300z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "65cf1c1782114044d17326a8fa78fb5390a01f358de54d0152a1f4995db7ba89",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894408.0.0"
+          },
+          {
+            "validUtc": "2002-01-13T06:00:00Z",
+            "lat": 35.75,
+            "lon": -75,
+            "hpa": 1001.4,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002011306z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "f6ebf25390ed07d8c0b3d861fa4f27dfc7ed7cee7e3026d9418c67693818dd79",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894414.0.0"
+          },
+          {
+            "validUtc": "2002-01-13T12:00:00Z",
+            "lat": 39,
+            "lon": -71,
+            "hpa": 986.2,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002011312z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "92484976946d7605e4487df49490ccfd8615a69d76a9d2bef1e08a9ff24fd21b",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894420.0.0"
+          },
+          {
+            "validUtc": "2002-01-13T18:00:00Z",
+            "lat": 42.25,
+            "lon": -69,
+            "hpa": 965.5,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002011318z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "82d165ec4fb002d7456776fcf8823d95856f7851fe8e54a287167535246cbedb",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894426.0.0"
+          },
+          {
+            "validUtc": "2002-01-14T00:00:00Z",
+            "lat": 44,
+            "lon": -65.75,
+            "hpa": 957.4,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002011400z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "bb0066577bc018459552e990b22933fe89bda706b508ab7415bcd56e8b382b6b",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894432.0.0"
+          },
+          {
+            "validUtc": "2002-01-14T06:00:00Z",
+            "lat": 46,
+            "lon": -62.5,
+            "hpa": 959.5,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002011406z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "67c6bd5d291436d74ebe751adf8c2c87c47c44fe8047dd6e301bdba82bfc5014",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894438.0.0"
+          },
+          {
+            "validUtc": "2002-01-14T12:00:00Z",
+            "lat": 47.25,
+            "lon": -58.75,
+            "hpa": 965.8,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002011412z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "2adba137beef4479de08ddb608983adec43b067536ffbd71af01dd80e0aea8ff",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894444.0.0"
+          },
+          {
+            "validUtc": "2002-01-14T18:00:00Z",
+            "lat": 48.5,
+            "lon": -54.25,
+            "hpa": 970.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/894450.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "389db75911d43c4ab0da6d60e049afe411e00e9d9ef3cf1cb9d57743959df4db"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_B36D_20020321",
+      "winter": "2001–02",
+      "winterEnd": 2002,
+      "start": "2002-03-20",
+      "end": "2002-03-21",
+      "title": "Mar 20–21, 2002 Gulf of Maine Snowstorm",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS reported 8 to 12 inches of snow across Downeast Maine, with localized totals of up to 15 inches in eastern Washington County.",
+      "notes": "The earliest resolved coastal center is near Chesapeake Bay at 18Z Mar 20, with contemporaneous lows farther inland. The coastal branch then passes south of Long Island and through the Gulf of Maine. An outage left the WPC chart nominally valid 00Z Mar 21 based on 21Z data. The plotted fix at 00Z uses the valid-time ERA5 field.",
+      "sources": [
+        {
+          "label": "NOAA Storm Data, March 2002",
+          "url": "https://www.weather.gov/media/pub/pdf/sdata/032002.pdf#page=83"
+        },
+        {
+          "label": "WPC surface analysis, Mar 20 at 18Z",
+          "url": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002032018z.gif"
+        }
+      ],
+      "track": {
+        "method": "Six-hour positions and pressures are selected minima in the final 0.25° ERA5 mean sea-level pressure field. WPC surface analyses and NOAA event accounts support the coastal track selection.",
+        "positionResolutionDegrees": 0.25,
+        "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002032018z.gif",
+        "coverage": "Chesapeake Bay to south of Nova Scotia. The connection to earlier inland lows remains unresolved.",
+        "points": [
+          {
+            "validUtc": "2002-03-20T18:00:00Z",
+            "lat": 39,
+            "lon": -76,
+            "hpa": 1013.3,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002032018z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "bb28d2b6d55b55ec393f80b5c5afd13624e50fc379573b283314a3d1941df522",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896010.0.0"
+          },
+          {
+            "validUtc": "2002-03-21T00:00:00Z",
+            "lat": 40.5,
+            "lon": -72.25,
+            "hpa": 1006.5,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002032100z.gif",
+            "sourceLabel": "WPC chart based on 21Z data",
+            "dataSha256": "9cb7c68a17a6209988a60dc3cdcccaf6de2b001f390127a6df91ae0a7e01b792",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896016.0.0"
+          },
+          {
+            "validUtc": "2002-03-21T06:00:00Z",
+            "lat": 42,
+            "lon": -69,
+            "hpa": 1000.1,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002032106z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "7aa2e43e8fc8a318881042bab2f342d4d39c3ad7b09b3f84528b4ace73ffc626",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896022.0.0"
+          },
+          {
+            "validUtc": "2002-03-21T12:00:00Z",
+            "lat": 43.25,
+            "lon": -66,
+            "hpa": 996.6,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002032112z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "652b8bcbedd691e3060efbba16541c22049aa4189836736d2ef05d5b5f868603",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896028.0.0"
+          },
+          {
+            "validUtc": "2002-03-21T18:00:00Z",
+            "lat": 44,
+            "lon": -63,
+            "hpa": 995.3,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/2002/sfc2002032118z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "b7a25d1910d30df16550c8228312d73d7c28acbf45661dbeddc30e7d864878e0",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896034.0.0"
+          }
+        ]
+      }
     }
   ]
 }

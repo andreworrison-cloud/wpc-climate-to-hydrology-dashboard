@@ -197,17 +197,17 @@ function showMode() {
   $("map-message").textContent = "No mapped cases match these filters.";
   readActive();
 }
-function selectCase(storm, fix = null) {
+function selectCase(storm, fix = null, updateAddress = true) {
   selected = storm;
   caseControl.value = storm?.id ?? "";
   full = false;
   active = storm ? fix ?? minIndex(storm) : 0;
   const target = storm ? "#case="+encodeURIComponent(storm.id) : location.pathname+location.search;
-  history.replaceState(null,"",target);
+  if (updateAddress) history.replaceState(null,"",target);
   drawCaseDetails();
   showMode();
 }
-function filter(id = selected?.id) {
+function filter(id = selected?.id, updateAddress = true) {
   shown = cases.filter(storm=>
     (classControl.value==="all" || storm.classification===classControl.value) &&
     (winterControl.value==="all" || String(storm.winterEnd)===winterControl.value));
@@ -215,7 +215,7 @@ function filter(id = selected?.id) {
   const options = shown.map(storm=>new Option(`${days.format(new Date(storm.start))} · ${storm.title}`,storm.id));
   caseControl.replaceChildren(...(options.length ? options : [new Option("No matching cases","")]));
   caseControl.disabled = !shown.length;
-  selectCase(shown.find(storm=>storm.id===id) ?? shown[0] ?? null);
+  selectCase(shown.find(storm=>storm.id===id) ?? shown[0] ?? null,null,updateAddress);
 }
 function linkedId() {
   return new URLSearchParams(location.hash.slice(1)).get("case");
@@ -245,6 +245,7 @@ chart.addEventListener("pointerup",event=>{
   chooseFix(nearest.indexOf(Math.min(...nearest)));
 });
 addEventListener("hashchange",()=>{
+  if (location.hash==="#winter-coverage") return;
   overview=false;
   classControl.value=winterControl.value="all";
   filter(linkedId());
@@ -258,8 +259,53 @@ async function loadJson(path) {
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   return response.json();
 }
+function showWinterCoverage(data) {
+  const mappedByWinter = new Map();
+  for (const storm of cases) {
+    if (!mappedByWinter.has(storm.winterEnd)) mappedByWinter.set(storm.winterEnd, new Set());
+    mappedByWinter.get(storm.winterEnd).add(storm.id);
+  }
+  if (data.winters?.length !== 45) throw new Error("Expected 45 audited winters");
+  let wintersMapped = 0;
+  let caseMatches = 0;
+  let documented = 0;
+  const rows = [...data.winters].reverse().map(({winterEnd, registered, documentedNoreasters, matchedCaseIds})=>{
+    const mapped = mappedByWinter.get(winterEnd) ?? new Set();
+    const matched = matchedCaseIds.filter(id=>mapped.has(id)).length;
+    const pending = documentedNoreasters - matched;
+    if (mapped.size) wintersMapped++;
+    caseMatches += matched;
+    documented += documentedNoreasters;
+    const row = elem("tr","");
+    const season = elem("th","");
+    season.scope = "row";
+    if (mapped.size) {
+      const button = elem("button",winterLabel(winterEnd));
+      button.type = "button";
+      button.className = "coverage-season";
+      button.setAttribute("aria-label",`Show mapped storms from ${winterLabel(winterEnd)}`);
+      button.addEventListener("click",()=>{
+        overview = false;
+        classControl.value = "all";
+        winterControl.value = String(winterEnd);
+        filter();
+        winterControl.focus();
+      });
+      season.append(button);
+    } else {
+      season.textContent = winterLabel(winterEnd);
+    }
+    const trackCount = elem("td",mapped.size);
+    trackCount.className = mapped.size ? "mapped" : "unmapped";
+    row.append(season,elem("td",registered),elem("td",documentedNoreasters),trackCount,elem("td",pending));
+    return row;
+  });
+  $("winter-coverage-rows").replaceChildren(...rows);
+  $("coverage-table-scroll").hidden = false;
+  $("winter-coverage-status").textContent = `${wintersMapped} of 45 historical winters have public tracks. ${caseMatches} of ${documented} impact-documented nor’easters have matched tracks.`;
+}
 try {
-  const [data, geography] = await Promise.all([loadJson("./cases.json?v=20261129"),loadJson("./geography.json")]);
+  const [data, geography] = await Promise.all([loadJson("./cases.json?v=20261129-coverage"),loadJson("./geography.json")]);
   if (!data.cases?.length || !geography.land?.length) throw new Error("Atlas data empty");
   trackMap = createTrackMap(canvas,geography);
   cases = data.cases.sort((a,b)=>b.start.localeCompare(a.start));
@@ -267,9 +313,17 @@ try {
   winterControl.append(...winters.map(year=>new Option(winterLabel(year),year)));
   for (const control of [winterControl,classControl,$("single-view"),$("all-view")]) control.disabled=false;
   $("coverage").textContent = `Selected cases across ${winters.length} winters, ${winterLabel(winters.at(-1))} to ${winterLabel(winters[0])}. Coverage varies by winter. Made with Natural Earth.`;
-  filter(linkedId());
+  const openCoverage = location.hash === "#winter-coverage";
+  filter(linkedId(),!openCoverage);
+  loadJson("./winter-coverage.json?v=20261129-coverage").then(data=>{
+    showWinterCoverage(data);
+    if (openCoverage && location.hash === "#winter-coverage") $("winter-coverage").scrollIntoView();
+  }).catch(()=>{
+    $("winter-coverage-status").textContent = "Winter coverage is temporarily unavailable. Reload to try again.";
+  });
 } catch (error) {
   $("result-count").textContent = "Track data unavailable";
+  $("winter-coverage-status").textContent = "Winter coverage is temporarily unavailable. Reload to try again.";
   $("map-message").textContent = "Reload to retry or open the case data under Sources.";
   $("map-message").hidden = false;
 }

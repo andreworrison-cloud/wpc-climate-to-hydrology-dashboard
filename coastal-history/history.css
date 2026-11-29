@@ -22,7 +22,7 @@ button { cursor: pointer; }
 .skip { position: absolute; left: 1rem; top: .4rem; z-index: 4; transform: translateY(-140%); padding: .4rem .8rem; background: white; }
 .skip:focus { transform: none; }
 .page-header { padding: .85rem 0 .65rem; }
-.back { font-size: .875rem; }
+.page-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.1rem; font-size: .875rem; }
 h1 { margin: .3rem 0 0; font-size: clamp(2rem, 4.8vw, 3.2rem); line-height: 1.07; letter-spacing: -.046em; }
 h2, h3 { margin: 0; line-height: 1.2; letter-spacing: -.02em; }
 h2 { font-size: 1.28rem; }
@@ -85,6 +85,39 @@ td:last-child, th:last-child { text-align: right; }
 .table-scroll td small { display: block; color: var(--subtle); }
 tr.active { background: #e4f3f7; }
 .coverage { margin: .65rem 0; }
+.winter-coverage {
+  margin: .75rem 0;
+  scroll-margin-top: .75rem;
+  padding: .85rem;
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  background: white;
+}
+.winter-coverage p { margin: .45rem 0 .65rem; max-width: 100ch; }
+#winter-coverage-status { color: #164f63; font-weight: 680; }
+.coverage-scroll {
+  max-height: min(31rem, 64vh);
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: .36rem;
+}
+.coverage-scroll:focus-visible { outline-offset: 0; }
+.coverage-table { min-width: 31rem; font-size: .83rem; }
+.coverage-table :is(th, td) { padding: .45rem .62rem; text-align: right; }
+.coverage-table th:first-child { text-align: left; }
+.coverage-table thead th { position: sticky; top: 0; background: #e9f3f5; white-space: normal; }
+.coverage-table tbody tr:nth-child(even) { background: #f2f7f9; }
+.coverage-table td.mapped { color: #106663; font-weight: 720; }
+.coverage-table td.unmapped { color: #526370; }
+.coverage-season {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--link);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
 .methods { padding: .65rem .85rem; }
 .methods p { max-width: 85ch; }
 @media (max-width: 840px) {
@@ -115,4 +148,6 @@ tr.active { background: #e4f3f7; }
   }
   .map-readout strong { font-size: .94rem; }
   .pressure-panel { padding-inline: .55rem; }
+  .coverage-table { min-width: 18rem; font-size: .72rem; }
+  .coverage-table :is(th, td) { padding: .4rem .25rem; }
 }
