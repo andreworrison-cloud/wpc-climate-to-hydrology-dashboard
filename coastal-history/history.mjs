@@ -146,6 +146,9 @@ function drawCaseDetails() {
   $("track-coverage").textContent = selected?.track.coverage ?? "";
   $("case-note").textContent = selected ? [selected.notes,selected.track.method].filter(Boolean).join(" ") : "";
   const parent = selected?.track.parent;
+  const relatedLowLabel = parent?.label ?? "Parent low";
+  $("related-low-label").textContent = relatedLowLabel;
+  $("related-low-summary").textContent = `${relatedLowLabel} fixes`;
   $("parent-fixes").hidden = !parent;
   $("parent-fixes").open = false;
   $("parent-rows").replaceChildren(...(parent?.points ?? []).map(fillFixTableRow));
@@ -305,7 +308,7 @@ function showWinterCoverage(data) {
   $("winter-coverage-status").textContent = `${wintersMapped} of 45 historical winters have public tracks. ${caseMatches} of ${documented} impact-documented nor’easters have matched tracks.`;
 }
 try {
-  const [data, geography] = await Promise.all([loadJson("./cases.json?v=20261129-1415"),loadJson("./geography.json")]);
+  const [data, geography] = await Promise.all([loadJson("./cases.json?v=20261129-1213"),loadJson("./geography.json")]);
   if (!data.cases?.length || !geography.land?.length) throw new Error("Atlas data empty");
   trackMap = createTrackMap(canvas,geography);
   cases = data.cases.sort((a,b)=>b.start.localeCompare(a.start));
@@ -315,7 +318,7 @@ try {
   $("coverage").textContent = `Selected cases across ${winters.length} winters, ${winterLabel(winters.at(-1))} to ${winterLabel(winters[0])}. Coverage varies by winter. Made with Natural Earth.`;
   const openCoverage = location.hash === "#winter-coverage";
   filter(linkedId(),!openCoverage);
-  loadJson("./winter-coverage.json?v=20261129-1415").then(data=>{
+  loadJson("./winter-coverage.json?v=20261129-1213").then(data=>{
     showWinterCoverage(data);
     if (openCoverage && location.hash === "#winter-coverage") $("winter-coverage").scrollIntoView();
   }).catch(()=>{

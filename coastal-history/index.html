@@ -6,7 +6,7 @@
   <meta name="description" content="Explore reviewed East Coast coastal storm and nor’easter tracks with documented impacts and source evidence.">
   <title>East Coast Storm History | Climate-to-Hydrology Dashboard</title>
   <link rel="stylesheet" href="./history.css?v=20261129-coverage">
-  <script type="module" src="./history.mjs?v=20261129-1415"></script>
+  <script type="module" src="./history.mjs?v=20261129-1213"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to storm tracks</a>
@@ -46,7 +46,7 @@
           <figcaption id="map-legend">
             <span id="case-legend"><span class="legend-line" aria-hidden="true">⟶</span> Direction of travel <span class="legend-low" aria-hidden="true"></span> Lowest plotted pressure</span>
             <span id="overview-legend" hidden><span class="legend-sample strict" aria-hidden="true"></span> Strict nor’easter <span class="legend-sample broad" aria-hidden="true"></span> Other coastal storm</span>
-            <span id="parent-legend" hidden><span class="legend-parent" aria-hidden="true"></span> Parent low</span>
+            <span id="parent-legend" hidden><span class="legend-parent" aria-hidden="true"></span><span id="related-low-label">Parent low</span></span>
             <span id="split-legend" hidden>Gap marks uncertain track continuity</span>
             <span>Central pressure in hPa</span>
           </figcaption>
@@ -75,7 +75,7 @@
           </table></div>
         </details>
         <details id="parent-fixes" hidden>
-          <summary>Parent low fixes</summary>
+          <summary id="related-low-summary">Parent low fixes</summary>
           <div class="table-scroll"><table>
             <thead><tr><th scope="col">Valid UTC</th><th scope="col">Position</th><th scope="col">hPa</th></tr></thead>
             <tbody id="parent-rows"></tbody>
@@ -99,7 +99,7 @@
     <details class="methods">
       <summary>Case definitions, coverage, and sources</summary>
       <p>A mapped coastal storm has an identified extratropical coastal phase and independently documented U.S. effects. Strict nor’easters also meet the research criteria for coastal track, northeasterly flow or authoritative storm identification, and impacts attributed to that coastal phase. The broader class includes cases with insufficient evidence to establish a strict classification.</p>
-      <p>Each point represents a supported pressure-center location at a specific UTC analysis time. Some tracks include the earlier Gulf or Southeast phase when the same low can be traced. Other tracks start with the first reviewed coastal fix. Where a parent low is plotted, its dashed path ends separately from the coastal low and its pressures are listed separately. The case notes describe other possible predecessors and ambiguous redevelopment. A gap marks a span where the continuity of the low center is unresolved. The reported minimum pressure refers to the fixes shown. The selected cases describe the mapped sample. Historical occurrence rates require a consistently reviewed set of storm and quiet periods.</p>
+      <p>Each point represents a supported pressure-center location at a specific UTC analysis time. Some tracks include the earlier Gulf or Southeast phase when the same low can be traced. Other tracks start with the first reviewed coastal fix. A related inland or Gulf low may appear as a dashed path with its own table of pressures. The case notes describe other possible predecessors and ambiguous redevelopment. A gap marks a span where the continuity of the low center is unresolved. The reported minimum pressure refers to the fixes shown. The selected cases describe the mapped sample. Historical occurrence rates require a consistently reviewed set of storm and quiet periods.</p>
       <ul class="sources">
         <li><a href="./cases.json" download>Download mapped cases and track fixes</a></li>
         <li><a href="./winter-coverage.json" download>Download historical winter coverage and case matches</a></li>
