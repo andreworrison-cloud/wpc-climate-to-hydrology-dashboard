@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explore reviewed East Coast coastal storm and nor’easter tracks with documented impacts and source evidence.">
   <title>East Coast Storm History | Climate-to-Hydrology Dashboard</title>
-  <link rel="stylesheet" href="./history.css?v=20261128">
-  <script type="module" src="./history.mjs?v=20261128"></script>
+  <link rel="stylesheet" href="./history.css?v=20261129">
+  <script type="module" src="./history.mjs?v=20261129"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to storm tracks</a>
@@ -43,6 +43,8 @@
           <figcaption id="map-legend">
             <span id="case-legend"><span class="legend-line" aria-hidden="true">⟶</span> Direction of travel <span class="legend-low" aria-hidden="true"></span> Lowest plotted pressure</span>
             <span id="overview-legend" hidden><span class="legend-sample strict" aria-hidden="true"></span> Strict nor’easter <span class="legend-sample broad" aria-hidden="true"></span> Other coastal storm</span>
+            <span id="parent-legend" hidden><span class="legend-parent" aria-hidden="true"></span> Gulf and inland parent low</span>
+            <span id="split-legend" hidden>Gap marks uncertain track continuity</span>
             <span>Central pressure in hPa</span>
           </figcaption>
         </figure>
@@ -57,6 +59,7 @@
         <h2 id="case-heading">Case evidence</h2>
         <p id="case-date" class="secondary"></p>
         <div id="case-metrics" class="case-metrics" hidden></div>
+        <p id="track-coverage" class="track-coverage" hidden></p>
         <h3 id="impact-title" hidden>Documented impacts</h3>
         <p id="case-impact"></p>
         <p id="case-note" class="secondary"></p>
@@ -68,6 +71,13 @@
             <tbody id="fix-rows"></tbody>
           </table></div>
         </details>
+        <details id="parent-fixes" hidden>
+          <summary>Gulf and inland parent low fixes</summary>
+          <div class="table-scroll"><table>
+            <thead><tr><th scope="col">Valid UTC</th><th scope="col">Position</th><th scope="col">hPa</th></tr></thead>
+            <tbody id="parent-rows"></tbody>
+          </table></div>
+        </details>
       </aside>
     </div>
     <p id="coverage" class="secondary coverage">Cases with a source-verified track.</p>
@@ -75,7 +85,7 @@
     <details class="methods">
       <summary>Case definitions, coverage, and sources</summary>
       <p>A mapped coastal storm has an identified extratropical coastal phase and independently documented U.S. effects. Strict nor’easters also meet the research criteria for coastal track, northeasterly flow or authoritative storm identification, and impacts attributed to that coastal phase. The broader class includes cases with insufficient evidence to establish a strict classification.</p>
-      <p>Each point represents a supported pressure-center location at a specific UTC analysis time. The displayed track follows the analyzed coastal phase. The case window can be longer than the track, and the reported minimum pressure refers to the fixes shown. The selected cases describe the mapped sample. Historical occurrence rates require a consistently reviewed set of storm and quiet periods.</p>
+      <p>Each point represents a supported pressure-center location at a specific UTC analysis time. Some tracks include the earlier Gulf or Southeast phase when the same low can be traced. Other tracks start with the first reviewed coastal fix. Where a parent low is plotted, its dashed path ends separately from the coastal low and its pressures are listed separately. The case notes describe other possible predecessors and ambiguous redevelopment. A gap marks a span where the continuity of the low center is unresolved. The reported minimum pressure refers to the fixes shown. The selected cases describe the mapped sample. Historical occurrence rates require a consistently reviewed set of storm and quiet periods.</p>
       <ul class="sources">
         <li><a href="./cases.json" download>Download mapped cases and track fixes</a></li>
         <li><a href="https://www.wpc.ncep.noaa.gov/archives/web_pages/sfc/sfc_archive.php">WPC surface analysis archive</a></li>

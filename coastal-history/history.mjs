@@ -1,4 +1,4 @@
-import {createTrackMap, sizeCanvas} from "./track-map.mjs?v=20261128";
+import {createTrackMap, sizeCanvas} from "./track-map.mjs?v=20261129";
 
 const $ = id => document.getElementById(id);
 const canvas = $("track-map");
@@ -69,7 +69,10 @@ function drawChart() {
   ctx.strokeStyle = "#187c96";
   ctx.lineWidth = 2.25;
   ctx.beginPath();
-  pressure.forEach((p,i)=>i ? ctx.lineTo(chartXs[i],y(p)) : ctx.moveTo(chartXs[i],y(p)));
+  pressure.forEach((p,i)=>{
+    if (i && !fixes[i].breakBefore) ctx.lineTo(chartXs[i],y(p));
+    else ctx.moveTo(chartXs[i],y(p));
+  });
   ctx.stroke();
   pressure.forEach((p,i)=>{
     ctx.beginPath();
@@ -102,7 +105,10 @@ function readActive() {
   readout.replaceChildren(elem("strong",`${point.hpa} hPa`),elem("span",`Fix ${active+1} · ${shortClock(point.validUtc)}`));
   const source = $("active-source");
   source.hidden = !point.sourceUrl;
-  if (point.sourceUrl) source.href = point.sourceUrl;
+  if (point.sourceUrl) {
+    source.href = point.sourceUrl;
+    source.textContent = point.sourceLabel ? `Open ${point.sourceLabel} ↗` : "Open source analysis ↗";
+  }
   for (const [i,button] of [...$("fix-buttons").children].entries()) {
     button.setAttribute("aria-pressed",String(active===i));
   }
@@ -117,12 +123,32 @@ function chooseFix(index, focus = false) {
   readActive();
   if (focus) $("fix-buttons").children[index].focus();
 }
+function fillFixTableRow(point) {
+  const row = elem("tr","");
+  const valid = elem("td","");
+  if (point.sourceUrl) valid.append(link(csvClock(point.validUtc),point.sourceUrl));
+  else valid.textContent = csvClock(point.validUtc);
+  if (point.sourceLabel) valid.append(elem("small",point.sourceLabel));
+  if (point.dataUrl) {
+    const data = elem("small","");
+    data.append(link("ERA5 pressure field",point.dataUrl));
+    valid.append(data);
+  }
+  row.append(valid,elem("td",coords(point)),elem("td",point.hpa));
+  return row;
+}
 function drawCaseDetails() {
   for (const id of ["case-meta","case-metrics","impact-title","fixes"]) $(id).hidden = !selected;
   $("case-heading").textContent = selected ? selected.title : "Case evidence";
   $("case-date").textContent = selected ? `${days.format(new Date(selected.start))} to ${days.format(new Date(selected.end))}` : "";
   $("case-impact").textContent = selected?.impact ?? (shown.length ? "Select a track or choose a case from the list." : "No cases match the active filters.");
+  $("track-coverage").hidden = !selected?.track.coverage;
+  $("track-coverage").textContent = selected?.track.coverage ?? "";
   $("case-note").textContent = selected ? [selected.notes,selected.track.method].filter(Boolean).join(" ") : "";
+  const parent = selected?.track.parent;
+  $("parent-fixes").hidden = !parent;
+  $("parent-fixes").open = false;
+  $("parent-rows").replaceChildren(...(parent?.points ?? []).map(fillFixTableRow));
   for (const id of ["case-sources","fix-rows","fix-buttons"]) $(id).replaceChildren();
   if (!selected) return;
   $("case-meta").textContent = classes[selected.classification];
@@ -141,12 +167,7 @@ function drawCaseDetails() {
     return li;
   }));
   for (const [i,point] of points.entries()) {
-    const row = elem("tr","");
-    const valid = elem("td","");
-    if (point.sourceUrl) valid.append(link(csvClock(point.validUtc),point.sourceUrl));
-    else valid.textContent = csvClock(point.validUtc);
-    row.append(valid,elem("td",coords(point)),elem("td",point.hpa));
-    $("fix-rows").append(row);
+    $("fix-rows").append(fillFixTableRow(point));
     const button = elem("button","");
     button.type = "button";
     button.setAttribute("aria-label",`Fix ${i+1}, ${csvClock(point.validUtc)} UTC, ${point.hpa} hPa`);
@@ -166,6 +187,8 @@ function showMode() {
   $("track-title").textContent = overview ? "Storm track overview" : "Analyzed storm track";
   $("case-legend").hidden = overview;
   $("overview-legend").hidden = !overview;
+  $("parent-legend").hidden = overview || !selected?.track.parent;
+  $("split-legend").hidden = overview || !selected?.track.points.some(point=>point.breakBefore);
   $("pressure-panel").hidden = overview || !selected;
   $("extent").hidden = overview || !selected;
   $("extent").textContent = full ? "Fit to storm" : "Full coast";
@@ -236,7 +259,7 @@ async function loadJson(path) {
   return response.json();
 }
 try {
-  const [data, geography] = await Promise.all([loadJson("./cases.json"),loadJson("./geography.json")]);
+  const [data, geography] = await Promise.all([loadJson("./cases.json?v=20261129"),loadJson("./geography.json")]);
   if (!data.cases?.length || !geography.land?.length) throw new Error("Atlas data empty");
   trackMap = createTrackMap(canvas,geography);
   cases = data.cases.sort((a,b)=>b.start.localeCompare(a.start));

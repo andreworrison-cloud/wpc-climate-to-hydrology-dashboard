@@ -14,6 +14,8 @@ function project(lon, lat) {
 }
 const fullCoast = [[-90,23],[-91,48],[-72,51],[-56,49],[-57,24]].map(([lon,lat]) => project(lon,lat));
 const labels = [
+  ["Brownsville",-97.50,25.90],["Corpus Christi",-97.40,27.80],["New Orleans",-90.07,29.95],
+  ["Mobile",-88.04,30.69],["Apalachicola",-84.98,29.73],["Tampa",-82.46,27.95],
   ["Miami",-80.19,25.76],["Jacksonville",-81.66,30.33],["Charleston",-79.93,32.78],
   ["Cape Hatteras",-75.53,35.25],["Norfolk",-76.29,36.85],["Washington",-77.04,38.90],
   ["New York",-74.01,40.71],["Boston",-71.06,42.36],["Portland, ME",-70.26,43.66],
@@ -38,8 +40,8 @@ function sequence(start, end, step) {
   return Array.from({length: Math.round((end-start)/step)+1}, (_, i) => start+i*step);
 }
 const grid = layer([
-  ...sequence(25,50,5).map(lat => sequence(-96,-51,.5).flatMap(lon => [lon,lat])),
-  ...sequence(-95,-55,5).map(lon => sequence(21,55,.5).flatMap(lat => [lon,lat])),
+  ...sequence(25,50,5).map(lat => sequence(-102,-51,.5).flatMap(lon => [lon,lat])),
+  ...sequence(-100,-55,5).map(lon => sequence(21,55,.5).flatMap(lat => [lon,lat])),
 ]);
 function frame(points, useFull, width, height) {
   const xs = points.map(p=>p[0]), ys = points.map(p=>p[1]);
@@ -118,10 +120,10 @@ function drawPlaces(ctx, width, height, view, stormPoints) {
     ctx.fillText(name,left,y);
   }
 }
-function route(ctx, points, color, lineWidth, dashed = false) {
+function route(ctx, points, breaks, color, lineWidth, dashed = false) {
   ctx.beginPath();
   for (const [i,point] of points.entries()) {
-    if (i===0) ctx.moveTo(...point);
+    if (i===0 || breaks[i]) ctx.moveTo(...point);
     else ctx.lineTo(...point);
   }
   ctx.lineJoin = ctx.lineCap = "round";
@@ -145,10 +147,13 @@ function lineArrow(ctx, start, end) {
   ctx.stroke();
   ctx.restore();
 }
-function drawSelected(ctx, points, active, low) {
-  route(ctx,points,"#081d2a",7.5);
-  route(ctx,points,"#66def7",4);
-  for (let i=1;i<points.length;i++) lineArrow(ctx,points[i-1],points[i]);
+function drawSelected(ctx, points, breaks, active, low, compact) {
+  const markerRadius = compact ? 7.5 : 9;
+  route(ctx,points,breaks,"#081d2a",7.5);
+  route(ctx,points,breaks,"#66def7",4);
+  for (let i=1;i<points.length;i++) {
+    if (!breaks[i]) lineArrow(ctx,points[i-1],points[i]);
+  }
   for (const [i,[x,y]] of points.entries()) {
     if (i===active || i===low) {
       ctx.beginPath();
@@ -162,7 +167,7 @@ function drawSelected(ctx, points, active, low) {
       ctx.stroke();
     }
     ctx.beginPath();
-    ctx.arc(x,y,9,0,Math.PI*2);
+    ctx.arc(x,y,markerRadius,0,Math.PI*2);
     ctx.fillStyle = i===low ? "#ffd478" : "#b6f2fb";
     ctx.fill();
     ctx.strokeStyle = "#102939";
@@ -171,21 +176,35 @@ function drawSelected(ctx, points, active, low) {
     ctx.fillStyle = "#112b3b";
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
-    ctx.font = '750 10px system-ui';
+    ctx.font = compact ? "750 9px system-ui" : "750 10px system-ui";
     ctx.fillText(i+1,x,y+.2);
   }
   ctx.textAlign = "start";
 }
+function drawParent(ctx, points) {
+  route(ctx,points,[],"#fed4a0",2.2,true);
+  for (const [x,y] of points) {
+    ctx.beginPath();
+    ctx.rect(x-3,y-3,6,6);
+    ctx.fillStyle = "#fed4a0";
+    ctx.fill();
+    ctx.strokeStyle = "#102939";
+    ctx.lineWidth = 1;
+    ctx.stroke();
+  }
+}
 function drawOverview(ctx, plotted) {
   ctx.globalAlpha = .7;
-  for (const {storm,points} of plotted) {
+  for (const {storm,points,breaks} of plotted) {
     const color = classColor[storm.classification];
-    route(ctx,points,color,1.7,storm.classification==="coastal");
-    const last = points.at(-1);
-    ctx.beginPath();
-    ctx.arc(...last,3,0,Math.PI*2);
-    ctx.fillStyle = color;
-    ctx.fill();
+    route(ctx,points,breaks,color,1.7,storm.classification==="coastal");
+    for (const [i,point] of points.entries()) {
+      if (i!==points.length-1 && !breaks[i+1]) continue;
+      ctx.beginPath();
+      ctx.arc(...point,3,0,Math.PI*2);
+      ctx.fillStyle = color;
+      ctx.fill();
+    }
   }
   ctx.globalAlpha = 1;
 }
@@ -209,24 +228,31 @@ export function createTrackMap(canvas, geography) {
       const list = overview ? storms : selected ? [selected] : [];
       const tracks = list.map(storm=>({storm,world:storm.track.points.map(p=>project(p.lon,p.lat))}));
       const full = overview || useFull || !tracks.length;
-      const view = frame(full ? fullCoast : tracks[0].world,full,width,height);
-      plotted = tracks.map(({storm,world})=>({storm,points:world.map(point=>onScreen(point,view))}));
+      const parentWorld = overview ? [] : (selected?.track.parent?.points ?? []).map(p=>project(p.lon,p.lat));
+      const extent = full ? [...fullCoast,...tracks.flatMap(track=>track.world),...parentWorld] : [...tracks[0].world,...parentWorld];
+      const view = frame(extent,full,width,height);
+      plotted = tracks.map(({storm,world})=>({
+        storm, points:world.map(point=>onScreen(point,view)),
+        breaks:storm.track.points.map(point=>point.breakBefore===true),
+      }));
       drawGeography(ctx,width,height,view,graphics);
-      drawPlaces(ctx,width,height,view,overview ? [] : plotted[0]?.points ?? []);
+      const parentPoints = parentWorld.map(point=>onScreen(point,view));
+      drawPlaces(ctx,width,height,view,overview ? [] : [...(plotted[0]?.points ?? []),...parentPoints]);
       if (overview) drawOverview(ctx,plotted);
       else if (plotted.length) {
+        if (parentPoints.length) drawParent(ctx,parentPoints);
         const first = plotted[0];
         const values = first.storm.track.points.map(p=>p.hpa);
-        drawSelected(ctx,first.points,active,values.indexOf(Math.min(...values)));
+        drawSelected(ctx,first.points,first.breaks,active,values.indexOf(Math.min(...values)),width<520);
       }
     },
     match(event) {
       const {left,top} = canvas.getBoundingClientRect();
       let best = event.pointerType==="touch" ? 18 : 12;
       let hit = null;
-      for (const {storm,points} of plotted) {
+      for (const {storm,points,breaks} of plotted) {
         for (const [index,point] of points.entries()) {
-          const d = distance(event.clientX-left,event.clientY-top,overview && index ? points[index-1] : point,point);
+          const d = distance(event.clientX-left,event.clientY-top,overview && index && !breaks[index] ? points[index-1] : point,point);
           if (d<best) {
             hit = {storm,index};
             best = d;
