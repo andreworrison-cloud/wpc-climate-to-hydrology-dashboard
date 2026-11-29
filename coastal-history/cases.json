@@ -15651,6 +15651,1449 @@
           ]
         }
       }
+    },
+    {
+      "id": "EP_REVIEW24_19791010",
+      "winter": "1979–80",
+      "winterEnd": 1980,
+      "start": "1979-10-10",
+      "end": "1979-10-11",
+      "title": "October 10, 1979 Mid-Atlantic early snowfall",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "Delaware Storm Data reports 2.5 inches of snow at Wilmington. Wet snow accumulated on trees still in leaf, breaking limbs and disrupting power.",
+      "notes": "Several weak pressure minima were present along the front early on October 10. The deeper low near Atlantic Canada before the Delaware storm was a separate system.",
+      "sources": [
+        {
+          "label": "NOAA Storm Data, Delaware",
+          "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/pub-pdf/storm_1979_10.pdf#page=3"
+        },
+        {
+          "label": "NWS Baltimore/Washington historical snowfall",
+          "url": "https://www.weather.gov/lwx/winter_DC-Winters"
+        },
+        {
+          "label": "NOAA Daily Weather Maps, October 10–11",
+          "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1979/19791008-19791014.djvu"
+        }
+      ],
+      "track": {
+        "method": "Positions and pressures are selected native 0.25° final ERA5 sea-level pressure minima. Fix labels identify where an archived surface analysis was used for comparison. The remaining fixes link to their ERA5 pressure fields.",
+        "coverage": "The plotted sequence starts with the coastal low near the Virginia Capes on the 12Z analysis and follows it northeast past southern New England.",
+        "positionResolutionDegrees": 0.25,
+        "points": [
+          {
+            "validUtc": "1979-10-10T12:00:00Z",
+            "lat": 36.75,
+            "lon": -75.25,
+            "hpa": 1007.8,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1979/North_American_Analyses/sfc1979101012z.pdf",
+            "sourceLabel": "WPC archived North American analysis",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/699276.0.0",
+            "dataSha256": "32d31517ee3f76c53f4ed1896fde9b43e337294e2277045184ef2c479f7af88a"
+          },
+          {
+            "validUtc": "1979-10-10T15:00:00Z",
+            "lat": 37.25,
+            "lon": -74.5,
+            "hpa": 1005.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/699279.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "4d7a00575e72880ce5d4b92cb75bcfd72a11a37c7d614229b3e0120ded15de6e"
+          },
+          {
+            "validUtc": "1979-10-10T18:00:00Z",
+            "lat": 38.25,
+            "lon": -73,
+            "hpa": 1002.6,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1979/North_American_Analyses/sfc1979101018z.pdf",
+            "sourceLabel": "WPC archived North American analysis",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/699282.0.0",
+            "dataSha256": "9409c63bf94b619c7b54721929888d9734c6b8052c8fa30c4219f6f7f5d5eeac"
+          },
+          {
+            "validUtc": "1979-10-10T21:00:00Z",
+            "lat": 39,
+            "lon": -71.5,
+            "hpa": 1000.3,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/699285.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "c9722d525edc1dac2036776d40f23289f2d42208163fc248d34b9f558c91881d"
+          },
+          {
+            "validUtc": "1979-10-11T00:00:00Z",
+            "lat": 40.5,
+            "lon": -68.5,
+            "hpa": 1000.6,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1979/North_American_Analyses/sfc1979101100z.pdf",
+            "sourceLabel": "WPC archived North American analysis",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/699288.0.0",
+            "dataSha256": "9ca2ac862e965c9f64a90b76c154ee8329dd0439fd0a6abe62821660afeec15a"
+          },
+          {
+            "validUtc": "1979-10-11T06:00:00Z",
+            "lat": 43,
+            "lon": -64.5,
+            "hpa": 998.7,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1979/North_American_Analyses/sfc1979101106z.pdf",
+            "sourceLabel": "WPC archived North American analysis",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/699294.0.0",
+            "dataSha256": "ffd53ab9a548e6e754079f933ecd3c7972d9c704ee0b813d1b9bd43180dc11db"
+          },
+          {
+            "validUtc": "1979-10-11T12:00:00Z",
+            "lat": 47,
+            "lon": -59.75,
+            "hpa": 998.2,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1979/North_American_Analyses/sfc1979101112z.pdf",
+            "sourceLabel": "WPC archived North American analysis",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/699300.0.0",
+            "dataSha256": "b8d39d5298e826a0366bff6a32faee69dfa3d4bdfbf7ef2c474989aef9197eda"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_E47_19800301",
+      "winter": "1979–80",
+      "winterEnd": 1980,
+      "start": "1980-03-01",
+      "end": "1980-03-04",
+      "title": "March 1–3, 1980 Carolina blizzard",
+      "classification": "noreaster",
+      "hazards": [
+        "snow",
+        "wind"
+      ],
+      "impact": "NWS reports 12–18 inches of snow across much of eastern North Carolina and a 62 mph gust at Cape Hatteras. Drifting snow stranded motorists and disrupted travel.",
+      "notes": "The dashed path follows an earlier frontal low from the eastern Gulf past Florida into the Atlantic. NWS identifies new development off the South Carolina coast late on March 2, where the main low rapidly deepened.",
+      "sources": [
+        {
+          "label": "NWS Newport/Morehead City storm review",
+          "url": "https://www.weather.gov/mhx/Mar011980EventReview"
+        },
+        {
+          "label": "NOAA Daily Weather Maps, March 1–2",
+          "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1980/19800225-19800302.djvu"
+        },
+        {
+          "label": "NOAA Daily Weather Maps, March 3–4",
+          "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1980/19800303-19800309.djvu"
+        }
+      ],
+      "track": {
+        "method": "Positions and pressures are selected native 0.25° final ERA5 sea-level pressure minima. Fix labels identify where an archived surface analysis was used for comparison. The remaining fixes link to their ERA5 pressure fields.",
+        "coverage": "The main track begins with the later Carolina center and continues east-northeast as it deepens and then moves away.",
+        "positionResolutionDegrees": 0.25,
+        "points": [
+          {
+            "validUtc": "1980-03-02T18:00:00Z",
+            "lat": 31.5,
+            "lon": -78.5,
+            "hpa": 1003.1,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702738.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "1ac81f726c6df0e2dcb7588b3728d68aa6c775ec157c5a87945cc7a1dbfd328c"
+          },
+          {
+            "validUtc": "1980-03-02T21:00:00Z",
+            "lat": 33,
+            "lon": -76.75,
+            "hpa": 996.5,
+            "sourceUrl": "https://www.weather.gov/images/mhx/19800301/image023.jpg",
+            "sourceLabel": "NWS March 1980 case analysis",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702741.0.0",
+            "dataSha256": "d994d21c1eba5b970d5a6f3c6a6edf5289875fb5d7f2986c8dcdfdcd59695f2c"
+          },
+          {
+            "validUtc": "1980-03-03T00:00:00Z",
+            "lat": 33.5,
+            "lon": -75.5,
+            "hpa": 991.6,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702744.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "675e1fd3725ac0b636fa669dfa62a408ffb2dd7de15ed8a1516cb7319a105ffe"
+          },
+          {
+            "validUtc": "1980-03-03T03:00:00Z",
+            "lat": 34.25,
+            "lon": -74.75,
+            "hpa": 982.4,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702747.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "388b3559c4c8d686977c561f0da261553654bd3f23a7855a84244aea350719f8"
+          },
+          {
+            "validUtc": "1980-03-03T06:00:00Z",
+            "lat": 34.5,
+            "lon": -73.75,
+            "hpa": 974.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702750.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "87ff1dc388865291b02d7ffcd15c7451f4f7fd557295a3395e857e43d55096d1"
+          },
+          {
+            "validUtc": "1980-03-03T12:00:00Z",
+            "lat": 35.25,
+            "lon": -71,
+            "hpa": 974.1,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1980/19800303-19800309.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 2)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702756.0.0",
+            "dataSha256": "15cff883bb84d777caa2730bcd688deea98767dc8f5fd692c4aca01237670e4b"
+          },
+          {
+            "validUtc": "1980-03-03T18:00:00Z",
+            "lat": 35.5,
+            "lon": -68,
+            "hpa": 979.4,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702762.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "cbd09de0777bedd5c9d225f8f8ed613e4e73ae82eedb066bd0fe86cc865ac29f"
+          },
+          {
+            "validUtc": "1980-03-04T00:00:00Z",
+            "lat": 37,
+            "lon": -64.5,
+            "hpa": 980.6,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702768.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "157e214d3d0b6114156ced391439a889076ca0ec716b86fc92f2ad55bcf88a78"
+          },
+          {
+            "validUtc": "1980-03-04T06:00:00Z",
+            "lat": 38.25,
+            "lon": -61.75,
+            "hpa": 981.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702774.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "c69266af8781f7606c713bd0ad660749166fc982d0304de8759d38d2c644cdb8"
+          },
+          {
+            "validUtc": "1980-03-04T12:00:00Z",
+            "lat": 39.75,
+            "lon": -58.5,
+            "hpa": 983.4,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702780.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "fb51d658b218788e8134b82514db2c288a0f0250957b124180057a8e8212589a"
+          },
+          {
+            "validUtc": "1980-03-04T18:00:00Z",
+            "lat": 41.25,
+            "lon": -54.75,
+            "hpa": 985.4,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702786.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "d2bb07301db6c6a785f84de22485d2c04cfad0bd1469f14553cbaa2eceb35b4d"
+          }
+        ],
+        "parent": {
+          "label": "Earlier Florida and Atlantic frontal low",
+          "points": [
+            {
+              "validUtc": "1980-03-01T18:00:00Z",
+              "lat": 28.75,
+              "lon": -86.25,
+              "hpa": 1009.9,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702714.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "2c52ddbe20b427526cf0693b47bd2a43237883ee19b83c4a8957f8b7d1375e83"
+            },
+            {
+              "validUtc": "1980-03-02T00:00:00Z",
+              "lat": 27.25,
+              "lon": -82.75,
+              "hpa": 1008.1,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702720.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "eb4f1084eaaacf09d5bcd9cd7bf472cb82c1776586cd876cbf78aaf5533485e2"
+            },
+            {
+              "validUtc": "1980-03-02T06:00:00Z",
+              "lat": 28.75,
+              "lon": -78.75,
+              "hpa": 1005.8,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702726.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "2d838ce8753dc02f254d013c59304ad7cf5e6b6b70c0c16447fabcba4a702861"
+            },
+            {
+              "validUtc": "1980-03-02T12:00:00Z",
+              "lat": 30,
+              "lon": -76.75,
+              "hpa": 1001.3,
+              "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1980/19800225-19800302.djvu",
+              "sourceLabel": "NOAA Daily Weather Maps (page 8)",
+              "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702732.0.0",
+              "dataSha256": "1f36b0be974b91d8df7bbc433f80e096c6be95a23062cff745789fa5fb01accf"
+            },
+            {
+              "validUtc": "1980-03-02T15:00:00Z",
+              "lat": 30.5,
+              "lon": -74,
+              "hpa": 1001.7,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702735.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "fa859ed32d2c9471f103fbff3f15f85119c11ed30fe81a3e77219a2c6982d944"
+            },
+            {
+              "validUtc": "1980-03-02T18:00:00Z",
+              "lat": 31.75,
+              "lon": -71,
+              "hpa": 1000.0,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/702738.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "1ac81f726c6df0e2dcb7588b3728d68aa6c775ec157c5a87945cc7a1dbfd328c"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_C28_19810316",
+      "winter": "1980–81",
+      "winterEnd": 1981,
+      "start": "1981-03-16",
+      "end": "1981-03-18",
+      "title": "March 17–18, 1981 Maine nor’easter",
+      "classification": "noreaster",
+      "hazards": [
+        "snow",
+        "wind"
+      ],
+      "impact": "Maine Storm Data documents 6–15 inches of snow, damaging northeast winds, poor visibility and road closures in Washington County.",
+      "notes": "The coastal center organized east of Cape Hatteras on March 16 and deepened quickly toward Nova Scotia. The March 19 Hatteras low was a later system.",
+      "sources": [
+        {
+          "label": "NOAA Storm Data, Maine",
+          "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/pub-pdf/storm_1981_03.pdf#page=6"
+        },
+        {
+          "label": "NOAA Daily Weather Maps, March 16–19",
+          "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1981/19810316-19810322.djvu"
+        }
+      ],
+      "track": {
+        "method": "Positions and pressures are selected native 0.25° final ERA5 sea-level pressure minima. Fix labels identify where an archived surface analysis was used for comparison. The remaining fixes link to their ERA5 pressure fields.",
+        "coverage": "The plot follows the rapid northeastward motion, then the turn over the Maritimes on March 18.",
+        "positionResolutionDegrees": 0.25,
+        "points": [
+          {
+            "validUtc": "1981-03-16T18:00:00Z",
+            "lat": 35.25,
+            "lon": -74.75,
+            "hpa": 987.4,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/711834.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "87accdaf1af7e3aec5e949970f8f3e0f1932cc368cd6d9bec4d948f65af08341"
+          },
+          {
+            "validUtc": "1981-03-16T21:00:00Z",
+            "lat": 36.5,
+            "lon": -71.75,
+            "hpa": 980.3,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/711837.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "f5d7af832d30b8837bee27f2574bea9105dfcce01a13fe5b2f7c832cbe1795ab"
+          },
+          {
+            "validUtc": "1981-03-17T00:00:00Z",
+            "lat": 37,
+            "lon": -70.5,
+            "hpa": 976.2,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/711840.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "0fe8e915f0e2ea84eda56aeda118fceaa621021a05124e8412e3ef9a357b9f0e"
+          },
+          {
+            "validUtc": "1981-03-17T06:00:00Z",
+            "lat": 39.5,
+            "lon": -67.5,
+            "hpa": 964.2,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/711846.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "2e8f76af5ee4e5e311b0484652469158b46bc16ffb0f5c1be09dc7b25096d831"
+          },
+          {
+            "validUtc": "1981-03-17T12:00:00Z",
+            "lat": 42,
+            "lon": -65.5,
+            "hpa": 957.9,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1981/19810316-19810322.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 3)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/711852.0.0",
+            "dataSha256": "bccd8c598b3de96d39f24e753ad7a33aa0260174c2805ea2b38b9a916dfaf993"
+          },
+          {
+            "validUtc": "1981-03-17T18:00:00Z",
+            "lat": 43.75,
+            "lon": -64.5,
+            "hpa": 955.3,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/711858.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "2c76db92bb372736bc113a697a83104edbc494df85f61f55b4669efe25633249"
+          },
+          {
+            "validUtc": "1981-03-18T00:00:00Z",
+            "lat": 46,
+            "lon": -65,
+            "hpa": 958.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/711864.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "2a8cc20adbdeda10d174ea93db12f6a340e18d7d027e2bd05b086aadbe19c602"
+          },
+          {
+            "validUtc": "1981-03-18T06:00:00Z",
+            "lat": 46.75,
+            "lon": -66,
+            "hpa": 961.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/711870.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "ac908e9880b563ae80a619971ba717ef49a10adfd262fe381393973e9940c2f0"
+          },
+          {
+            "validUtc": "1981-03-18T12:00:00Z",
+            "lat": 46.75,
+            "lon": -66.75,
+            "hpa": 970.6,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1981/19810316-19810322.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 4)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/711876.0.0",
+            "dataSha256": "06e5ed2cf4b1951c40ae25047177f07475839622d6ba03e8c5e67ab39a101b29"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_REVIEW24_19820405",
+      "winter": "1981–82",
+      "winterEnd": 1982,
+      "start": "1982-04-05",
+      "end": "1982-04-08",
+      "title": "April 6–7, 1982 Northeast blizzard",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS Albany reports 17.7 inches at Albany, with heavy snow, strong winds and thunder closing schools, offices and highways. The storm has a Northeast Snowfall Impact Scale rating of Category 2.",
+      "notes": "The inland low crossed the southern Plains and Ohio Valley. A second center developed along the Carolina and Virginia coastal front and became dominant on April 6.",
+      "sources": [
+        {
+          "label": "NWS Albany historical winter storms",
+          "url": "https://www.weather.gov/aly/majorwinterstorms"
+        },
+        {
+          "label": "Kocin and Uccellini, April 1982 case and surface analyses",
+          "url": "https://ntrs.nasa.gov/api/citations/19850019161/downloads/19850019161.pdf?attachment=true"
+        },
+        {
+          "label": "NOAA Daily Weather Maps, April 5–8",
+          "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1982/19820405-19820411.djvu"
+        }
+      ],
+      "track": {
+        "method": "Positions and pressures are selected native 0.25° final ERA5 sea-level pressure minima. Fix labels identify where an archived surface analysis was used for comparison. The remaining fixes link to their ERA5 pressure fields.",
+        "coverage": "The dashed path ends near western Pennsylvania. The main path begins near Chesapeake Bay at 09Z April 6, then follows the explosive deepening south of New England and into the Maritimes.",
+        "positionResolutionDegrees": 0.25,
+        "points": [
+          {
+            "validUtc": "1982-04-06T09:00:00Z",
+            "lat": 38,
+            "lon": -76,
+            "hpa": 993.8,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721089.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "10ec940c573413dd265d5739dd26585ec8b6010543dcd03fc8a20973c0c80c54"
+          },
+          {
+            "validUtc": "1982-04-06T12:00:00Z",
+            "lat": 38.75,
+            "lon": -74.75,
+            "hpa": 989.2,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1982/19820405-19820411.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 3)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721092.0.0",
+            "dataSha256": "cd378d79c91db6d7e63916441ec89855e61527676747c4675e67b5282140e6ea"
+          },
+          {
+            "validUtc": "1982-04-06T18:00:00Z",
+            "lat": 40,
+            "lon": -72,
+            "hpa": 978.0,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721098.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "44b083f6cbe808d128c6dcbb1a89d4e445e655cb5edd5e6194b029ac788a0714"
+          },
+          {
+            "validUtc": "1982-04-07T00:00:00Z",
+            "lat": 41.5,
+            "lon": -69.5,
+            "hpa": 967.0,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721104.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "8c143e9db73194afbf721632ff1f33aa84c2597442780a59c047313f63d52a14"
+          },
+          {
+            "validUtc": "1982-04-07T06:00:00Z",
+            "lat": 42,
+            "lon": -67.25,
+            "hpa": 962.8,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721110.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "28967ea60df2126454b814dcda55ae361ee571a96d71b23f47c1e905251b888d"
+          },
+          {
+            "validUtc": "1982-04-07T12:00:00Z",
+            "lat": 43,
+            "lon": -65.5,
+            "hpa": 966.8,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1982/19820405-19820411.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 4)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721116.0.0",
+            "dataSha256": "02a0c060779e1a7a474d90040bdbb9dbf6efb4d89801c750cf925b4aed3487c9"
+          },
+          {
+            "validUtc": "1982-04-07T18:00:00Z",
+            "lat": 44,
+            "lon": -64.5,
+            "hpa": 968.6,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721122.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "68e8075f935b50bb11a60c964aad5fcc4d3c3e16aee133af90a21af35abf589f"
+          },
+          {
+            "validUtc": "1982-04-08T00:00:00Z",
+            "lat": 44.75,
+            "lon": -63.75,
+            "hpa": 972.5,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721128.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "70baa61e49aff50ad7c235bf7b0630c4d12b2ec78035b72d31182a5a6b5b91a2"
+          },
+          {
+            "validUtc": "1982-04-08T06:00:00Z",
+            "lat": 45.25,
+            "lon": -63,
+            "hpa": 974.2,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721134.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "16de0963682eb99bf27a03f429d2ab7e9570cbf77058518da1439d0f66ad9408"
+          },
+          {
+            "validUtc": "1982-04-08T12:00:00Z",
+            "lat": 45.75,
+            "lon": -62.25,
+            "hpa": 977.0,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1982/19820405-19820411.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 5)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721140.0.0",
+            "dataSha256": "a09de98c70a52eb4dab53ddd52755f872f6627facd78f1eeb00ca821b45f6310"
+          }
+        ],
+        "parent": {
+          "label": "Earlier southern Plains and Ohio Valley low",
+          "points": [
+            {
+              "validUtc": "1982-04-05T00:00:00Z",
+              "lat": 34.75,
+              "lon": -100,
+              "hpa": 996.1,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721056.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "44384b0650054698186f72a7ae5262e749e9c3f1c9171a435e71fdf784ea9080"
+            },
+            {
+              "validUtc": "1982-04-05T06:00:00Z",
+              "lat": 36.5,
+              "lon": -99,
+              "hpa": 995.8,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721062.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "dc33578cf461ec490b53c2bc6bccf2ea5f1bcef52db9d76be915984f5ef37ef6"
+            },
+            {
+              "validUtc": "1982-04-05T12:00:00Z",
+              "lat": 36.25,
+              "lon": -95.75,
+              "hpa": 999.2,
+              "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1982/19820405-19820411.djvu",
+              "sourceLabel": "NOAA Daily Weather Maps (page 2)",
+              "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721068.0.0",
+              "dataSha256": "9259669cb3b277a9d9184ba02641af7b5efa17367e8fbe84c46149553b90fbe2"
+            },
+            {
+              "validUtc": "1982-04-05T15:00:00Z",
+              "lat": 37,
+              "lon": -93.25,
+              "hpa": 1001.0,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721071.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "2c186e7194548abab6d06b8d995827e40d26a8b85e0c45b2357f6782c46073ad"
+            },
+            {
+              "validUtc": "1982-04-05T18:00:00Z",
+              "lat": 38.25,
+              "lon": -90.25,
+              "hpa": 1000.5,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721074.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "044c0a5be60cf2382b7b1ed2aa8f5b6715d371756cc6ab671ca81970bae03e43"
+            },
+            {
+              "validUtc": "1982-04-05T21:00:00Z",
+              "lat": 38.75,
+              "lon": -88.25,
+              "hpa": 997.9,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721077.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "c276faef59c8891aa8e32a1242220be52ad571be3b0fcf2ead7f95eb07080a72"
+            },
+            {
+              "validUtc": "1982-04-06T00:00:00Z",
+              "lat": 38.75,
+              "lon": -86.5,
+              "hpa": 996.6,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721080.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "9ddb03641b22dab113aa829ccb275ffdbbdb82f00b56689155a67930b487f76c"
+            },
+            {
+              "validUtc": "1982-04-06T03:00:00Z",
+              "lat": 39,
+              "lon": -84,
+              "hpa": 993.9,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721083.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "bad066031c286c01467fbd62e0391704ed1608aac2eb1078268d758916b159e8"
+            },
+            {
+              "validUtc": "1982-04-06T06:00:00Z",
+              "lat": 40.25,
+              "lon": -82,
+              "hpa": 989.2,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721086.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "554daf20206d3727fc790d9fb10bdc62cc938b180673b61c0e358ffa957bde3d"
+            },
+            {
+              "validUtc": "1982-04-06T09:00:00Z",
+              "lat": 40.75,
+              "lon": -80.75,
+              "hpa": 987.0,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/721089.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "10ec940c573413dd265d5739dd26585ec8b6010543dcd03fc8a20973c0c80c54"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_E47_19821024",
+      "winter": "1982–83",
+      "winterEnd": 1983,
+      "start": "1982-10-23",
+      "end": "1982-10-26",
+      "title": "October 24–26, 1982 Atlantic coastal storm",
+      "classification": "noreaster",
+      "hazards": [
+        "coastal flood",
+        "wind"
+      ],
+      "impact": "NOAA reports damaging winds, high tides and waves, widespread beach erosion and structural damage along the Mid-Atlantic coast. NWS documented storm-force gusts near the entrance to Chesapeake Bay.",
+      "notes": "The original NWS review traces low development along the front east of southern Florida, near the northern Bahamas. Its 12Z October 24 analysis places the low farther east than the corresponding ERA5 minimum.",
+      "sources": [
+        {
+          "label": "NOAA Storm Data, Atlantic coastal storm summary",
+          "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/pub-pdf/storm_1982_10.pdf#page=7"
+        },
+        {
+          "label": "NWS Washington event chronology and surface analyses",
+          "url": "https://nwafiles.nwas.org/file/nwafiles/digest/papers/1984/Vol09No1/1984v009no01-Caldwell.pdf"
+        },
+        {
+          "label": "NOAA Daily Weather Maps, October 23–24",
+          "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1982/19821018-19821024.djvu"
+        },
+        {
+          "label": "NOAA Daily Weather Maps, October 25–26",
+          "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1982/19821025-19821031.djvu"
+        }
+      ],
+      "track": {
+        "method": "Positions and pressures are selected native 0.25° final ERA5 sea-level pressure minima. Fix labels identify where an archived surface analysis was used for comparison. The remaining fixes link to their ERA5 pressure fields.",
+        "coverage": "The plot traces the low from near Florida to the Virginia Capes and then east. A gap marks competing centers along the early frontal trough.",
+        "positionResolutionDegrees": 0.25,
+        "points": [
+          {
+            "validUtc": "1982-10-23T21:00:00Z",
+            "lat": 25.25,
+            "lon": -80,
+            "hpa": 1009.6,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725901.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "a163560d640dc8f8c2c23bcb7c4107f99dad4ce7c4a9adfdeac80fbcb7ebf8b9"
+          },
+          {
+            "validUtc": "1982-10-24T00:00:00Z",
+            "lat": 26.25,
+            "lon": -78,
+            "hpa": 1009.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725904.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "9a96265319f8417abe6b19af3fda140f8b7c8c4c916fc9edd886f077ab1321f0"
+          },
+          {
+            "validUtc": "1982-10-24T06:00:00Z",
+            "lat": 30.5,
+            "lon": -79,
+            "hpa": 1008.0,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725910.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "bc49e33a8ec84022491bf50cab82b61c9818bc3c0d15e18cdd5a8c23e9e1a3fe",
+            "breakBefore": true
+          },
+          {
+            "validUtc": "1982-10-24T09:00:00Z",
+            "lat": 31.5,
+            "lon": -77.75,
+            "hpa": 1005.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725913.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "58008a996f1188807e19ba623e90078a856523ae6bc40803426ad2aa9ebcc634"
+          },
+          {
+            "validUtc": "1982-10-24T12:00:00Z",
+            "lat": 31.75,
+            "lon": -77.5,
+            "hpa": 1003.1,
+            "sourceUrl": "https://nwafiles.nwas.org/file/nwafiles/digest/papers/1984/Vol09No1/1984v009no01-Caldwell.pdf#page=5",
+            "sourceLabel": "NWS case analysis (figure 4)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725916.0.0",
+            "dataSha256": "9d4a1e3240d9ba3b536bdec9397cb78616257f6699f48deaeb14dfc4e5dde864"
+          },
+          {
+            "validUtc": "1982-10-24T18:00:00Z",
+            "lat": 32,
+            "lon": -77.25,
+            "hpa": 1000.9,
+            "sourceUrl": "https://nwafiles.nwas.org/file/nwafiles/digest/papers/1984/Vol09No1/1984v009no01-Caldwell.pdf#page=6",
+            "sourceLabel": "NWS case analysis (figure 6)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725922.0.0",
+            "dataSha256": "a4326cc6003e9715a795adf9164639d210b2d18f93276680b465e1004db545af"
+          },
+          {
+            "validUtc": "1982-10-25T00:00:00Z",
+            "lat": 32.75,
+            "lon": -76.75,
+            "hpa": 999.1,
+            "sourceUrl": "https://nwafiles.nwas.org/file/nwafiles/digest/papers/1984/Vol09No1/1984v009no01-Caldwell.pdf#page=7",
+            "sourceLabel": "NWS case analysis (figure 8)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725928.0.0",
+            "dataSha256": "7aed31232e68932df278ebb815f3849e89152b384992796c97c53a646b20b868"
+          },
+          {
+            "validUtc": "1982-10-25T03:00:00Z",
+            "lat": 33.25,
+            "lon": -76.75,
+            "hpa": 999.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725931.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "54d9c40d4a00d4856306190c391d9fef1cb1f94292e803df90c8f316f76e8ccb"
+          },
+          {
+            "validUtc": "1982-10-25T06:00:00Z",
+            "lat": 34,
+            "lon": -76.75,
+            "hpa": 998.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725934.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "3b63f1a8d2d38be589cb67095bbe4a0fc5ee6e9d8e532b752c30a74588c9e852"
+          },
+          {
+            "validUtc": "1982-10-25T09:00:00Z",
+            "lat": 34.75,
+            "lon": -76.25,
+            "hpa": 998.3,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725937.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "ba8c3ce766f5d33ee801936a57902af44e3d99138ce4ffc4cf0c0ac2debd40b2"
+          },
+          {
+            "validUtc": "1982-10-25T12:00:00Z",
+            "lat": 35.5,
+            "lon": -76,
+            "hpa": 1001.0,
+            "sourceUrl": "https://nwafiles.nwas.org/file/nwafiles/digest/papers/1984/Vol09No1/1984v009no01-Caldwell.pdf#page=8",
+            "sourceLabel": "NWS case analysis (figure 9)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725940.0.0",
+            "dataSha256": "f88c162f53225998df8e5173bd7d5d88b1f93210bde85815544a28cac3c7ec1e"
+          },
+          {
+            "validUtc": "1982-10-25T18:00:00Z",
+            "lat": 36.75,
+            "lon": -76.25,
+            "hpa": 1002.0,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725946.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "6c72e1986fa5eb25dccb78dce1871a6def50fe4479459b1a6a02c9385c41cff4"
+          },
+          {
+            "validUtc": "1982-10-26T00:00:00Z",
+            "lat": 37.25,
+            "lon": -75.75,
+            "hpa": 1005.1,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725952.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "8a2c650806480dd13e56459f7175e3c55f1eeebe4bd10e13a4d482ba8674bdfa"
+          },
+          {
+            "validUtc": "1982-10-26T06:00:00Z",
+            "lat": 37.25,
+            "lon": -75,
+            "hpa": 1006.6,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725958.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "5db5bf799e6200e6ea56d4cd2055153898eb1aa8ed635f8fd4b387ebdfaba89a"
+          },
+          {
+            "validUtc": "1982-10-26T12:00:00Z",
+            "lat": 37.75,
+            "lon": -72.5,
+            "hpa": 1009.9,
+            "sourceUrl": "https://nwafiles.nwas.org/file/nwafiles/digest/papers/1984/Vol09No1/1984v009no01-Caldwell.pdf#page=9",
+            "sourceLabel": "NWS case analysis (figure 11)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725964.0.0",
+            "dataSha256": "c89c04b5d12be0777c82b427566aa0c0aedce981c7dc87f78919d476266f9669"
+          },
+          {
+            "validUtc": "1982-10-26T18:00:00Z",
+            "lat": 38,
+            "lon": -69.75,
+            "hpa": 1009.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/725970.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "230ffe9e48a8190885625317fba3d9a1099fdd0998733af8fe9534361eff505a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_19830211",
+      "winter": "1982–83",
+      "winterEnd": 1983,
+      "start": "1983-02-09",
+      "end": "1983-02-13",
+      "title": "February 10–12, 1983 Megalopolitan snowstorm",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS documents heavy snow from the central Appalachians through the Northeast urban corridor. The historical analysis reports 22.8 inches at Dulles Airport and Baltimore and 21.3 inches at Philadelphia.",
+      "notes": "The early track starts near the western Gulf coast and passes through the lower Mississippi Valley. A gap marks a shift between competing minima in the northern Gulf. The later center crosses northern Florida and proceeds up the Atlantic coast.",
+      "sources": [
+        {
+          "label": "NWS Charleston, West Virginia event review",
+          "url": "https://www.weather.gov/rlx/feb83"
+        },
+        {
+          "label": "Kocin and Uccellini, February 1983 case and snowfall analysis",
+          "url": "https://ntrs.nasa.gov/api/citations/19850019161/downloads/19850019161.pdf?attachment=true"
+        },
+        {
+          "label": "NOAA Daily Weather Maps, February 9–13",
+          "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830207-19830213.djvu"
+        }
+      ],
+      "track": {
+        "method": "Positions and pressures are selected native 0.25° final ERA5 sea-level pressure minima. Fix labels identify where an archived surface analysis was used for comparison. The remaining fixes link to their ERA5 pressure fields.",
+        "coverage": "Plotted fixes cover the Gulf development, Atlantic coastal snowfall phase, and the offshore deepening east of New England.",
+        "positionResolutionDegrees": 0.25,
+        "points": [
+          {
+            "validUtc": "1983-02-09T12:00:00Z",
+            "lat": 26,
+            "lon": -98.75,
+            "hpa": 1006.9,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830207-19830213.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 4)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728508.0.0",
+            "dataSha256": "b2ed8ac4a75076c6aac7086f962d5ed303e7028c8caf9d3058f53bdfadfd2432"
+          },
+          {
+            "validUtc": "1983-02-09T18:00:00Z",
+            "lat": 28.25,
+            "lon": -96.25,
+            "hpa": 1005.8,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728514.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "24162e36bdd9b31448ccd9ac2c5278269eb6eac1c1f6d905a49cf271e253ecbd"
+          },
+          {
+            "validUtc": "1983-02-09T21:00:00Z",
+            "lat": 27.75,
+            "lon": -94.5,
+            "hpa": 1004.0,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728517.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "b88be5ba6a08e2413406816fe0e96be37d88a0bffa670056a4588733769d61ba"
+          },
+          {
+            "validUtc": "1983-02-10T00:00:00Z",
+            "lat": 29.5,
+            "lon": -94,
+            "hpa": 1004.3,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728520.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "b65633301f63c98586624c2671a1d8482dfe17d61e0bf2a270fad100b3d3efe5"
+          },
+          {
+            "validUtc": "1983-02-10T06:00:00Z",
+            "lat": 28.75,
+            "lon": -91,
+            "hpa": 1001.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728526.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "8e9a2072a4250eaa69bc31e3ff6a54aad53dbf90e6eddfaf60aec9344957fe8a"
+          },
+          {
+            "validUtc": "1983-02-10T12:00:00Z",
+            "lat": 30.25,
+            "lon": -88.5,
+            "hpa": 1001.9,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830207-19830213.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 5)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728532.0.0",
+            "dataSha256": "70ceab03c99972ca329b961573fb7423908f3319024628dd490178e25a0efe37"
+          },
+          {
+            "validUtc": "1983-02-10T18:00:00Z",
+            "lat": 28.5,
+            "lon": -85.25,
+            "hpa": 1000.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728538.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "ef0182413901145ed9f1c4471718b6ac9bb124eecd5582b9382f6b089ac443c8",
+            "breakBefore": true
+          },
+          {
+            "validUtc": "1983-02-10T21:00:00Z",
+            "lat": 29.25,
+            "lon": -83.75,
+            "hpa": 998.1,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728541.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "e4b5c057c50abb6e025311716614815b964c86fb537fd41f889bf5be85e999e1"
+          },
+          {
+            "validUtc": "1983-02-11T00:00:00Z",
+            "lat": 29.75,
+            "lon": -82.75,
+            "hpa": 1003.6,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728544.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "af62791cca97ec24ee0426d7ef9f22efa0c2af40d2864d6af277565eedaeb155"
+          },
+          {
+            "validUtc": "1983-02-11T03:00:00Z",
+            "lat": 30.5,
+            "lon": -81.25,
+            "hpa": 1003.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728547.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "49a50d8c4c859aeb17bf5c57d86b8e091c1032ec4250da852c5f9153f5591a4a"
+          },
+          {
+            "validUtc": "1983-02-11T06:00:00Z",
+            "lat": 32,
+            "lon": -78,
+            "hpa": 1001.3,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728550.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "3897a07f55fedd88c19873e5d763da7c8e552b850519bd95a21bc71a9a04b99a"
+          },
+          {
+            "validUtc": "1983-02-11T12:00:00Z",
+            "lat": 33.25,
+            "lon": -76,
+            "hpa": 1001.5,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830207-19830213.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 6)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728556.0.0",
+            "dataSha256": "3783e344a7028df4ecfc2579128169b67499a7747b010fc7f7ad8b102ba16e50"
+          },
+          {
+            "validUtc": "1983-02-11T18:00:00Z",
+            "lat": 36,
+            "lon": -75.5,
+            "hpa": 1000.0,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728562.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "36b8dcb361d5a7463e49eb8be57a0a3008239dfc267d8fd96cace9353613567e"
+          },
+          {
+            "validUtc": "1983-02-12T00:00:00Z",
+            "lat": 37.5,
+            "lon": -72.25,
+            "hpa": 999.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728568.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "e72e6d19fa152cb5636ebe4b82ad4eb8b9ebd90072202c5887974f7ef05effb7"
+          },
+          {
+            "validUtc": "1983-02-12T06:00:00Z",
+            "lat": 38.75,
+            "lon": -71.75,
+            "hpa": 996.1,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728574.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "086f801f97fafe840a76650e62a238ef121c28099fd68fed01b899e66c81e884"
+          },
+          {
+            "validUtc": "1983-02-12T12:00:00Z",
+            "lat": 40,
+            "lon": -69.5,
+            "hpa": 996.8,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830207-19830213.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 7)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728580.0.0",
+            "dataSha256": "a5d67b75d85a24d19f78a4be813fe7f84b6cb46106785288bf94c51f79a366d9"
+          },
+          {
+            "validUtc": "1983-02-12T18:00:00Z",
+            "lat": 40.5,
+            "lon": -67.25,
+            "hpa": 995.1,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728586.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "448ecd0dc12f79ac5b8cd376886e59c93134ae4b270207a2d394a53e846e9ad2"
+          },
+          {
+            "validUtc": "1983-02-13T00:00:00Z",
+            "lat": 43.25,
+            "lon": -61,
+            "hpa": 994.0,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728592.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "32a9b697ab3da0c1d752d76783e503f937953479e4c0a9167da26565e0a46def"
+          },
+          {
+            "validUtc": "1983-02-13T06:00:00Z",
+            "lat": 44.25,
+            "lon": -58.25,
+            "hpa": 988.6,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/728598.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "ed77c2e72af37523e18c5da35e4ac2d234aa534c675c75b41fa8e6d9d7615702"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_E47_19830317",
+      "winter": "1982–83",
+      "winterEnd": 1983,
+      "start": "1983-03-16",
+      "end": "1983-03-20",
+      "title": "March 17–19, 1983 Gulf-to-Carolinas nor’easter",
+      "classification": "noreaster",
+      "hazards": [
+        "coastal flood",
+        "wind"
+      ],
+      "impact": "North Carolina Storm Data documents gales, flooding, severe erosion and overwash that closed Highway 12 between Hatteras and Nags Head.",
+      "notes": "The daily analyses show an early western Gulf low and later deepening farther east. The main low crossed northern Florida, moved along the South Carolina coast, then turned inland through the Mid-Atlantic.",
+      "sources": [
+        {
+          "label": "NOAA Storm Data, North Carolina",
+          "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/pub-pdf/storm_1983_03.pdf#page=19"
+        },
+        {
+          "label": "NOAA Storm Data, South Carolina",
+          "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/pub-pdf/storm_1983_03.pdf#page=21"
+        },
+        {
+          "label": "NOAA Daily Weather Maps, March 16–20",
+          "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830314-19830320.djvu"
+        }
+      ],
+      "track": {
+        "method": "Positions and pressures are selected native 0.25° final ERA5 sea-level pressure minima. Fix labels identify where an archived surface analysis was used for comparison. The remaining fixes link to their ERA5 pressure fields.",
+        "coverage": "The dashed segment shows the earlier western Gulf low. The solid track starts with the stronger central Gulf center and ends as the coastal low moves farther inland.",
+        "positionResolutionDegrees": 0.25,
+        "points": [
+          {
+            "validUtc": "1983-03-16T21:00:00Z",
+            "lat": 25.75,
+            "lon": -88.25,
+            "hpa": 980.5,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729357.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "7999555618704794659a14bae1ac79591619f054cafbd0949a9d9bccd37bcbe6"
+          },
+          {
+            "validUtc": "1983-03-17T00:00:00Z",
+            "lat": 27,
+            "lon": -87.5,
+            "hpa": 981.5,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729360.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "9d3b79c52ce0c74762bf7dba5b1c2f1f24366e3a321e152836412d11d5f5200e"
+          },
+          {
+            "validUtc": "1983-03-17T03:00:00Z",
+            "lat": 27.75,
+            "lon": -88,
+            "hpa": 980.4,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729363.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "3bb24feccaece30d03f0c3ef6f92932bbb23ceca6fda7cfa570f3e921dd0126a"
+          },
+          {
+            "validUtc": "1983-03-17T06:00:00Z",
+            "lat": 27.75,
+            "lon": -88,
+            "hpa": 977.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729366.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "bb2b5636ef59af0b22ec048651f1770bad78c2a35c61278dae07f0a4f0d1e4d7"
+          },
+          {
+            "validUtc": "1983-03-17T12:00:00Z",
+            "lat": 27.75,
+            "lon": -87.5,
+            "hpa": 979.8,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830314-19830320.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 5)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729372.0.0",
+            "dataSha256": "2786fcdf6580a2f8ddc80ded834d693495c43133a7f6f7e3b942a608ed27cfdc"
+          },
+          {
+            "validUtc": "1983-03-17T18:00:00Z",
+            "lat": 27.5,
+            "lon": -85.75,
+            "hpa": 982.4,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729378.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "9529379e634000e58c6068b379a3d6cceb88ae68ee53c8a64cf2fc8b84dbd3c0"
+          },
+          {
+            "validUtc": "1983-03-18T00:00:00Z",
+            "lat": 28.25,
+            "lon": -83.5,
+            "hpa": 985.6,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729384.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "65ef00411d9360d8646b389d64f1bd9011e798a5025b17c75eba3d34d15203b9"
+          },
+          {
+            "validUtc": "1983-03-18T03:00:00Z",
+            "lat": 29,
+            "lon": -82.5,
+            "hpa": 988.2,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729387.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "c7bf9326ab6e30ccb971aa4886e55ba730177436b985c42c86584eb29f8932da"
+          },
+          {
+            "validUtc": "1983-03-18T06:00:00Z",
+            "lat": 29.75,
+            "lon": -81.25,
+            "hpa": 988.4,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729390.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "ff00781c44d2407ca60d7b51ff7043ead12f07d8a5fe0503852812cf59a99924"
+          },
+          {
+            "validUtc": "1983-03-18T12:00:00Z",
+            "lat": 32,
+            "lon": -79,
+            "hpa": 989.2,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830314-19830320.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 6)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729396.0.0",
+            "dataSha256": "2ea2964448632516a9f539314f647a8b9cc527603bc43ad220b64286193a0236"
+          },
+          {
+            "validUtc": "1983-03-18T15:00:00Z",
+            "lat": 33,
+            "lon": -78.5,
+            "hpa": 990.5,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729399.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "e910b5f5761f4a23a86828223ffe7f7b8b50f5526035d5c76472308199b85b6f"
+          },
+          {
+            "validUtc": "1983-03-18T18:00:00Z",
+            "lat": 34.25,
+            "lon": -78.25,
+            "hpa": 989.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729402.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "ed222748fad87635b4f66cd9933b9d6704ed65784b1c8870eca02247fb725179"
+          },
+          {
+            "validUtc": "1983-03-19T00:00:00Z",
+            "lat": 36.25,
+            "lon": -78.25,
+            "hpa": 990.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729408.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "e6aa25bc74fd17b443da28351a06a05e82d09768805aa2f74b6370d5893f2a76"
+          },
+          {
+            "validUtc": "1983-03-19T06:00:00Z",
+            "lat": 38,
+            "lon": -77.5,
+            "hpa": 990.3,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729414.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "eed4cb2804ae50e51f9eaf5f4f3b1894d8224d70e31dcdcde2e36ffd6cca6349"
+          },
+          {
+            "validUtc": "1983-03-19T12:00:00Z",
+            "lat": 39.75,
+            "lon": -77.25,
+            "hpa": 991.7,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830314-19830320.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 7)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729420.0.0",
+            "dataSha256": "c9ef0b89f7e87f04c6bbba146e88b3ae2bf3352531ae8d07290b7d98bc4a35f4"
+          },
+          {
+            "validUtc": "1983-03-19T18:00:00Z",
+            "lat": 41.75,
+            "lon": -77,
+            "hpa": 991.6,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729426.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "f869fef6b0f47bc7d32425599de30982917dd8516603e51870084c7a8ef81f57"
+          },
+          {
+            "validUtc": "1983-03-20T00:00:00Z",
+            "lat": 43,
+            "lon": -76,
+            "hpa": 991.8,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729432.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "5d8d77d55dcf981bbedaacd6bbfbecc944bcd3ab9212300f74e8115e6cede043"
+          }
+        ],
+        "parent": {
+          "label": "Earlier western Gulf low",
+          "points": [
+            {
+              "validUtc": "1983-03-16T12:00:00Z",
+              "lat": 26.25,
+              "lon": -95,
+              "hpa": 994.5,
+              "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830314-19830320.djvu",
+              "sourceLabel": "NOAA Daily Weather Maps (page 4)",
+              "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729348.0.0",
+              "dataSha256": "e6fff72d592534a53ed0386a374fde5fa9a51499b870587c5478ad1b85bc7764"
+            },
+            {
+              "validUtc": "1983-03-16T18:00:00Z",
+              "lat": 26,
+              "lon": -93,
+              "hpa": 995.1,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729354.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "8541966564575bfbf3ff68ff1fde3a938432cabfe99cb900c87b73b95f96fb1a"
+            },
+            {
+              "validUtc": "1983-03-16T21:00:00Z",
+              "lat": 27.25,
+              "lon": -93.75,
+              "hpa": 993.1,
+              "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/729357.0.0",
+              "sourceLabel": "ERA5 pressure field",
+              "dataSha256": "7999555618704794659a14bae1ac79591619f054cafbd0949a9d9bccd37bcbe6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_REVIEW24_19830418",
+      "winter": "1982–83",
+      "winterEnd": 1983,
+      "start": "1983-04-18",
+      "end": "1983-04-20",
+      "title": "April 18–20, 1983 Mid-Atlantic coastal storm",
+      "classification": "noreaster",
+      "hazards": [
+        "snow",
+        "wind"
+      ],
+      "impact": "Maryland Storm Data describes late-season snow early on April 20, with up to 4 inches at higher elevations and major rush-hour delays around Baltimore.",
+      "notes": "The low moved from the Carolinas offshore and then turned west near Long Island and the New Jersey coast. The same center turned back east on April 20. A separate low near the Canadian Maritimes remained farther north.",
+      "sources": [
+        {
+          "label": "NOAA Storm Data, Maryland",
+          "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/pub-pdf/storm_1983_04.pdf#page=16"
+        },
+        {
+          "label": "NOAA Daily Weather Maps, April 18–21",
+          "url": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830418-19830424.djvu"
+        }
+      ],
+      "track": {
+        "method": "Positions and pressures are selected native 0.25° final ERA5 sea-level pressure minima. Fix labels identify where an archived surface analysis was used for comparison. The remaining fixes link to their ERA5 pressure fields.",
+        "coverage": "The plotted sequence shows both turns of the coastal center through April 20. The NOAA daily charts provide comparison at 12Z on April 19 and 20.",
+        "positionResolutionDegrees": 0.25,
+        "points": [
+          {
+            "validUtc": "1983-04-18T18:00:00Z",
+            "lat": 34.25,
+            "lon": -81.25,
+            "hpa": 1002.2,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730146.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "29bf413cef96ff2c10b9a1df4b21c772fd7c8c39cbcba17579eaada0d9e9fe08"
+          },
+          {
+            "validUtc": "1983-04-18T21:00:00Z",
+            "lat": 34.75,
+            "lon": -78,
+            "hpa": 998.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730149.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "52dda20006b5e58a71452b63bd6a5c99dbbfe884fac8d6eeb4a34059f6ab9e33"
+          },
+          {
+            "validUtc": "1983-04-19T00:00:00Z",
+            "lat": 35,
+            "lon": -76.25,
+            "hpa": 998.3,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730152.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "b57b0a2107b92980d71b07739808d8256f9133ee4323f6b91a658b643b301834"
+          },
+          {
+            "validUtc": "1983-04-19T03:00:00Z",
+            "lat": 35.75,
+            "lon": -74.5,
+            "hpa": 996.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730155.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "e36375ed05bc76bb4152197d96cb858466beb8808a5e008635d4704ab9b35763"
+          },
+          {
+            "validUtc": "1983-04-19T06:00:00Z",
+            "lat": 36.25,
+            "lon": -73.75,
+            "hpa": 993.8,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730158.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "4f2a29b69a3b6324885b2fed0693e97abdc9fc457c9e6b766fb006538bc8b391"
+          },
+          {
+            "validUtc": "1983-04-19T12:00:00Z",
+            "lat": 38.25,
+            "lon": -72.25,
+            "hpa": 989.4,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830418-19830424.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 3)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730164.0.0",
+            "dataSha256": "feec8e01189bab4347b3202fde3dd4caf4ca4c7a6de04c775087f91656796856"
+          },
+          {
+            "validUtc": "1983-04-19T15:00:00Z",
+            "lat": 39.75,
+            "lon": -72.5,
+            "hpa": 987.8,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730167.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "4cd223ab1df9bd0db2f49c1b3b06389011734c0f92df9bb0baaed1e4c2887472"
+          },
+          {
+            "validUtc": "1983-04-19T18:00:00Z",
+            "lat": 40.75,
+            "lon": -73,
+            "hpa": 987.1,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730170.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "3e68e27fcb912ac0da55b3d1df65b39d84463401d4f8c59b6474262b17319241"
+          },
+          {
+            "validUtc": "1983-04-19T21:00:00Z",
+            "lat": 41,
+            "lon": -73.5,
+            "hpa": 987.5,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730173.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "a800b57ad2b7c2b34518c847b65b53f005eda4c788fdc0258d4bf762df20c7a3"
+          },
+          {
+            "validUtc": "1983-04-20T00:00:00Z",
+            "lat": 40.75,
+            "lon": -73.75,
+            "hpa": 987.9,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730176.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "5c216b763b8be377c0fe46f19e3086b2e50cc4150cae14103e544cee0eb196af"
+          },
+          {
+            "validUtc": "1983-04-20T03:00:00Z",
+            "lat": 40.75,
+            "lon": -74,
+            "hpa": 988.5,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730179.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "f3bdca8f3933fc3e7542de144a86919fcf7fdd731f3485843d388a268f8ad08a"
+          },
+          {
+            "validUtc": "1983-04-20T06:00:00Z",
+            "lat": 40.5,
+            "lon": -74,
+            "hpa": 988.1,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730182.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "b6d25cb24a6795d2c0c235ed32faa0be5631ed4c196af8905b836a99847335d4"
+          },
+          {
+            "validUtc": "1983-04-20T09:00:00Z",
+            "lat": 40.5,
+            "lon": -73.5,
+            "hpa": 988.1,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730185.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "c0e569b5cb80fb700a6945d67eab8d36ec1363bc0109ae6dc17bbfb4460d3660"
+          },
+          {
+            "validUtc": "1983-04-20T12:00:00Z",
+            "lat": 40.5,
+            "lon": -72.75,
+            "hpa": 990.6,
+            "sourceUrl": "https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1983/19830418-19830424.djvu",
+            "sourceLabel": "NOAA Daily Weather Maps (page 4)",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730188.0.0",
+            "dataSha256": "77c55bce25a96f6d0580592e9c22abb85d12f1f9101175177d2e1a85d391f51a"
+          },
+          {
+            "validUtc": "1983-04-20T15:00:00Z",
+            "lat": 41,
+            "lon": -72,
+            "hpa": 992.6,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730191.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "a5a8cf016200a2335067b22b7dab6d059fbd7b0208364efab9340ae267f8020d"
+          },
+          {
+            "validUtc": "1983-04-20T18:00:00Z",
+            "lat": 41.75,
+            "lon": -72,
+            "hpa": 993.5,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/730194.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "3cc48bc4f7ab2fc1e7b0f99fba5bd156f5f4e5e7135d04b9a0d882c473d24759"
+          }
+        ]
+      }
     }
   ]
 }
