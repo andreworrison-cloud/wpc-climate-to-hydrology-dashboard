@@ -17,11 +17,19 @@
         "wind"
       ],
       "impact": "NOAA documents blizzard conditions, high winds and coastal flooding.",
-      "notes": "The published ERA5 sequence begins March 13 at 18 UTC and shows a later segment of the storm. The event dates include its earlier Gulf and Southeast impacts.",
+      "notes": "NOAA documented earlier development off south Texas, where a squall-line mesolow also formed. The plotted analysis begins with an identifiable Gulf minimum. Two ERA5 centers were present at Mar 13 18Z. The published track selects the eastern center, while a NOAA retrospective follows the center in eastern North Carolina. The intervening line is left open.",
       "sources": [
         {
           "label": "NWS event review",
           "url": "https://www.weather.gov/ilm/superstorm93"
+        },
+        {
+          "label": "NOAA service assessment, Chapter 2",
+          "url": "https://www.weather.gov/media/publications/assessments/Superstorm_March-93.pdf"
+        },
+        {
+          "label": "NOAA technical memo on the Gulf lows",
+          "url": "https://repository.library.noaa.gov/view/noaa/7261/noaa_7261_DS1.pdf"
         },
         {
           "label": "Figure 3 reproduction notebook",
@@ -33,53 +41,119 @@
         }
       ],
       "track": {
-        "method": "Chen et al. (2025), Figure 3 named ERA5 track",
+        "method": "Early fixes are selected 0.25° final ERA5 sea-level pressure minima reviewed against archived WPC/NMC surface analyses. The later segment is the Chen et al. (2025) Figure 3 named ERA5 track.",
         "positionResolutionDegrees": 0.25,
         "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1",
         "points": [
+          {
+            "validUtc": "1993-03-12T13:00:00Z",
+            "lat": 26.75,
+            "lon": -95.25,
+            "hpa": 1001.7,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/816925.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "28b9eaf3168e9785d58fdb92a5115c1aa62738bd5bc2d675702fc68f3c25e58a"
+          },
+          {
+            "validUtc": "1993-03-12T18:00:00Z",
+            "lat": 27.5,
+            "lon": -93,
+            "hpa": 997.7,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993031218z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/816930.0.0",
+            "dataSha256": "437443d104acd4cac7fb160e5a398eb672481da2252459f66061dcf7b7e01c90"
+          },
+          {
+            "validUtc": "1993-03-13T00:00:00Z",
+            "lat": 28.25,
+            "lon": -89.5,
+            "hpa": 990.3,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993031300z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/816936.0.0",
+            "dataSha256": "cb17fd4bb8416b5198c50035392b210a74ddaf5de4188444c25e76473c93ef3c"
+          },
+          {
+            "validUtc": "1993-03-13T06:00:00Z",
+            "lat": 30.75,
+            "lon": -85.25,
+            "hpa": 985.0,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993031306z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/816942.0.0",
+            "dataSha256": "2d93e2603ad2bee43498d00b8927e388e1906fc7181894cfabb1102f4ae1d0ec"
+          },
+          {
+            "validUtc": "1993-03-13T12:00:00Z",
+            "lat": 32.5,
+            "lon": -83.5,
+            "hpa": 972.5,
+            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993031312z.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/816948.0.0",
+            "dataSha256": "cab2883ca2634e52caf0ce6dc76276e53e226f12b8bd1b0620385070336b3134"
+          },
+          {
+            "validUtc": "1993-03-13T15:00:00Z",
+            "lat": 33.5,
+            "lon": -82.0,
+            "hpa": 969.1,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/816951.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataSha256": "f6ff000f70425e44d56a8a0dbaacc8149ed186510def627b954fdc26ea65ed98"
+          },
           {
             "validUtc": "1993-03-13T18:00:00Z",
             "lat": 37.0,
             "lon": -76.5,
             "hpa": 964.1,
-            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1"
+            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1",
+            "breakBefore": true,
+            "sourceLabel": "published ERA5 track"
           },
           {
             "validUtc": "1993-03-14T00:00:00Z",
             "lat": 39.0,
             "lon": -75.75,
             "hpa": 963.6,
-            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1"
+            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1",
+            "sourceLabel": "published ERA5 track"
           },
           {
             "validUtc": "1993-03-14T06:00:00Z",
             "lat": 40.5,
             "lon": -74.25,
             "hpa": 961.6,
-            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1"
+            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1",
+            "sourceLabel": "published ERA5 track"
           },
           {
             "validUtc": "1993-03-14T12:00:00Z",
             "lat": 43.5,
             "lon": -70.25,
             "hpa": 965.7,
-            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1"
+            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1",
+            "sourceLabel": "published ERA5 track"
           },
           {
             "validUtc": "1993-03-14T18:00:00Z",
             "lat": 48.5,
             "lon": -64.75,
             "hpa": 963.7,
-            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1"
+            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1",
+            "sourceLabel": "published ERA5 track"
           },
           {
             "validUtc": "1993-03-15T00:00:00Z",
             "lat": 50.0,
             "lon": -61.25,
             "hpa": 970.2,
-            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1"
+            "sourceUrl": "https://github.com/mann-research/KC-PNAS/tree/c18aa47929a2e76c33304794208103e876d3cef1",
+            "sourceLabel": "published ERA5 track"
           }
-        ]
+        ],
+        "coverage": "Gulf-to-Southeast track begins off south Texas on Mar 12 at 13Z. A gap marks the uncertain connection to the later Atlantic segment."
       }
     },
     {
@@ -167,7 +241,7 @@
         "wind"
       ],
       "impact": "Blizzard warnings covered the Delmarva Peninsula. Wilmington, Delaware recorded 25.8 inches of snow.",
-      "notes": "The map starts with the coastal Carolina low and ends east of the Mid-Atlantic. This was the first of the two February 2010 Mid-Atlantic storms.",
+      "notes": "A surface low lifted from the central Gulf Coast toward eastern Kentucky. A separate coastal low developed and intensified along the East Coast while the inland center persisted. The dashed line traces selected Gulf and inland centers. The pressure chart covers the coastal center.",
       "sources": [
         {
           "label": "NWS Mount Holly storm summary",
@@ -176,6 +250,14 @@
         {
           "label": "Coded surface analyses",
           "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2010-02-05&edate=2010-02-08&fmt=text&limit=400"
+        },
+        {
+          "label": "WPC storm review",
+          "url": "https://www.wpc.ncep.noaa.gov/winter_storm_summaries/graphics/2009_2010/Feb5_2010.pdf"
+        },
+        {
+          "label": "Early coded surface analyses",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2010-02-04&edate=2010-02-07&fmt=text&limit=400"
         }
       ],
       "track": {
@@ -225,7 +307,68 @@
             "hpa": 976,
             "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2010020706.gif"
           }
-        ]
+        ],
+        "coverage": "Two centers shown. The Gulf and inland parent is dashed. The numbered fixes follow the coastal low.",
+        "parent": {
+          "points": [
+            {
+              "validUtc": "2010-02-05T00:00:00Z",
+              "lat": 29,
+              "lon": -90,
+              "hpa": 1005,
+              "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2010020500.gif"
+            },
+            {
+              "validUtc": "2010-02-05T09:00:00Z",
+              "lat": 31,
+              "lon": -87,
+              "hpa": 1004,
+              "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2010020509.gif"
+            },
+            {
+              "validUtc": "2010-02-05T12:00:00Z",
+              "lat": 31,
+              "lon": -87,
+              "hpa": 1003,
+              "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2010020512.gif"
+            },
+            {
+              "validUtc": "2010-02-05T15:00:00Z",
+              "lat": 33,
+              "lon": -86,
+              "hpa": 1003,
+              "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2010020515.gif"
+            },
+            {
+              "validUtc": "2010-02-05T18:00:00Z",
+              "lat": 36,
+              "lon": -86,
+              "hpa": 1003,
+              "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2010020518.gif"
+            },
+            {
+              "validUtc": "2010-02-05T21:00:00Z",
+              "lat": 37,
+              "lon": -85,
+              "hpa": 999,
+              "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2010020521.gif"
+            },
+            {
+              "validUtc": "2010-02-06T00:00:00Z",
+              "lat": 37,
+              "lon": -85,
+              "hpa": 999,
+              "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2010020600.gif"
+            },
+            {
+              "validUtc": "2010-02-06T06:00:00Z",
+              "lat": 38,
+              "lon": -84,
+              "hpa": 997,
+              "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2010020606.gif"
+            }
+          ]
+        }
       }
     },
     {
@@ -255,6 +398,10 @@
         {
           "label": "Coded surface analyses",
           "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-22&edate=2016-01-25&fmt=text&limit=400"
+        },
+        {
+          "label": "WPC review of the inland low and coastal redevelopment",
+          "url": "https://www.wpc.ncep.noaa.gov/storm_summaries/event_reviews/2016/Historic_EasternUS_WinterStorm_Jan2016.pdf"
         }
       ],
       "track": {
@@ -297,7 +444,8 @@
             "hpa": 983,
             "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016012321.gif"
           }
-        ]
+        ],
+        "coverage": "Coastal redevelopment plotted. The earlier Texas and Deep South low is documented in the WPC review."
       }
     },
     {
@@ -314,7 +462,7 @@
         "wind"
       ],
       "impact": "Heavy snow and blizzard conditions affected parts of the Northeast, and the storm produced coastal flooding.",
-      "notes": "The map follows the deep offshore center. The weather-analysis sequence has a six-hour interval between January 4 at 21 UTC and January 5 at 03 UTC.",
+      "notes": "The numbered fixes follow the northern low from east of Florida past the Carolinas. WPC also analyzed a separate low to its south on Jan 3. The Jan 4 00Z analysis shows the intervening center at 993 hPa; Jan 4 06Z shows 978 hPa. The plotted early fixes use coded coordinates where available.",
       "sources": [
         {
           "label": "NWS New York event review",
@@ -323,6 +471,18 @@
         {
           "label": "Coded surface analyses",
           "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-01-03&edate=2018-01-07&fmt=text&limit=400"
+        },
+        {
+          "label": "NWS Albany storm evolution",
+          "url": "https://www.weather.gov/aly/4Jan18Snow"
+        },
+        {
+          "label": "Jan 4 00Z surface chart",
+          "url": "https://www.weather.gov/images/aly/Past_Events/2018/Jan%204%20Snow/sfc00Z4Jan.PNG"
+        },
+        {
+          "label": "NWS Newport/Morehead City case review",
+          "url": "https://www.weather.gov/mhx/Jan42018Snowstorm"
         }
       ],
       "track": {
@@ -330,6 +490,34 @@
         "positionResolutionDegrees": 0.1,
         "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-01-03&edate=2018-01-07&fmt=text&limit=400",
         "points": [
+          {
+            "validUtc": "2018-01-03T15:00:00Z",
+            "lat": 29.6,
+            "lon": -80.2,
+            "hpa": 1010,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018010315.gif"
+          },
+          {
+            "validUtc": "2018-01-03T18:00:00Z",
+            "lat": 30.1,
+            "lon": -79.0,
+            "hpa": 1004,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018010318.gif"
+          },
+          {
+            "validUtc": "2018-01-03T21:00:00Z",
+            "lat": 30.8,
+            "lon": -77.2,
+            "hpa": 997,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018010321.gif"
+          },
+          {
+            "validUtc": "2018-01-04T03:00:00Z",
+            "lat": 32.4,
+            "lon": -75.0,
+            "hpa": 989,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018010403.gif"
+          },
           {
             "validUtc": "2018-01-04T09:00:00Z",
             "lat": 35.3,
@@ -379,7 +567,8 @@
             "hpa": 950,
             "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018010506.gif"
           }
-        ]
+        ],
+        "coverage": "Atlantic track traced back to the northern low east of Florida on Jan 3 at 15Z."
       }
     },
     {
@@ -545,6 +734,48 @@
         "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2024-02-18&edate=2024-02-20&fmt=text&limit=400",
         "points": [
           {
+            "validUtc": "2024-02-18T00:00:00Z",
+            "lat": 27.2,
+            "lon": -85.5,
+            "hpa": 1008,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2024021800.gif"
+          },
+          {
+            "validUtc": "2024-02-18T03:00:00Z",
+            "lat": 26.1,
+            "lon": -85.4,
+            "hpa": 1009,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2024021803.gif"
+          },
+          {
+            "validUtc": "2024-02-18T06:00:00Z",
+            "lat": 25.5,
+            "lon": -84.0,
+            "hpa": 1009,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2024021806.gif"
+          },
+          {
+            "validUtc": "2024-02-18T09:00:00Z",
+            "lat": 25.2,
+            "lon": -84.0,
+            "hpa": 1008,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2024021809.gif"
+          },
+          {
+            "validUtc": "2024-02-18T12:00:00Z",
+            "lat": 24.7,
+            "lon": -85.4,
+            "hpa": 1008,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2024021812.gif"
+          },
+          {
+            "validUtc": "2024-02-18T15:00:00Z",
+            "lat": 25.2,
+            "lon": -84.0,
+            "hpa": 1008,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2024021815.gif"
+          },
+          {
             "validUtc": "2024-02-18T18:00:00Z",
             "lat": 25.2,
             "lon": -81.6,
@@ -579,7 +810,8 @@
             "hpa": 1007,
             "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2024021906.gif"
           }
-        ]
+        ],
+        "coverage": "The same analyzed frontal low is shown in the Gulf before it crossed southern Florida."
       }
     },
     {
@@ -1041,7 +1273,7 @@
         "wind"
       ],
       "impact": "Record snow in parts of southeastern NC and northeastern SC. Wakefield reports heavy eastern NC snow associated with rapid coastal deepening.",
-      "notes": "The map follows the analyzed western coastal center as it rapidly deepens offshore. Earlier snow affected some areas during development.",
+      "notes": "The map follows the western of two analyzed coastal centers at 12Z and 15Z. The western center deepened rapidly after 18Z. The earlier Deep South low is discussed in the NWS event review.",
       "sources": [
         {
           "label": "Storm evidence",
@@ -1061,6 +1293,20 @@
         "positionResolutionDegrees": 0.1,
         "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2026-01-31&edate=2026-02-03&fmt=text&limit=400",
         "points": [
+          {
+            "validUtc": "2026-01-31T12:00:00Z",
+            "lat": 31.6,
+            "lon": -81.4,
+            "hpa": 1011,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2026013112.gif"
+          },
+          {
+            "validUtc": "2026-01-31T15:00:00Z",
+            "lat": 31.9,
+            "lon": -78.8,
+            "hpa": 1009,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2026013115.gif"
+          },
           {
             "validUtc": "2026-01-31T18:00:00Z",
             "lat": 32.1,
@@ -1103,7 +1349,8 @@
             "hpa": 973,
             "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2026020118.gif"
           }
-        ]
+        ],
+        "coverage": "The coastal branch begins near Georgia at 12Z on Jan 31. NWS documented a separate Deep South low the previous day."
       }
     },
     {
