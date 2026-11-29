@@ -5,13 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explore reviewed East Coast coastal storm and nor’easter tracks with documented impacts and source evidence.">
   <title>East Coast Storm History | Climate-to-Hydrology Dashboard</title>
-  <link rel="stylesheet" href="./history.css?v=20261129">
-  <script type="module" src="./history.mjs?v=20261129"></script>
+  <link rel="stylesheet" href="./history.css?v=20261129-coverage">
+  <script type="module" src="./history.mjs?v=20261129-coverage"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to storm tracks</a>
   <header class="page-header wrap">
-    <a class="back" href="../">← Climate-to-Hydrology Dashboard</a>
+    <div class="page-links">
+      <a class="back" href="../">← Climate-to-Hydrology Dashboard</a>
+      <a href="#winter-coverage">45-winter coverage ↓</a>
+    </div>
     <h1>East Coast Storm History</h1>
   </header>
   <main class="wrap" id="main">
@@ -81,6 +84,17 @@
       </aside>
     </div>
     <p id="coverage" class="secondary coverage">Cases with a source-verified track.</p>
+    <section class="winter-coverage" id="winter-coverage" aria-labelledby="winter-coverage-title">
+      <h2 id="winter-coverage-title">45-winter track coverage</h2>
+      <p id="winter-coverage-status" class="secondary" role="status">Loading the historical coverage table…</p>
+      <p class="secondary">The November 22, 2026 research audit covers October–April 1979–80 through 2023–24. Registered episodes include the broader set of coastal storms. Still unmapped counts impact-documented nor’easters in the audit without a matched public track. A zero public-track count means the winter has no tracks in the atlas.</p>
+      <div id="coverage-table-scroll" class="coverage-scroll" role="region" aria-label="Historical winter coverage table" tabindex="0" hidden>
+        <table class="coverage-table">
+          <thead><tr><th scope="col">Winter</th><th scope="col">Registered episodes</th><th scope="col">Documented nor’easters</th><th scope="col">Public tracks</th><th scope="col">Still unmapped</th></tr></thead>
+          <tbody id="winter-coverage-rows"></tbody>
+        </table>
+      </div>
+    </section>
     <noscript><p>Enable JavaScript to explore the tracks or open the <a href="./cases.json">case data</a>.</p></noscript>
     <details class="methods">
       <summary>Case definitions, coverage, and sources</summary>
@@ -88,6 +102,7 @@
       <p>Each point represents a supported pressure-center location at a specific UTC analysis time. Some tracks include the earlier Gulf or Southeast phase when the same low can be traced. Other tracks start with the first reviewed coastal fix. Where a parent low is plotted, its dashed path ends separately from the coastal low and its pressures are listed separately. The case notes describe other possible predecessors and ambiguous redevelopment. A gap marks a span where the continuity of the low center is unresolved. The reported minimum pressure refers to the fixes shown. The selected cases describe the mapped sample. Historical occurrence rates require a consistently reviewed set of storm and quiet periods.</p>
       <ul class="sources">
         <li><a href="./cases.json" download>Download mapped cases and track fixes</a></li>
+        <li><a href="./winter-coverage.json" download>Download historical winter coverage and case matches</a></li>
         <li><a href="https://www.wpc.ncep.noaa.gov/archives/web_pages/sfc/sfc_archive.php">WPC surface analysis archive</a></li>
         <li><a href="https://www.ncei.noaa.gov/stormevents/">NOAA Storm Events database</a></li>
         <li><a href="https://www.naturalearthdata.com/downloads/50m-cultural-vectors/">Natural Earth map boundaries</a></li>
