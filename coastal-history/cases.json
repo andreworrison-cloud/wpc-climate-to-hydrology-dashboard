@@ -24852,6 +24852,2725 @@
           ]
         }
       }
+    },
+    {
+      "id": "EP_NARR36_20170106",
+      "winter": "2016–17",
+      "winterEnd": 2017,
+      "start": "2017-01-06",
+      "end": "2017-01-08",
+      "title": "January 2017 Gulf Coast to East Coast nor’easter",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "WPC reported 12.5 inches of snow near Williamsburg, Virginia, and 13.5 inches at Ocean View, Delaware. Snow and ice affected much of the Southeast.",
+      "notes": "The first fixes follow a wave on the Gulf front in the Florida Panhandle. The low crossed northern Florida and deepened along the Southeast coast. The break at 18Z January 7 marks a switch to the stronger analyzed center farther offshore.",
+      "sources": [
+        {
+          "label": "WPC Southeast and East Coast winter storm review",
+          "url": "https://www.wpc.ncep.noaa.gov/storm_summaries/event_reviews/2017/Southeast_EastCoast_WinterStorm_Jan2017.pdf"
+        },
+        {
+          "label": "NWS Blacksburg snowfall summary",
+          "url": "https://www.weather.gov/rnk/2017_01_06_07_Winter"
+        },
+        {
+          "label": "WPC surface analysis for 2017-01-07 06Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2017010706.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2017-01-07 18Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2017010718.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available.",
+        "coverage": "12 timed positions on the coastal track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2017-01-06T15:00:00Z",
+            "lat": 30.7,
+            "lon": -84.7,
+            "hpa": 1015,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1"
+          },
+          {
+            "validUtc": "2017-01-06T18:00:00Z",
+            "lat": 30.7,
+            "lon": -84.7,
+            "hpa": 1013,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Revised WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1"
+          },
+          {
+            "validUtc": "2017-01-07T00:00:00Z",
+            "lat": 30.7,
+            "lon": -83.7,
+            "hpa": 1011,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1"
+          },
+          {
+            "validUtc": "2017-01-07T09:00:00Z",
+            "lat": 31.2,
+            "lon": -81,
+            "hpa": 1008,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1"
+          },
+          {
+            "validUtc": "2017-01-07T12:00:00Z",
+            "lat": 32.4,
+            "lon": -78.6,
+            "hpa": 1006,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1"
+          },
+          {
+            "validUtc": "2017-01-07T15:00:00Z",
+            "lat": 33.8,
+            "lon": -75.1,
+            "hpa": 1006,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1"
+          },
+          {
+            "validUtc": "2017-01-07T18:00:00Z",
+            "lat": 36.6,
+            "lon": -71.9,
+            "hpa": 1000,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1",
+            "breakBefore": true
+          },
+          {
+            "validUtc": "2017-01-07T21:00:00Z",
+            "lat": 37.7,
+            "lon": -69.9,
+            "hpa": 998,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1"
+          },
+          {
+            "validUtc": "2017-01-08T00:00:00Z",
+            "lat": 38.9,
+            "lon": -68.4,
+            "hpa": 992,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1"
+          },
+          {
+            "validUtc": "2017-01-08T06:00:00Z",
+            "lat": 41.8,
+            "lon": -63.9,
+            "hpa": 989,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1"
+          },
+          {
+            "validUtc": "2017-01-08T12:00:00Z",
+            "lat": 45.2,
+            "lon": -60.4,
+            "hpa": 987,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1"
+          },
+          {
+            "validUtc": "2017-01-08T18:00:00Z",
+            "lat": 48,
+            "lon": -56.9,
+            "hpa": 986,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-05&edate=2017-01-10&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "c8b3c75cb65b175b0db9c370375089e6bfa02b437dcf6b8fcdd0a0c6bdb086f1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_REVIEW24_20170122",
+      "winter": "2016–17",
+      "winterEnd": 2017,
+      "start": "2017-01-22",
+      "end": "2017-01-25",
+      "title": "January 2017 Mid-Atlantic wind and coastal flooding",
+      "classification": "noreaster",
+      "hazards": [
+        "coastal flood",
+        "wind"
+      ],
+      "impact": "NWS reported storm surge of 3 to 4 feet above astronomical tides and moderate to locally major flooding on Long Island during the January 24 morning high tide.",
+      "notes": "The earlier low tracked from Alabama into the southern Appalachians. A separate low appears along the North Carolina and Virginia coast on January 23 and then tracks offshore past the Mid-Atlantic and New England.",
+      "sources": [
+        {
+          "label": "NWS Mount Holly January 23–24 storm summary",
+          "url": "https://www.weather.gov/media/phi/StormReports/WSS20170124.pdf"
+        },
+        {
+          "label": "NOAA Storm Events report for Long Island coastal flooding",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=676637"
+        },
+        {
+          "label": "WPC surface analysis for 2017-01-23 00Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2017012300.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2017-01-23 18Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2017012318.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available.",
+        "coverage": "9 timed positions on the coastal track. 6 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2017-01-23T15:00:00Z",
+            "lat": 36.4,
+            "lon": -75.9,
+            "hpa": 990,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+          },
+          {
+            "validUtc": "2017-01-23T18:00:00Z",
+            "lat": 37.1,
+            "lon": -76,
+            "hpa": 989,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+          },
+          {
+            "validUtc": "2017-01-23T21:00:00Z",
+            "lat": 37.2,
+            "lon": -75.5,
+            "hpa": 989,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+          },
+          {
+            "validUtc": "2017-01-24T00:00:00Z",
+            "lat": 37.2,
+            "lon": -75.1,
+            "hpa": 987,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+          },
+          {
+            "validUtc": "2017-01-24T06:00:00Z",
+            "lat": 39,
+            "lon": -73,
+            "hpa": 984,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+          },
+          {
+            "validUtc": "2017-01-24T12:00:00Z",
+            "lat": 39.4,
+            "lon": -72.9,
+            "hpa": 986,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+          },
+          {
+            "validUtc": "2017-01-24T18:00:00Z",
+            "lat": 40,
+            "lon": -71.7,
+            "hpa": 985,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+          },
+          {
+            "validUtc": "2017-01-25T00:00:00Z",
+            "lat": 40.6,
+            "lon": -69.9,
+            "hpa": 985,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+          },
+          {
+            "validUtc": "2017-01-25T06:00:00Z",
+            "lat": 42.9,
+            "lon": -68.6,
+            "hpa": 985,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+          }
+        ],
+        "parent": {
+          "label": "Alabama to Appalachians low",
+          "points": [
+            {
+              "validUtc": "2017-01-22T18:00:00Z",
+              "lat": 32,
+              "lon": -86.4,
+              "hpa": 988,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+            },
+            {
+              "validUtc": "2017-01-22T21:00:00Z",
+              "lat": 33.1,
+              "lon": -85.2,
+              "hpa": 986,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+            },
+            {
+              "validUtc": "2017-01-23T00:00:00Z",
+              "lat": 34.1,
+              "lon": -84.7,
+              "hpa": 981,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+            },
+            {
+              "validUtc": "2017-01-23T06:00:00Z",
+              "lat": 35.5,
+              "lon": -83.5,
+              "hpa": 985,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+            },
+            {
+              "validUtc": "2017-01-23T12:00:00Z",
+              "lat": 36,
+              "lon": -81.6,
+              "hpa": 987,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+            },
+            {
+              "validUtc": "2017-01-23T15:00:00Z",
+              "lat": 35.9,
+              "lon": -81.5,
+              "hpa": 988,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-01-21&edate=2017-01-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "858ec299751c56cbd981965d8ec7f5b97f855e5e2f5dcfb7e912f39249c5dd2c"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_NARR36_20170209",
+      "winter": "2016–17",
+      "winterEnd": 2017,
+      "start": "2017-02-08",
+      "end": "2017-02-10",
+      "title": "February 2017 Northeast blizzard",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS observed blizzard conditions at Westhampton Beach, New York. WPC reported snowfall rates of up to 4 inches per hour in the Northeast.",
+      "notes": "The dashed fixes trace an earlier low from the southern Plains across the lower Tennessee Valley. The solid path follows the analyzed Mid-Atlantic low as it develops offshore and deepens south of New England.",
+      "sources": [
+        {
+          "label": "WPC February 9 Northeast winter storm review",
+          "url": "https://www.wpc.ncep.noaa.gov/storm_summaries/event_reviews/2017/Northeast_WinterStorm_Feb2017.pdf"
+        },
+        {
+          "label": "NOAA Storm Events Tennessee Valley development and Berkshire snow report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=672858"
+        },
+        {
+          "label": "NOAA Storm Events Long Island blizzard report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=679827"
+        },
+        {
+          "label": "WPC surface analysis for 2017-02-09 12Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2017020912.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available.",
+        "coverage": "8 timed positions on the coastal track. 5 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2017-02-09T03:00:00Z",
+            "lat": 38.1,
+            "lon": -78.2,
+            "hpa": 1001,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+          },
+          {
+            "validUtc": "2017-02-09T06:00:00Z",
+            "lat": 38.1,
+            "lon": -78.2,
+            "hpa": 999,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+          },
+          {
+            "validUtc": "2017-02-09T09:00:00Z",
+            "lat": 38.6,
+            "lon": -75.7,
+            "hpa": 995,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+          },
+          {
+            "validUtc": "2017-02-09T12:00:00Z",
+            "lat": 38.3,
+            "lon": -74.6,
+            "hpa": 991,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+          },
+          {
+            "validUtc": "2017-02-09T18:00:00Z",
+            "lat": 40.1,
+            "lon": -70.5,
+            "hpa": 977,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+          },
+          {
+            "validUtc": "2017-02-10T00:00:00Z",
+            "lat": 41.9,
+            "lon": -65.9,
+            "hpa": 973,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+          },
+          {
+            "validUtc": "2017-02-10T06:00:00Z",
+            "lat": 45.2,
+            "lon": -61.6,
+            "hpa": 971,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+          },
+          {
+            "validUtc": "2017-02-10T12:00:00Z",
+            "lat": 48.4,
+            "lon": -59.3,
+            "hpa": 970,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+          }
+        ],
+        "parent": {
+          "label": "Southern Plains to Tennessee Valley low",
+          "points": [
+            {
+              "validUtc": "2017-02-08T12:00:00Z",
+              "lat": 34.3,
+              "lon": -96.2,
+              "hpa": 1002,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+            },
+            {
+              "validUtc": "2017-02-08T18:00:00Z",
+              "lat": 33.8,
+              "lon": -93.2,
+              "hpa": 1006,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+            },
+            {
+              "validUtc": "2017-02-08T21:00:00Z",
+              "lat": 34.2,
+              "lon": -91.1,
+              "hpa": 1004,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+            },
+            {
+              "validUtc": "2017-02-09T00:00:00Z",
+              "lat": 34.4,
+              "lon": -87.2,
+              "hpa": 1006,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+            },
+            {
+              "validUtc": "2017-02-09T06:00:00Z",
+              "lat": 34.9,
+              "lon": -82.6,
+              "hpa": 1002,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-02-07&edate=2017-02-13&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "7b209e5c744c10a32aa84f6c62e22ca1e3146c54018452fa7c7790de7335215a"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_LIT_S1_20170314",
+      "winter": "2016–17",
+      "winterEnd": 2017,
+      "start": "2017-03-13",
+      "end": "2017-03-15",
+      "title": "March 2017 nor’easter",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "WPC reported 1 to more than 3 feet of snow from interior Pennsylvania into northern New England. NWS documented blizzard conditions in northern New York.",
+      "notes": "WPC traced the interaction of an upper-level disturbance over the Gulf and another moving through the central United States. The Gulf surface low and the separately analyzed Atlantic center are plotted on their own paths.",
+      "sources": [
+        {
+          "label": "WPC March 2017 winter storm review",
+          "url": "https://www.wpc.ncep.noaa.gov/storm_summaries/event_reviews/2017/WPC_EventReview_March2017.pdf"
+        },
+        {
+          "label": "NWS New York March 14 nor’easter review",
+          "url": "https://www.weather.gov/okx/NorEaster_Mar142017"
+        },
+        {
+          "label": "NOAA Storm Events northern New York blizzard report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=675307"
+        },
+        {
+          "label": "WPC surface analysis for 2017-03-14 06Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2017031406.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2017-03-14 12Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2017031412.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available.",
+        "coverage": "10 timed positions on the coastal track. 3 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2017-03-13T21:00:00Z",
+            "lat": 31.5,
+            "lon": -79.9,
+            "hpa": 1010,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+          },
+          {
+            "validUtc": "2017-03-14T00:00:00Z",
+            "lat": 32.8,
+            "lon": -78.6,
+            "hpa": 1007,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+          },
+          {
+            "validUtc": "2017-03-14T06:00:00Z",
+            "lat": 34.9,
+            "lon": -77,
+            "hpa": 999,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+          },
+          {
+            "validUtc": "2017-03-14T12:00:00Z",
+            "lat": 38.3,
+            "lon": -74.7,
+            "hpa": 986,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+          },
+          {
+            "validUtc": "2017-03-14T18:00:00Z",
+            "lat": 40.3,
+            "lon": -73.4,
+            "hpa": 979,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+          },
+          {
+            "validUtc": "2017-03-14T21:00:00Z",
+            "lat": 41.2,
+            "lon": -72,
+            "hpa": 977,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+          },
+          {
+            "validUtc": "2017-03-15T00:00:00Z",
+            "lat": 42.1,
+            "lon": -70.8,
+            "hpa": 976,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+          },
+          {
+            "validUtc": "2017-03-15T03:00:00Z",
+            "lat": 43.6,
+            "lon": -69.4,
+            "hpa": 976,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+          },
+          {
+            "validUtc": "2017-03-15T09:00:00Z",
+            "lat": 45.1,
+            "lon": -69,
+            "hpa": 979,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+          },
+          {
+            "validUtc": "2017-03-15T12:00:00Z",
+            "lat": 46,
+            "lon": -69.5,
+            "hpa": 982,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+          }
+        ],
+        "parent": {
+          "label": "Gulf of Mexico surface low",
+          "points": [
+            {
+              "validUtc": "2017-03-13T21:00:00Z",
+              "lat": 28.7,
+              "lon": -86.6,
+              "hpa": 1010,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+            },
+            {
+              "validUtc": "2017-03-14T00:00:00Z",
+              "lat": 28.6,
+              "lon": -84,
+              "hpa": 1009,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+            },
+            {
+              "validUtc": "2017-03-14T03:00:00Z",
+              "lat": 28.8,
+              "lon": -82.9,
+              "hpa": 1009,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2017-03-11&edate=2017-03-18&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "daa3e040510a00473e7db0254b39c1768037e5461f6153b15536b229b933a01b"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_REVIEW24_20180302",
+      "winter": "2017–18",
+      "winterEnd": 2018,
+      "start": "2018-03-01",
+      "end": "2018-03-03",
+      "title": "March 2–3, 2018 nor’easter",
+      "classification": "noreaster",
+      "hazards": [
+        "coastal flood",
+        "wind"
+      ],
+      "impact": "WPC reported hurricane-force winds from southern New England into the Mid-Atlantic. USGS documented substantial coastal flooding in New England.",
+      "notes": "The separate inland path follows a low across the Ohio Valley. WPC reported that several surface centers consolidated into a single cyclone south of New England by 12Z March 2. WPC analyzed a central pressure of 974 hPa near 21Z.",
+      "sources": [
+        {
+          "label": "WPC March 2–3 winter storm review",
+          "url": "https://www.wpc.ncep.noaa.gov/storm_summaries/event_reviews/2018/GreatLakes_NewEngland_WinterStorm_Mar2018.pdf"
+        },
+        {
+          "label": "USGS report on the January and March 2018 coastal flooding",
+          "url": "https://www.usgs.gov/publications/documentation-and-mapping-flooding-january-and-march-2018-noreasters-coastal-new"
+        },
+        {
+          "label": "WPC surface analysis for 2018-03-02 00Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018030200.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2018-03-02 12Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018030212.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2018-03-02 21Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018030221.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available. At times without a usable coded fix, a nearby 0.25° ERA5 sea-level pressure minimum was checked against the valid-time surface chart.",
+        "coverage": "12 timed positions on the coastal track. 4 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2018-03-02T00:00:00Z",
+            "lat": 38.2,
+            "lon": -76.7,
+            "hpa": 1000,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+            "sourceLabel": "Revised WPC coded analysis",
+            "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+          },
+          {
+            "validUtc": "2018-03-02T03:00:00Z",
+            "lat": 37.1,
+            "lon": -74.3,
+            "hpa": 998,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+          },
+          {
+            "validUtc": "2018-03-02T06:00:00Z",
+            "lat": 38.4,
+            "lon": -71.2,
+            "hpa": 992,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+          },
+          {
+            "validUtc": "2018-03-02T09:00:00Z",
+            "lat": 39.3,
+            "lon": -72.3,
+            "hpa": 987,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+          },
+          {
+            "validUtc": "2018-03-02T12:00:00Z",
+            "lat": 40,
+            "lon": -71.75,
+            "hpa": 982.5,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018030212.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "5025eafc15b360a78d17509735bbf4f523487f6ca97c6a0362faf057385a544e",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1035828.0.0"
+          },
+          {
+            "validUtc": "2018-03-02T15:00:00Z",
+            "lat": 40.1,
+            "lon": -71.7,
+            "hpa": 976,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+          },
+          {
+            "validUtc": "2018-03-02T18:00:00Z",
+            "lat": 40,
+            "lon": -71.5,
+            "hpa": 974.6,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018030218.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "1fe617c587efc954be805d2a43036406a342b890072b4152e1a009960f842297",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1035834.0.0"
+          },
+          {
+            "validUtc": "2018-03-02T21:00:00Z",
+            "lat": 39.5,
+            "lon": -70.6,
+            "hpa": 974,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+          },
+          {
+            "validUtc": "2018-03-03T00:00:00Z",
+            "lat": 37.5,
+            "lon": -70,
+            "hpa": 977,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+          },
+          {
+            "validUtc": "2018-03-03T06:00:00Z",
+            "lat": 37.6,
+            "lon": -66.9,
+            "hpa": 976,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+          },
+          {
+            "validUtc": "2018-03-03T12:00:00Z",
+            "lat": 36.5,
+            "lon": -65.4,
+            "hpa": 974,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+          },
+          {
+            "validUtc": "2018-03-03T18:00:00Z",
+            "lat": 36,
+            "lon": -65.2,
+            "hpa": 974,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+          }
+        ],
+        "parent": {
+          "label": "Ohio Valley surface low",
+          "points": [
+            {
+              "validUtc": "2018-03-01T06:00:00Z",
+              "lat": 38.6,
+              "lon": -91.6,
+              "hpa": 1005,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+            },
+            {
+              "validUtc": "2018-03-01T12:00:00Z",
+              "lat": 39.9,
+              "lon": -87.6,
+              "hpa": 1002,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+            },
+            {
+              "validUtc": "2018-03-01T18:00:00Z",
+              "lat": 40.4,
+              "lon": -84,
+              "hpa": 999,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+              "sourceLabel": "Revised WPC coded analysis",
+              "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+            },
+            {
+              "validUtc": "2018-03-02T00:00:00Z",
+              "lat": 41,
+              "lon": -80.2,
+              "hpa": 991,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-02-27&edate=2018-03-06&fmt=text&limit=400",
+              "sourceLabel": "Revised WPC coded analysis",
+              "dataSha256": "2b1ec52a3918e2d361b400a738e7a06e82ce18983e750249ea777be354f3dd68"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_20180307_COASTAL",
+      "winter": "2017–18",
+      "winterEnd": 2018,
+      "start": "2018-03-06",
+      "end": "2018-03-09",
+      "title": "March 7–8, 2018 nor’easter",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS reported 1 to 2 feet of snow in parts of the Mid-Hudson Valley and Taconics, with restrictions on high-profile vehicles along several highways.",
+      "notes": "The weakening Great Lakes low and the developing coastal low are shown on separate paths. The coastal sequence begins over Georgia and follows rapid deepening off the Mid-Atlantic coast and passage into the Gulf of Maine.",
+      "sources": [
+        {
+          "label": "NWS Albany March 7–8 snow review",
+          "url": "https://www.weather.gov/aly/8Mar18Snow"
+        },
+        {
+          "label": "NOAA Storm Events eastern New York snow and travel report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=745751"
+        },
+        {
+          "label": "WPC surface analysis for 2018-03-07 00Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018030700.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2018-03-07 12Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018030712.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available.",
+        "coverage": "12 timed positions on the coastal track. 7 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2018-03-06T18:00:00Z",
+            "lat": 33.5,
+            "lon": -83.7,
+            "hpa": 1008,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          },
+          {
+            "validUtc": "2018-03-07T00:00:00Z",
+            "lat": 33.8,
+            "lon": -81.7,
+            "hpa": 1004,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          },
+          {
+            "validUtc": "2018-03-07T06:00:00Z",
+            "lat": 35.4,
+            "lon": -77.9,
+            "hpa": 1005,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          },
+          {
+            "validUtc": "2018-03-07T12:00:00Z",
+            "lat": 37,
+            "lon": -74.4,
+            "hpa": 1000,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          },
+          {
+            "validUtc": "2018-03-07T18:00:00Z",
+            "lat": 39,
+            "lon": -73.4,
+            "hpa": 992,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          },
+          {
+            "validUtc": "2018-03-07T21:00:00Z",
+            "lat": 39.4,
+            "lon": -73.2,
+            "hpa": 986,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          },
+          {
+            "validUtc": "2018-03-08T00:00:00Z",
+            "lat": 40,
+            "lon": -72.2,
+            "hpa": 986,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          },
+          {
+            "validUtc": "2018-03-08T06:00:00Z",
+            "lat": 40.5,
+            "lon": -69.2,
+            "hpa": 987,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          },
+          {
+            "validUtc": "2018-03-08T12:00:00Z",
+            "lat": 42.2,
+            "lon": -67.7,
+            "hpa": 990,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          },
+          {
+            "validUtc": "2018-03-08T18:00:00Z",
+            "lat": 43.6,
+            "lon": -68.3,
+            "hpa": 988,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          },
+          {
+            "validUtc": "2018-03-09T00:00:00Z",
+            "lat": 44.2,
+            "lon": -67.7,
+            "hpa": 992,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          },
+          {
+            "validUtc": "2018-03-09T06:00:00Z",
+            "lat": 45.7,
+            "lon": -67.7,
+            "hpa": 996,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+          }
+        ],
+        "parent": {
+          "label": "Great Lakes low",
+          "points": [
+            {
+              "validUtc": "2018-03-06T00:00:00Z",
+              "lat": 44.7,
+              "lon": -97.6,
+              "hpa": 998,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+            },
+            {
+              "validUtc": "2018-03-06T06:00:00Z",
+              "lat": 43.5,
+              "lon": -96.1,
+              "hpa": 998,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+            },
+            {
+              "validUtc": "2018-03-06T12:00:00Z",
+              "lat": 42.2,
+              "lon": -94.4,
+              "hpa": 999,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+            },
+            {
+              "validUtc": "2018-03-06T18:00:00Z",
+              "lat": 42,
+              "lon": -90.7,
+              "hpa": 1004,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+            },
+            {
+              "validUtc": "2018-03-07T00:00:00Z",
+              "lat": 42.3,
+              "lon": -85.6,
+              "hpa": 1004,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+            },
+            {
+              "validUtc": "2018-03-07T06:00:00Z",
+              "lat": 42.6,
+              "lon": -84.2,
+              "hpa": 1005,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+            },
+            {
+              "validUtc": "2018-03-07T12:00:00Z",
+              "lat": 42.6,
+              "lon": -82.8,
+              "hpa": 1003,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-05&edate=2018-03-11&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "07c7622f93b29ddd65b50cef7adfbb199e9095156633075bcf4134525e09c392"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_20180312_COASTAL",
+      "winter": "2017–18",
+      "winterEnd": 2018,
+      "start": "2018-03-11",
+      "end": "2018-03-15",
+      "title": "March 12–15, 2018 nor’easter",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS reported heavy snow in the Northeast, including 10 to 20 inches across Windsor County, Vermont.",
+      "notes": "The inland low moved across the lower Mississippi and Tennessee valleys. The separately analyzed low off the Carolinas deepened rapidly as it moved northeast over the Atlantic, reaching 966 hPa in the coded analyses late March 13.",
+      "sources": [
+        {
+          "label": "NWS Albany March 13–15 snow review",
+          "url": "https://www.weather.gov/aly/March13-15Snow"
+        },
+        {
+          "label": "NOAA Storm Events Vermont snow report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=735019"
+        },
+        {
+          "label": "WPC surface analysis for 2018-03-12 12Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018031212.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2018-03-14 00Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018031400.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available.",
+        "coverage": "13 timed positions on the coastal track. 7 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2018-03-12T06:00:00Z",
+            "lat": 32.9,
+            "lon": -75.7,
+            "hpa": 1007,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-12T12:00:00Z",
+            "lat": 32.5,
+            "lon": -76.2,
+            "hpa": 1000,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-12T18:00:00Z",
+            "lat": 34.5,
+            "lon": -74,
+            "hpa": 994,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-13T00:00:00Z",
+            "lat": 35.8,
+            "lon": -73.3,
+            "hpa": 989,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-13T06:00:00Z",
+            "lat": 36.7,
+            "lon": -72.5,
+            "hpa": 979,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-13T09:00:00Z",
+            "lat": 37.7,
+            "lon": -70.8,
+            "hpa": 974,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-13T15:00:00Z",
+            "lat": 39.7,
+            "lon": -68.8,
+            "hpa": 970,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-13T21:00:00Z",
+            "lat": 40.9,
+            "lon": -67.1,
+            "hpa": 966,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-14T00:00:00Z",
+            "lat": 41.9,
+            "lon": -66,
+            "hpa": 968,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-14T06:00:00Z",
+            "lat": 43,
+            "lon": -64.7,
+            "hpa": 973,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-14T12:00:00Z",
+            "lat": 44.9,
+            "lon": -64.2,
+            "hpa": 980,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-14T18:00:00Z",
+            "lat": 46.9,
+            "lon": -64.3,
+            "hpa": 981,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          },
+          {
+            "validUtc": "2018-03-15T00:00:00Z",
+            "lat": 48.5,
+            "lon": -65.5,
+            "hpa": 980,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+          }
+        ],
+        "parent": {
+          "label": "Lower Mississippi to Tennessee Valley low",
+          "points": [
+            {
+              "validUtc": "2018-03-11T06:00:00Z",
+              "lat": 34,
+              "lon": -94,
+              "hpa": 1007,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+            },
+            {
+              "validUtc": "2018-03-11T12:00:00Z",
+              "lat": 34.5,
+              "lon": -89.9,
+              "hpa": 1008,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+            },
+            {
+              "validUtc": "2018-03-11T18:00:00Z",
+              "lat": 35.6,
+              "lon": -86.9,
+              "hpa": 1010,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+            },
+            {
+              "validUtc": "2018-03-12T00:00:00Z",
+              "lat": 35.7,
+              "lon": -86.2,
+              "hpa": 1008,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+            },
+            {
+              "validUtc": "2018-03-12T06:00:00Z",
+              "lat": 36.4,
+              "lon": -83.2,
+              "hpa": 1005,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+            },
+            {
+              "validUtc": "2018-03-12T12:00:00Z",
+              "lat": 36.3,
+              "lon": -82.4,
+              "hpa": 1005,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+            },
+            {
+              "validUtc": "2018-03-12T15:00:00Z",
+              "lat": 35.4,
+              "lon": -82.2,
+              "hpa": 1006,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-10&edate=2018-03-17&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "38bf4b2ee780a092db75c1aa2cd84b594c61ab964d6db7cc2f317f48669a42f4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_LIT_S1_20180319",
+      "winter": "2017–18",
+      "winterEnd": 2018,
+      "start": "2018-03-19",
+      "end": "2018-03-22",
+      "title": "March 21–22, 2018 nor’easter",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS reported 20.1 inches of snow at Patchogue, New York. WPC documented heavy wet snow and power outages from the Ohio Valley into the Northeast.",
+      "notes": "A low crossed the southern Plains into the central Appalachians while several centers formed near the coast. Breaks at 06Z and 18Z March 21 mark changes in the selected coastal center while more than one low was analyzed.",
+      "sources": [
+        {
+          "label": "WPC March 21–22 winter storm review",
+          "url": "https://www.wpc.ncep.noaa.gov/storm_summaries/event_reviews/2018/MidAtlantic_Northeast_WinterStorm_Mar2018.pdf"
+        },
+        {
+          "label": "NWS New York snowfall report and storm review",
+          "url": "https://www.weather.gov/okx/storm03212018"
+        },
+        {
+          "label": "NOAA Storm Events coastal New Jersey report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=739448"
+        },
+        {
+          "label": "WPC surface analysis for 2018-03-21 06Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018032106.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2018-03-21 18Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018032118.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available.",
+        "coverage": "12 timed positions on the coastal track. 9 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2018-03-20T12:00:00Z",
+            "lat": 35.3,
+            "lon": -78.7,
+            "hpa": 998,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+          },
+          {
+            "validUtc": "2018-03-20T18:00:00Z",
+            "lat": 36.8,
+            "lon": -74.9,
+            "hpa": 996,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+          },
+          {
+            "validUtc": "2018-03-21T00:00:00Z",
+            "lat": 37.1,
+            "lon": -73.3,
+            "hpa": 998,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+          },
+          {
+            "validUtc": "2018-03-21T06:00:00Z",
+            "lat": 35.9,
+            "lon": -75,
+            "hpa": 994,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b",
+            "breakBefore": true
+          },
+          {
+            "validUtc": "2018-03-21T09:00:00Z",
+            "lat": 36.1,
+            "lon": -73.3,
+            "hpa": 993,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+          },
+          {
+            "validUtc": "2018-03-21T15:00:00Z",
+            "lat": 37.9,
+            "lon": -71.1,
+            "hpa": 991,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+          },
+          {
+            "validUtc": "2018-03-21T18:00:00Z",
+            "lat": 37.8,
+            "lon": -74,
+            "hpa": 994,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b",
+            "breakBefore": true
+          },
+          {
+            "validUtc": "2018-03-21T21:00:00Z",
+            "lat": 37.9,
+            "lon": -73.9,
+            "hpa": 992,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+          },
+          {
+            "validUtc": "2018-03-22T00:00:00Z",
+            "lat": 38.4,
+            "lon": -71.5,
+            "hpa": 994,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+          },
+          {
+            "validUtc": "2018-03-22T06:00:00Z",
+            "lat": 38,
+            "lon": -71.5,
+            "hpa": 992,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Revised WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+          },
+          {
+            "validUtc": "2018-03-22T09:00:00Z",
+            "lat": 38.1,
+            "lon": -70.2,
+            "hpa": 988,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+          },
+          {
+            "validUtc": "2018-03-22T15:00:00Z",
+            "lat": 39.5,
+            "lon": -67.2,
+            "hpa": 992,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+          }
+        ],
+        "parent": {
+          "label": "Southern Plains to Appalachians low",
+          "points": [
+            {
+              "validUtc": "2018-03-19T00:00:00Z",
+              "lat": 39,
+              "lon": -102.9,
+              "hpa": 992,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+            },
+            {
+              "validUtc": "2018-03-19T06:00:00Z",
+              "lat": 37.4,
+              "lon": -101.7,
+              "hpa": 996,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+            },
+            {
+              "validUtc": "2018-03-19T12:00:00Z",
+              "lat": 37,
+              "lon": -96.2,
+              "hpa": 995,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+            },
+            {
+              "validUtc": "2018-03-19T18:00:00Z",
+              "lat": 37.5,
+              "lon": -94,
+              "hpa": 999,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+            },
+            {
+              "validUtc": "2018-03-20T00:00:00Z",
+              "lat": 35.4,
+              "lon": -89.9,
+              "hpa": 998,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+            },
+            {
+              "validUtc": "2018-03-20T06:00:00Z",
+              "lat": 36.7,
+              "lon": -86.5,
+              "hpa": 999,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+            },
+            {
+              "validUtc": "2018-03-20T12:00:00Z",
+              "lat": 37.1,
+              "lon": -82.8,
+              "hpa": 998,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+            },
+            {
+              "validUtc": "2018-03-20T18:00:00Z",
+              "lat": 36.8,
+              "lon": -82.4,
+              "hpa": 996,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+            },
+            {
+              "validUtc": "2018-03-21T00:00:00Z",
+              "lat": 36.7,
+              "lon": -82.3,
+              "hpa": 996,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-03-17&edate=2018-03-25&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "39be5a78787cbd9105533fad82868995424f182b84976db585329b6af9b2e01b"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_CONT12_20181026",
+      "winter": "2018–19",
+      "winterEnd": 2019,
+      "start": "2018-10-25",
+      "end": "2018-10-28",
+      "title": "October 2018 East Coast wind and coastal flooding",
+      "classification": "noreaster",
+      "hazards": [
+        "coastal flood"
+      ],
+      "impact": "NWS documented tidal flooding along the Hudson River at Poughkeepsie and wind gusts up to 50 mph with downed trees and wires in the Taconics.",
+      "notes": "Hurricane Willa dissipated over Mexico. NHC traced its remnant moisture into the Gulf Coast region. The plotted tracks show the subsequent Gulf Coast and Atlantic surface lows. A break marks the selection of the northeastern center at 06Z October 28.",
+      "sources": [
+        {
+          "label": "NHC Hurricane Willa report and remnant moisture analysis",
+          "url": "https://www.nhc.noaa.gov/data/tcr/EP242018_Willa.pdf"
+        },
+        {
+          "label": "NOAA Storm Events wind and Hudson River tidal flooding report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=789331"
+        },
+        {
+          "label": "WPC surface analysis for 2018-10-27 00Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018102700.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2018-10-28 06Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018102806.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available. At times without a usable coded fix, a nearby 0.25° ERA5 sea-level pressure minimum was checked against the valid-time surface chart.",
+        "coverage": "10 timed positions on the coastal track. 7 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2018-10-27T00:00:00Z",
+            "lat": 34.4,
+            "lon": -78.7,
+            "hpa": 1001,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+          },
+          {
+            "validUtc": "2018-10-27T03:00:00Z",
+            "lat": 35.2,
+            "lon": -77.3,
+            "hpa": 1000,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+          },
+          {
+            "validUtc": "2018-10-27T06:00:00Z",
+            "lat": 36.75,
+            "lon": -75.75,
+            "hpa": 998.2,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018102706.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "7c68ddc90db096e6c6f3dc5dd0fccb3a40e44f5a190b3e7202102c80eed0d7ba",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1041558.0.0"
+          },
+          {
+            "validUtc": "2018-10-27T09:00:00Z",
+            "lat": 37.6,
+            "lon": -74.9,
+            "hpa": 996,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+          },
+          {
+            "validUtc": "2018-10-27T12:00:00Z",
+            "lat": 38.1,
+            "lon": -74.9,
+            "hpa": 996,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+          },
+          {
+            "validUtc": "2018-10-27T18:00:00Z",
+            "lat": 39.3,
+            "lon": -74.3,
+            "hpa": 995,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+          },
+          {
+            "validUtc": "2018-10-27T21:00:00Z",
+            "lat": 40.2,
+            "lon": -73.5,
+            "hpa": 996,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+            "sourceLabel": "Revised WPC coded analysis",
+            "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+          },
+          {
+            "validUtc": "2018-10-28T03:00:00Z",
+            "lat": 40.6,
+            "lon": -72.9,
+            "hpa": 998,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+          },
+          {
+            "validUtc": "2018-10-28T06:00:00Z",
+            "lat": 42.5,
+            "lon": -70.1,
+            "hpa": 1001,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5",
+            "breakBefore": true
+          },
+          {
+            "validUtc": "2018-10-28T12:00:00Z",
+            "lat": 43.1,
+            "lon": -69.8,
+            "hpa": 1003,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+          }
+        ],
+        "parent": {
+          "label": "Gulf Coast and Southeast surface low",
+          "points": [
+            {
+              "validUtc": "2018-10-25T12:00:00Z",
+              "lat": 30.1,
+              "lon": -93.4,
+              "hpa": 1009,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+            },
+            {
+              "validUtc": "2018-10-25T18:00:00Z",
+              "lat": 31.1,
+              "lon": -91.1,
+              "hpa": 1008,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+            },
+            {
+              "validUtc": "2018-10-26T00:00:00Z",
+              "lat": 31.4,
+              "lon": -89.9,
+              "hpa": 1007,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+            },
+            {
+              "validUtc": "2018-10-26T06:00:00Z",
+              "lat": 31.3,
+              "lon": -88.1,
+              "hpa": 1006,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+            },
+            {
+              "validUtc": "2018-10-26T12:00:00Z",
+              "lat": 32.1,
+              "lon": -86,
+              "hpa": 1005,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+            },
+            {
+              "validUtc": "2018-10-26T18:00:00Z",
+              "lat": 32.3,
+              "lon": -82.5,
+              "hpa": 1003,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+            },
+            {
+              "validUtc": "2018-10-26T21:00:00Z",
+              "lat": 33.1,
+              "lon": -80.7,
+              "hpa": 1000,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-10-23&edate=2018-10-31&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "0d451e2f644fc9afecf3f2aaa14ef78f5e9f8a4b103904dbca10553478f128c5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_CONT12_20181115",
+      "winter": "2018–19",
+      "winterEnd": 2019,
+      "start": "2018-11-15",
+      "end": "2018-11-17",
+      "title": "November 2018 early-season nor’easter",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS reported 8 to 14 inches of snow in parts of the Mid-Hudson Valley and eastern Catskills. Heavy snow during the evening commute contributed to numerous crashes.",
+      "notes": "The dashed fixes show a weak center on the Florida Gulf Coast. The main sequence follows the separately analyzed low off Georgia that strengthened along the Mid-Atlantic and New England coast.",
+      "sources": [
+        {
+          "label": "NWS Mount Holly November 15–16 event review",
+          "url": "https://www.weather.gov/phi/EventReview20181115"
+        },
+        {
+          "label": "NOAA Storm Events Hudson Valley snow and travel report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=791823"
+        },
+        {
+          "label": "WPC surface analysis for 2018-11-15 12Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2018111512.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available.",
+        "coverage": "9 timed positions on the coastal track. 2 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2018-11-15T09:00:00Z",
+            "lat": 32,
+            "lon": -80.1,
+            "hpa": 1012,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "9f0fea56df9c3a6ef0f90a4669f49ca710568f36581f0ef9f90d32e28612a082"
+          },
+          {
+            "validUtc": "2018-11-15T12:00:00Z",
+            "lat": 32.4,
+            "lon": -78.8,
+            "hpa": 1011,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "9f0fea56df9c3a6ef0f90a4669f49ca710568f36581f0ef9f90d32e28612a082"
+          },
+          {
+            "validUtc": "2018-11-15T18:00:00Z",
+            "lat": 34.8,
+            "lon": -77.1,
+            "hpa": 1006,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "9f0fea56df9c3a6ef0f90a4669f49ca710568f36581f0ef9f90d32e28612a082"
+          },
+          {
+            "validUtc": "2018-11-16T00:00:00Z",
+            "lat": 37,
+            "lon": -75.8,
+            "hpa": 1003,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "9f0fea56df9c3a6ef0f90a4669f49ca710568f36581f0ef9f90d32e28612a082"
+          },
+          {
+            "validUtc": "2018-11-16T06:00:00Z",
+            "lat": 38.9,
+            "lon": -75.1,
+            "hpa": 998,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "9f0fea56df9c3a6ef0f90a4669f49ca710568f36581f0ef9f90d32e28612a082"
+          },
+          {
+            "validUtc": "2018-11-16T12:00:00Z",
+            "lat": 40.5,
+            "lon": -73.4,
+            "hpa": 990,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "9f0fea56df9c3a6ef0f90a4669f49ca710568f36581f0ef9f90d32e28612a082"
+          },
+          {
+            "validUtc": "2018-11-16T18:00:00Z",
+            "lat": 42.4,
+            "lon": -69,
+            "hpa": 986,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "9f0fea56df9c3a6ef0f90a4669f49ca710568f36581f0ef9f90d32e28612a082"
+          },
+          {
+            "validUtc": "2018-11-17T00:00:00Z",
+            "lat": 44.9,
+            "lon": -62.5,
+            "hpa": 986,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "9f0fea56df9c3a6ef0f90a4669f49ca710568f36581f0ef9f90d32e28612a082"
+          },
+          {
+            "validUtc": "2018-11-17T06:00:00Z",
+            "lat": 46.4,
+            "lon": -58.5,
+            "hpa": 980,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "9f0fea56df9c3a6ef0f90a4669f49ca710568f36581f0ef9f90d32e28612a082"
+          }
+        ],
+        "parent": {
+          "label": "Florida Gulf Coast low",
+          "points": [
+            {
+              "validUtc": "2018-11-15T03:00:00Z",
+              "lat": 27.9,
+              "lon": -82.7,
+              "hpa": 1015,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400",
+              "sourceLabel": "Revised WPC coded analysis",
+              "dataSha256": "9f0fea56df9c3a6ef0f90a4669f49ca710568f36581f0ef9f90d32e28612a082"
+            },
+            {
+              "validUtc": "2018-11-15T06:00:00Z",
+              "lat": 28.8,
+              "lon": -82.6,
+              "hpa": 1014,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2018-11-12&edate=2018-11-20&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "9f0fea56df9c3a6ef0f90a4669f49ca710568f36581f0ef9f90d32e28612a082"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_D45_20191008",
+      "winter": "2019–20",
+      "winterEnd": 2020,
+      "start": "2019-10-08",
+      "end": "2019-10-11",
+      "title": "October 2019 nor’easter before Melissa",
+      "classification": "noreaster",
+      "hazards": [
+        "coastal flood"
+      ],
+      "impact": "NWS reported moderate coastal flooding at Lindenhurst, New York, during the evening of October 10 as persistent onshore flow raised water levels.",
+      "notes": "NHC traced the frontal low to waters east of Cape Hatteras at 18Z October 8. The dashed path follows a weaker offshore low to the south. The last solid fix is at 00Z October 11, six hours before NHC’s analyzed transition to Subtropical Storm Melissa.",
+      "sources": [
+        {
+          "label": "NHC Melissa report and subtropical transition time",
+          "url": "https://www.nhc.noaa.gov/data/tcr/AL142019_Melissa.pdf"
+        },
+        {
+          "label": "NWS Wakefield Atlantic coastal flooding summary",
+          "url": "https://www.weather.gov/akq/October_1013_2019_CoastalFloodingSummary"
+        },
+        {
+          "label": "NOAA Storm Events Lindenhurst tidal flooding report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=863967"
+        },
+        {
+          "label": "WPC surface analysis for 2019-10-09 00Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2019100900.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2019-10-11 00Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2019101100.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available.",
+        "coverage": "11 timed positions on the coastal track. 7 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2019-10-08T18:00:00Z",
+            "lat": 35,
+            "lon": -74.1,
+            "hpa": 1011,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+          },
+          {
+            "validUtc": "2019-10-09T00:00:00Z",
+            "lat": 35.4,
+            "lon": -73.2,
+            "hpa": 1009,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+          },
+          {
+            "validUtc": "2019-10-09T06:00:00Z",
+            "lat": 36.9,
+            "lon": -70.9,
+            "hpa": 1008,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+          },
+          {
+            "validUtc": "2019-10-09T12:00:00Z",
+            "lat": 37.6,
+            "lon": -69.2,
+            "hpa": 1008,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+          },
+          {
+            "validUtc": "2019-10-09T18:00:00Z",
+            "lat": 38.1,
+            "lon": -68.5,
+            "hpa": 1008,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+          },
+          {
+            "validUtc": "2019-10-10T00:00:00Z",
+            "lat": 38.6,
+            "lon": -67.6,
+            "hpa": 1005,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+          },
+          {
+            "validUtc": "2019-10-10T06:00:00Z",
+            "lat": 38.4,
+            "lon": -68.1,
+            "hpa": 1003,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+          },
+          {
+            "validUtc": "2019-10-10T09:00:00Z",
+            "lat": 38.6,
+            "lon": -68.6,
+            "hpa": 1003,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+          },
+          {
+            "validUtc": "2019-10-10T15:00:00Z",
+            "lat": 38.4,
+            "lon": -69.2,
+            "hpa": 1002,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+          },
+          {
+            "validUtc": "2019-10-10T18:00:00Z",
+            "lat": 37.9,
+            "lon": -69.2,
+            "hpa": 1001,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+          },
+          {
+            "validUtc": "2019-10-11T00:00:00Z",
+            "lat": 37.9,
+            "lon": -68.2,
+            "hpa": 999,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+          }
+        ],
+        "parent": {
+          "label": "Southern offshore low",
+          "points": [
+            {
+              "validUtc": "2019-10-08T09:00:00Z",
+              "lat": 28.3,
+              "lon": -79.2,
+              "hpa": 1009,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+            },
+            {
+              "validUtc": "2019-10-08T15:00:00Z",
+              "lat": 29.5,
+              "lon": -77,
+              "hpa": 1011,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+            },
+            {
+              "validUtc": "2019-10-09T00:00:00Z",
+              "lat": 31.4,
+              "lon": -75.8,
+              "hpa": 1010,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+            },
+            {
+              "validUtc": "2019-10-09T06:00:00Z",
+              "lat": 32.1,
+              "lon": -73.5,
+              "hpa": 1009,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+            },
+            {
+              "validUtc": "2019-10-09T12:00:00Z",
+              "lat": 32.8,
+              "lon": -72,
+              "hpa": 1011,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+            },
+            {
+              "validUtc": "2019-10-09T18:00:00Z",
+              "lat": 33.6,
+              "lon": -70.2,
+              "hpa": 1010,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+            },
+            {
+              "validUtc": "2019-10-10T00:00:00Z",
+              "lat": 33.9,
+              "lon": -68.5,
+              "hpa": 1009,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-07&edate=2019-10-12&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "957ec7ca91f50184512ac9bab2501f30a52b216756335c9719cd5cee858e66ff"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_NARR36_20191016",
+      "winter": "2019–20",
+      "winterEnd": 2020,
+      "start": "2019-10-15",
+      "end": "2019-10-18",
+      "title": "October 16–17, 2019 rapidly deepening nor’easter",
+      "classification": "noreaster",
+      "hazards": [
+        "wind",
+        "flood"
+      ],
+      "impact": "NWS documented 1 to 2 inches of rain across northern New York, locally 2 to 3 inches in the Adirondacks, and damaging wind into coastal New England.",
+      "notes": "The dashed path follows the Upper Midwest and Great Lakes low. Along the main path, the coastal low deepened from 998 hPa over Delmarva to 972 hPa over central New England in 18 hours. The 06Z October 17 fix is the eastern of two analyzed centers.",
+      "sources": [
+        {
+          "label": "NOAA Storm Events northern New York wind and cyclone deepening report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=851708"
+        },
+        {
+          "label": "NOAA Storm Events coastal Maine wind damage report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=861792"
+        },
+        {
+          "label": "WPC surface analysis for 2019-10-17 06Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2019101706.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2019-10-17 12Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2019101712.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available.",
+        "coverage": "12 timed positions on the coastal track. 8 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2019-10-16T12:00:00Z",
+            "lat": 34.6,
+            "lon": -81.4,
+            "hpa": 1007,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          },
+          {
+            "validUtc": "2019-10-16T15:00:00Z",
+            "lat": 35.7,
+            "lon": -79.3,
+            "hpa": 1005,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          },
+          {
+            "validUtc": "2019-10-16T18:00:00Z",
+            "lat": 38.2,
+            "lon": -76.7,
+            "hpa": 998,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          },
+          {
+            "validUtc": "2019-10-16T21:00:00Z",
+            "lat": 39.1,
+            "lon": -75.2,
+            "hpa": 995,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          },
+          {
+            "validUtc": "2019-10-17T00:00:00Z",
+            "lat": 40.1,
+            "lon": -74.5,
+            "hpa": 989,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          },
+          {
+            "validUtc": "2019-10-17T03:00:00Z",
+            "lat": 40.6,
+            "lon": -73.3,
+            "hpa": 984,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          },
+          {
+            "validUtc": "2019-10-17T06:00:00Z",
+            "lat": 41.5,
+            "lon": -71.1,
+            "hpa": 975,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          },
+          {
+            "validUtc": "2019-10-17T09:00:00Z",
+            "lat": 42.9,
+            "lon": -71.9,
+            "hpa": 973,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          },
+          {
+            "validUtc": "2019-10-17T12:00:00Z",
+            "lat": 43.2,
+            "lon": -71.6,
+            "hpa": 972,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          },
+          {
+            "validUtc": "2019-10-17T18:00:00Z",
+            "lat": 43.8,
+            "lon": -71.4,
+            "hpa": 976,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          },
+          {
+            "validUtc": "2019-10-18T00:00:00Z",
+            "lat": 43.9,
+            "lon": -68.9,
+            "hpa": 981,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          },
+          {
+            "validUtc": "2019-10-18T06:00:00Z",
+            "lat": 45.5,
+            "lon": -65.6,
+            "hpa": 987,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+          }
+        ],
+        "parent": {
+          "label": "Upper Midwest and Great Lakes low",
+          "points": [
+            {
+              "validUtc": "2019-10-15T12:00:00Z",
+              "lat": 44.5,
+              "lon": -92.8,
+              "hpa": 1007,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+            },
+            {
+              "validUtc": "2019-10-15T18:00:00Z",
+              "lat": 44.3,
+              "lon": -89.1,
+              "hpa": 1005,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+            },
+            {
+              "validUtc": "2019-10-16T00:00:00Z",
+              "lat": 45.1,
+              "lon": -87.3,
+              "hpa": 1003,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+            },
+            {
+              "validUtc": "2019-10-16T06:00:00Z",
+              "lat": 45.1,
+              "lon": -85.7,
+              "hpa": 998,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+            },
+            {
+              "validUtc": "2019-10-16T12:00:00Z",
+              "lat": 45.3,
+              "lon": -83.7,
+              "hpa": 997,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+            },
+            {
+              "validUtc": "2019-10-16T18:00:00Z",
+              "lat": 45.4,
+              "lon": -80,
+              "hpa": 996,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+            },
+            {
+              "validUtc": "2019-10-17T00:00:00Z",
+              "lat": 45.7,
+              "lon": -79.8,
+              "hpa": 997,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+            },
+            {
+              "validUtc": "2019-10-17T03:00:00Z",
+              "lat": 45.6,
+              "lon": -79.5,
+              "hpa": 997,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-10-13&edate=2019-10-20&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "f4c98867ad35ec2075f4347c9966deb2f7851c5458e3f0b9594129dc7d34e0e1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EP_NARR36_20191116",
+      "winter": "2019–20",
+      "winterEnd": 2020,
+      "start": "2019-11-15",
+      "end": "2019-11-18",
+      "title": "November 2019 Southeast coastal storm",
+      "classification": "noreaster",
+      "hazards": [
+        "coastal flood"
+      ],
+      "impact": "NWS documented minor to moderate coastal flooding in northeast Florida as strong onshore flow coincided with king tides.",
+      "notes": "A low formed along a stalled front off Georgia on November 15. The plotted fixes follow its southwestward loop offshore before it deepened and moved away from the Southeast coast.",
+      "sources": [
+        {
+          "label": "NWS Wilmington Southeast coastal storm review",
+          "url": "https://www.weather.gov/ilm/Nov2019CoastalStorm"
+        },
+        {
+          "label": "NOAA Storm Events northeast Florida tide and flood report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=859220"
+        },
+        {
+          "label": "WPC surface analysis for 2019-11-16 12Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2019111612.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2019-11-17 12Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2019111712.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available. At times without a usable coded fix, a nearby 0.25° ERA5 sea-level pressure minimum was checked against the valid-time surface chart.",
+        "coverage": "15 timed positions on the coastal track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2019-11-15T12:00:00Z",
+            "lat": 30.3,
+            "lon": -80.6,
+            "hpa": 1013,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-15T18:00:00Z",
+            "lat": 31.2,
+            "lon": -78.7,
+            "hpa": 1009,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-16T00:00:00Z",
+            "lat": 32.5,
+            "lon": -77,
+            "hpa": 1008,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-16T06:00:00Z",
+            "lat": 32.8,
+            "lon": -76.4,
+            "hpa": 1005,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-16T12:00:00Z",
+            "lat": 31.7,
+            "lon": -77.1,
+            "hpa": 1001,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-16T15:00:00Z",
+            "lat": 31.4,
+            "lon": -79.3,
+            "hpa": 1000,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-16T18:00:00Z",
+            "lat": 31.5,
+            "lon": -78.9,
+            "hpa": 1004,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-16T21:00:00Z",
+            "lat": 30.7,
+            "lon": -78.6,
+            "hpa": 1000,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-17T00:00:00Z",
+            "lat": 31.25,
+            "lon": -78,
+            "hpa": 1001.5,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2019111700.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataSha256": "3cd0db21402164b39ed7003c083a78368cab3338396251a978b9fef87845ae83",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1050816.0.0"
+          },
+          {
+            "validUtc": "2019-11-17T03:00:00Z",
+            "lat": 30.7,
+            "lon": -77.3,
+            "hpa": 1000,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-17T06:00:00Z",
+            "lat": 30.4,
+            "lon": -76.1,
+            "hpa": 999,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-17T12:00:00Z",
+            "lat": 31.6,
+            "lon": -74.7,
+            "hpa": 993,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-17T18:00:00Z",
+            "lat": 31.3,
+            "lon": -74.2,
+            "hpa": 994,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-18T00:00:00Z",
+            "lat": 32.9,
+            "lon": -71.8,
+            "hpa": 996,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          },
+          {
+            "validUtc": "2019-11-18T06:00:00Z",
+            "lat": 34.7,
+            "lon": -70.1,
+            "hpa": 994,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2019-11-13&edate=2019-11-21&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "f9f5abaf6a3d78b53e4159fb2dc9905d1404ef0459594e93e5dc4c8399ba1e83"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_REVIEW24_20200323",
+      "winter": "2019–20",
+      "winterEnd": 2020,
+      "start": "2020-03-23",
+      "end": "2020-03-25",
+      "title": "March 23–24, 2020 Northeast coastal snowstorm",
+      "classification": "noreaster",
+      "hazards": [
+        "snow"
+      ],
+      "impact": "NWS reported 6 to 7 inches of snow in Strafford County, New Hampshire, with rates near an inch per hour during the evening.",
+      "notes": "The inland fixes follow the Great Lakes low. NWS identified secondary development off the Mid-Atlantic coast, where the deepening low tracked northeast into the Gulf of Maine.",
+      "sources": [
+        {
+          "label": "NWS Gray March 24 snowfall report",
+          "url": "https://www.weather.gov/media/gyx/WinterArchive/pns20200324.pdf"
+        },
+        {
+          "label": "NOAA Storm Events New Hampshire snow and coastal redevelopment report",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=875641"
+        },
+        {
+          "label": "WPC surface analysis for 2020-03-23 21Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2020032321.gif"
+        },
+        {
+          "label": "WPC surface analysis for 2020-03-24 00Z",
+          "url": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2020032400.gif"
+        },
+        {
+          "label": "WPC coded surface analyses archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400"
+        }
+      ],
+      "track": {
+        "method": "Positions and central pressures come from archived NOAA coded surface analyses. Higher-resolution bulletins provide tenths of a degree when available.",
+        "coverage": "10 timed positions on the coastal track. 6 earlier or concurrent fixes on the dashed track.",
+        "positionResolutionDegrees": 0.1,
+        "points": [
+          {
+            "validUtc": "2020-03-23T06:00:00Z",
+            "lat": 33.6,
+            "lon": -75.3,
+            "hpa": 1022,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+          },
+          {
+            "validUtc": "2020-03-23T12:00:00Z",
+            "lat": 34.8,
+            "lon": -75.7,
+            "hpa": 1017,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+          },
+          {
+            "validUtc": "2020-03-23T18:00:00Z",
+            "lat": 38.1,
+            "lon": -74.9,
+            "hpa": 1014,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+          },
+          {
+            "validUtc": "2020-03-23T21:00:00Z",
+            "lat": 39.1,
+            "lon": -74.1,
+            "hpa": 1014,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+          },
+          {
+            "validUtc": "2020-03-24T00:00:00Z",
+            "lat": 39.9,
+            "lon": -72.5,
+            "hpa": 1008,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+          },
+          {
+            "validUtc": "2020-03-24T06:00:00Z",
+            "lat": 41.5,
+            "lon": -67.8,
+            "hpa": 1003,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+          },
+          {
+            "validUtc": "2020-03-24T09:00:00Z",
+            "lat": 41.2,
+            "lon": -67.2,
+            "hpa": 1002,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+          },
+          {
+            "validUtc": "2020-03-24T15:00:00Z",
+            "lat": 42.7,
+            "lon": -63.9,
+            "hpa": 999,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+          },
+          {
+            "validUtc": "2020-03-24T18:00:00Z",
+            "lat": 42.7,
+            "lon": -63,
+            "hpa": 994,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+          },
+          {
+            "validUtc": "2020-03-25T00:00:00Z",
+            "lat": 44.6,
+            "lon": -58.2,
+            "hpa": 994,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+            "sourceLabel": "Archived WPC coded analysis",
+            "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+          }
+        ],
+        "parent": {
+          "label": "Great Lakes and northern Appalachians low",
+          "points": [
+            {
+              "validUtc": "2020-03-23T12:00:00Z",
+              "lat": 41.6,
+              "lon": -82.4,
+              "hpa": 1019,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+            },
+            {
+              "validUtc": "2020-03-23T15:00:00Z",
+              "lat": 41.7,
+              "lon": -81.4,
+              "hpa": 1018,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+            },
+            {
+              "validUtc": "2020-03-23T18:00:00Z",
+              "lat": 41.8,
+              "lon": -80.5,
+              "hpa": 1016,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+            },
+            {
+              "validUtc": "2020-03-23T21:00:00Z",
+              "lat": 43.2,
+              "lon": -79.2,
+              "hpa": 1016,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+            },
+            {
+              "validUtc": "2020-03-24T00:00:00Z",
+              "lat": 43.1,
+              "lon": -78.1,
+              "hpa": 1018,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+            },
+            {
+              "validUtc": "2020-03-24T06:00:00Z",
+              "lat": 42.2,
+              "lon": -75.3,
+              "hpa": 1017,
+              "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2020-03-21&edate=2020-03-27&fmt=text&limit=400",
+              "sourceLabel": "Archived WPC coded analysis",
+              "dataSha256": "74403c8ebf23f04b9f2e229287534c7c297e9db400b0a7d5cfabdebd504471ce"
+            }
+          ]
+        }
+      }
     }
   ]
 }
