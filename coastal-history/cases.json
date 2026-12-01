@@ -708,8 +708,8 @@
         "wind",
         "travel"
       ],
-      "impact": "FAA implemented a wind-related ground-delay program at Fort Lauderdale. Buoys farther north recorded sustained northeast winds during the coastal phase.",
-      "notes": "The coastal branch crossed into the Atlantic between 18 and 21 UTC. This review uses the wind-related program during the coastal phase. The earlier thunderstorm notices describe a separate impact mechanism. The strict classification carries moderate confidence in impact attribution.",
+      "impact": "FAA put a WEATHER/WIND arrival-delay program in effect at Fort Lauderdale from 22:00Z February 18 through 01:59Z February 19.",
+      "notes": "The Gulf-origin low crossed southern Florida and strengthened offshore. Buoy 41009 measured five qualifying northeast observations 19–23Z. Fort Lauderdale recorded lighter winds during the program. Eight sampled water-level gauges stayed below the minor coastal-flood threshold.",
       "sources": [
         {
           "label": "NWS Melbourne discussion",
@@ -28266,16 +28266,16 @@
       "id": "EP_WX_20020422_NE",
       "winter": "2001–02",
       "winterEnd": 2002,
-      "start": "2002-04-22",
+      "start": "2002-04-21",
       "end": "2002-04-23",
-      "title": "April 22–23, 2002 Mid-Atlantic to New England coastal storm",
+      "title": "April 21–23, 2002 Mid-Atlantic to New England coastal storm",
       "classification": "noreaster",
       "hazards": [
         "snow",
         "wind"
       ],
       "impact": "NWS recorded up to 4 inches of snow in New Hampshire, with the report beginning at 16Z April 22, and 4 to 6 inches in Washington County, Vermont, with the report beginning at 01Z April 23. Nantucket Shoals reported northeast winds as high as 28 kt during the coastal phase.",
-      "notes": "The first mapped coastal center is southeast of Delmarva at 09Z April 22. The Vermont Storm Data report traces the storm from the Mid-Atlantic coast to south of New England. The connection to an earlier April 21–22 offshore wave remains uncertain.",
+      "notes": "Morehead City discussions describe the Outer Banks wave already moving offshore on April 21 and still driving northeast winds before the April 22 deepening. The earlier track uses ERA5 pressure minima. The break at 09Z April 22 marks the switch to whole-degree WPC positions. Western and northern inland lows were also present.",
       "sources": [
         {
           "label": "NOAA Storm Events, Vermont snow",
@@ -28300,14 +28300,102 @@
         {
           "label": "WPC coded surface analyses archived by Iowa State",
           "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2002-04-20&edate=2002-04-25&fmt=text&limit=400"
+        },
+        {
+          "label": "NWS Morehead City offshore-wave discussion at 00:58Z",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?e=200204220058&pil=AFDMHX"
+        },
+        {
+          "label": "NWS Morehead City offshore-wave discussion at 06:57Z",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?e=200204220657&pil=AFDMHX"
         }
       ],
       "track": {
-        "method": "Whole-degree positions and pressures come from archived WPC coded surface analyses.",
-        "coverage": "8 timed coastal or offshore fixes.",
+        "method": "The April 21 Outer Banks wave uses native 0.25° ERA5 pressure minima. The later Mid-Atlantic and New England segment uses whole-degree WPC fixes.",
+        "coverage": "16 timed pressure fixes from April 21 through April 23 UTC.",
         "positionResolutionDegrees": 1,
-        "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2002-04-20&edate=2002-04-25&fmt=text&limit=400",
+        "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896777.0.0",
         "points": [
+          {
+            "validUtc": "2002-04-21T17:00:00Z",
+            "lat": 35,
+            "lon": -75,
+            "hpa": 1011.97,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896777.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896777.0.0",
+            "dataSha256": "6afaeb0af83d3220d0a4c775c3b14d5a9ba43a63c930e3e231881b7373a02a1e"
+          },
+          {
+            "validUtc": "2002-04-21T18:00:00Z",
+            "lat": 35,
+            "lon": -74.5,
+            "hpa": 1012.01,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896778.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896778.0.0",
+            "dataSha256": "593862196cb324ae6b25afa2aca29a20240b893192756f8a42da21f2f76632bf"
+          },
+          {
+            "validUtc": "2002-04-21T21:00:00Z",
+            "lat": 35,
+            "lon": -75,
+            "hpa": 1010.67,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896781.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896781.0.0",
+            "dataSha256": "872e2747b1b5f0255e3e827ae6501ec2805010d2cf85e006738b9fcd25a2c926"
+          },
+          {
+            "validUtc": "2002-04-21T23:00:00Z",
+            "lat": 35.5,
+            "lon": -74.75,
+            "hpa": 1010.22,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896783.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896783.0.0",
+            "dataSha256": "8633f76b594cbb40c4caa0dc410856abccdc2ded15e2f94dbe680a0c3099f67f"
+          },
+          {
+            "validUtc": "2002-04-22T00:00:00Z",
+            "lat": 35.5,
+            "lon": -74.25,
+            "hpa": 1010.89,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896784.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896784.0.0",
+            "dataSha256": "1676046af10998a37392d0fcad2dfb760deddafd581598461da75634ecf0c12a"
+          },
+          {
+            "validUtc": "2002-04-22T03:00:00Z",
+            "lat": 35.5,
+            "lon": -74,
+            "hpa": 1010.98,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896787.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896787.0.0",
+            "dataSha256": "ef539f520636ba100fa2712a5590a7e1f01ab4917cf796b8dd0015195f00ee6d"
+          },
+          {
+            "validUtc": "2002-04-22T06:00:00Z",
+            "lat": 35.75,
+            "lon": -74,
+            "hpa": 1009.24,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896790.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896790.0.0",
+            "dataSha256": "75679a64d4514499bea06bf387e1e59417a0e3432360c5206d54ab752f49d5ec"
+          },
+          {
+            "validUtc": "2002-04-22T08:00:00Z",
+            "lat": 36,
+            "lon": -75,
+            "hpa": 1008.02,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896792.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/896792.0.0",
+            "dataSha256": "0a223324da14bbf1aeef85f3f6e8dde5bbc86a9e0f16d0f7d8209acec96ad491"
+          },
           {
             "validUtc": "2002-04-22T09:00:00Z",
             "lat": 37,
@@ -28315,7 +28403,8 @@
             "hpa": 1005,
             "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2002-04-20&edate=2002-04-25&fmt=text&limit=400",
             "sourceLabel": "WPC coded surface analysis",
-            "dataSha256": "bb7fb918a0da28a0d0a28478466f56d336d79bffc85a30d599e36be06f03d3c0"
+            "dataSha256": "bb7fb918a0da28a0d0a28478466f56d336d79bffc85a30d599e36be06f03d3c0",
+            "breakBefore": true
           },
           {
             "validUtc": "2002-04-22T12:00:00Z",
@@ -28658,7 +28747,7 @@
         "wind"
       ],
       "impact": "NWS Wakefield documented flooded roads in Norfolk, Portsmouth and Pasquotank County as rain bands rotated around the slow cyclone. Delaware Bay buoy 44009 measured 22 consecutive northeast wind reports.",
-      "notes": "NWS Morehead City analyzed a surface low near a coastal-plain convergence zone on April 20 and reported the main low offshore by midmorning April 21. The solid track follows the April 21 nearshore center. The dashed track shows a concurrent low farther south. The first coastal phase still brackets 00Z April 21.",
+      "notes": "WPC places the parent Carolina low inland at 00Z April 21. ERA5 first resolves the reviewed Atlantic minima at 02–03Z, and WPC plots the nearshore center by 06Z. The solid track follows that northern center. The dashed track shows the concurrent low farther south. The documented coastal phase starts in the April 21 UTC week.",
       "sources": [
         {
           "label": "NOAA Storm Events, Tidewater flood",
@@ -28699,6 +28788,10 @@
         {
           "label": "WPC coded surface analyses archived by Iowa State",
           "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2008-04-19&edate=2008-04-24&fmt=text&limit=400"
+        },
+        {
+          "label": "NWS Morehead City discussion of the April 20 inland low",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?e=200804201916&pil=AFDMHX"
         }
       ],
       "track": {
@@ -30756,6 +30849,305 @@
             "hpa": 1007.0,
             "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750",
             "sourceLabel": "WPC coded surface analysis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_DOC_20071118_COASTAL",
+      "title": "November 18–19, 2007 Virginia coastal wave and Pennsylvania snow",
+      "winterEnd": 2008,
+      "start": "2007-11-18",
+      "end": "2007-11-19",
+      "classification": "noreaster",
+      "hazards": [
+        "snow",
+        "wind",
+        "travel"
+      ],
+      "impact": "NOAA documented heavy wet snow, downed trees and roughly 13,000 power outages across the Poconos and Lehigh Valley. Buoy 44004 measured 24 successive qualifying northeast observations from November 18 into November 19.",
+      "notes": "The coastal wave developed off Virginia during the ongoing snow event. The Mount Holly analysis describes a coupled inland low, offshore low and upper disturbance. The snow and outage totals cover the combined event.",
+      "sources": [
+        {
+          "label": "NOAA Storm Events, Monroe County snow and regional outages",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=64774"
+        },
+        {
+          "label": "NWS Mount Holly, November 18 evening analysis",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?e=200711182246&pil=AFDPHI"
+        },
+        {
+          "label": "NDBC buoy 44004 wind observations",
+          "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/44004h2007.txt.gz"
+        }
+      ],
+      "winter": "2007–08",
+      "track": {
+        "method": "Native final ERA5 0.25° pressure minima cross-checked against the surface and local forecast analyses.",
+        "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945654.0.0",
+        "positionResolutionDegrees": 0.25,
+        "coverage": "11 timed offshore pressure fixes.",
+        "points": [
+          {
+            "validUtc": "2007-11-18T06:00:00Z",
+            "lat": 35,
+            "lon": -75,
+            "hpa": 1019.19,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945654.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945654.0.0",
+            "dataSha256": "1ef9f08594f5b0495f8cb02a195d182b326f0523d7f25e8017947d8ee208c0f1"
+          },
+          {
+            "validUtc": "2007-11-18T09:00:00Z",
+            "lat": 36,
+            "lon": -73.5,
+            "hpa": 1019.55,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945657.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945657.0.0",
+            "dataSha256": "c37220cc10e17c36127e7137ca3d6e1262d5c3a66760088dfa13e7aace5bfd9a"
+          },
+          {
+            "validUtc": "2007-11-18T12:00:00Z",
+            "lat": 36,
+            "lon": -72.75,
+            "hpa": 1020.0,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945660.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945660.0.0",
+            "dataSha256": "8aa368a7b80b7b2b95ebc45cdfd00e2f39c22a7d9a4da8e91acf4506aaa567f1"
+          },
+          {
+            "validUtc": "2007-11-18T18:00:00Z",
+            "lat": 36.25,
+            "lon": -72.25,
+            "hpa": 1020.11,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945666.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945666.0.0",
+            "dataSha256": "bc475af08df3a7fb31d43f8b270dd3d363a5c8cd817bb19d060721a42e54f96e"
+          },
+          {
+            "validUtc": "2007-11-18T21:00:00Z",
+            "lat": 36,
+            "lon": -71.25,
+            "hpa": 1020.4,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945669.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945669.0.0",
+            "dataSha256": "554eea689b547c4b468e09f8b7eb24f66d8288bca8cd642dcf64a97a359cbde5"
+          },
+          {
+            "validUtc": "2007-11-19T00:00:00Z",
+            "lat": 35.75,
+            "lon": -69.25,
+            "hpa": 1020.48,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945672.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945672.0.0",
+            "dataSha256": "6ebd4fc2cce5d89b8dbf93abf52d6f3542be785a323350f993c6a235e84096e8"
+          },
+          {
+            "validUtc": "2007-11-19T03:00:00Z",
+            "lat": 35.75,
+            "lon": -68.25,
+            "hpa": 1020.12,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945675.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945675.0.0",
+            "dataSha256": "a92021529cf88865228ba5adf7304593d896fc7dc9ef655ad26bd20c9470d6bb"
+          },
+          {
+            "validUtc": "2007-11-19T06:00:00Z",
+            "lat": 36,
+            "lon": -67.25,
+            "hpa": 1018.73,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945678.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945678.0.0",
+            "dataSha256": "52a1cfef7f7f5fbfea00cf5fafd5b493f532b329be80699b435bd723e19ebd32"
+          },
+          {
+            "validUtc": "2007-11-19T09:00:00Z",
+            "lat": 35.75,
+            "lon": -66.25,
+            "hpa": 1017.15,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945681.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945681.0.0",
+            "dataSha256": "7ef246589e4ed87d62533a42916c29a2a8b09b10dfdda577b7aa483d3e89ce29"
+          },
+          {
+            "validUtc": "2007-11-19T12:00:00Z",
+            "lat": 35.75,
+            "lon": -64.5,
+            "hpa": 1017.23,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945684.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945684.0.0",
+            "dataSha256": "0f866656592c5193afa0303b803da28b9cfe29eb6e5f7edcdfc96031c023b6c9"
+          },
+          {
+            "validUtc": "2007-11-19T18:00:00Z",
+            "lat": 36.25,
+            "lon": -62.75,
+            "hpa": 1013.14,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945690.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/945690.0.0",
+            "dataSha256": "0d34a19fbaeeeba56e296b0f3f1803f16d94cf30e592d3e46274af102638c998"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_DOC_20080407_COASTAL",
+      "title": "April 7–9, 2008 northeast Florida coastal low and Ponte Vedra erosion",
+      "winterEnd": 2008,
+      "start": "2008-04-07",
+      "end": "2008-04-09",
+      "classification": "noreaster",
+      "hazards": [
+        "high surf",
+        "wind"
+      ],
+      "impact": "NOAA documented significant beach erosion and homes threatened by collapse near South Ponte Vedra Beach Boulevard. Mayport measured ten successive qualifying northeast wind observations as the coastal low strengthened the onshore flow.",
+      "notes": "A broad Gulf-origin low crossed Florida, and its Atlantic phase strengthened the wind gradient against coastal high pressure. Some erosion had begun on April 6. The plotted positions start with the reviewed April 7 offshore phase.",
+      "sources": [
+        {
+          "label": "NOAA Storm Events, Ponte Vedra erosion",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=94087"
+        },
+        {
+          "label": "NWS Jacksonville, April 7 surface and marine discussion",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?e=200804071341&pil=AFDJAX"
+        },
+        {
+          "label": "NOAA CO-OPS Mayport station and historical data",
+          "url": "https://tidesandcurrents.noaa.gov/stationhome.html?id=8720218"
+        },
+        {
+          "label": "NDBC St. Augustine wind observations",
+          "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/sauf1h2008.txt.gz"
+        }
+      ],
+      "winter": "2007–08",
+      "track": {
+        "method": "Native final ERA5 0.25° pressure minima cross-checked against the surface and local forecast analyses.",
+        "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949035.0.0",
+        "positionResolutionDegrees": 0.25,
+        "coverage": "11 timed offshore pressure fixes.",
+        "points": [
+          {
+            "validUtc": "2008-04-07T03:00:00Z",
+            "lat": 28.5,
+            "lon": -80,
+            "hpa": 1014.57,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949035.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949035.0.0",
+            "dataSha256": "970f25ae1de2c9dfa17d0f515343fba9e129df77aa5107e5d32e4b10a85c14a2"
+          },
+          {
+            "validUtc": "2008-04-07T06:00:00Z",
+            "lat": 29.5,
+            "lon": -79.75,
+            "hpa": 1012.03,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949038.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949038.0.0",
+            "dataSha256": "87fe2d5573f9361c22f57f883a806fde7f7d55db1912ba5f05ef87c1feda25e7"
+          },
+          {
+            "validUtc": "2008-04-07T09:00:00Z",
+            "lat": 30,
+            "lon": -79.25,
+            "hpa": 1009.2,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949041.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949041.0.0",
+            "dataSha256": "42150831d276db635b492d7e7d506998cf2287a5908a6feb03755ef8ed38b699"
+          },
+          {
+            "validUtc": "2008-04-07T12:00:00Z",
+            "lat": 30.25,
+            "lon": -78.75,
+            "hpa": 1009.73,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949044.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949044.0.0",
+            "dataSha256": "9e6221808c0d5b717c99b15d4541c113131294686851eef09c5f9d22e6a224a7"
+          },
+          {
+            "validUtc": "2008-04-07T15:00:00Z",
+            "lat": 30.25,
+            "lon": -78.5,
+            "hpa": 1010.84,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949047.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949047.0.0",
+            "dataSha256": "b88b3cb267f7433fdc5a1a9869d07d687c5b771523d049ceb606f10b3d93f0ad"
+          },
+          {
+            "validUtc": "2008-04-07T18:00:00Z",
+            "lat": 30.5,
+            "lon": -78,
+            "hpa": 1009.57,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949050.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949050.0.0",
+            "dataSha256": "d77424f0f6a078270f0f737a4bf92b3c5b5d79e9816c12b0ed255b9679bedbca"
+          },
+          {
+            "validUtc": "2008-04-07T21:00:00Z",
+            "lat": 30.5,
+            "lon": -77.75,
+            "hpa": 1007.77,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949053.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949053.0.0",
+            "dataSha256": "3b1451b6fc875ec5b16ed5b09938674ca952206c20a2b3bf308a8f7534176a2f"
+          },
+          {
+            "validUtc": "2008-04-08T00:00:00Z",
+            "lat": 30,
+            "lon": -78,
+            "hpa": 1009.23,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949056.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949056.0.0",
+            "dataSha256": "9e14d0393d32788344c79e8d801802eed485d61e453c858f36a33bad96f7bb93"
+          },
+          {
+            "validUtc": "2008-04-08T03:00:00Z",
+            "lat": 29.5,
+            "lon": -78,
+            "hpa": 1010.6,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949059.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949059.0.0",
+            "dataSha256": "647d796f6d52a0752b815c9a4a580f3d8fee7a63c538f593e6dffbda3819a41a"
+          },
+          {
+            "validUtc": "2008-04-08T06:00:00Z",
+            "lat": 29,
+            "lon": -77.75,
+            "hpa": 1011.16,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949062.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949062.0.0",
+            "dataSha256": "6686a051b9a3b87fe36d72845d5f68a1ccd305180d2fa5f0617b991694b9cbed"
+          },
+          {
+            "validUtc": "2008-04-08T09:00:00Z",
+            "lat": 28.5,
+            "lon": -77.5,
+            "hpa": 1010.85,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949065.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/949065.0.0",
+            "dataSha256": "bdcfbef1392fd4f074e39d147cb08c6288a79b4caaa9670c9a44daab76f8de79"
           }
         ]
       }
