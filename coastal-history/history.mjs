@@ -310,7 +310,7 @@ function showWinterCoverage(data) {
   $("winter-coverage-status").textContent = `${wintersMapped} of 45 historical winters have tracks. ${caseMatches} of ${documented} nor’easters from the November audit are mapped. These winters have ${noreastersMapped} mapped nor’easters.`;
 }
 try {
-  const [data, geography] = await Promise.all([loadJson("./cases.json?v=20261201-coastal-evidence"),loadJson("./geography.json")]);
+  const [data, geography] = await Promise.all([loadJson("./cases.json?v=20261201-april-clock-review"),loadJson("./geography.json")]);
   if (!data.cases?.length || !geography.land?.length) throw new Error("Atlas data empty");
   trackMap = createTrackMap(canvas,geography);
   cases = data.cases.sort((a,b)=>b.start.localeCompare(a.start));
