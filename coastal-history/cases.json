@@ -30449,6 +30449,316 @@
           }
         ]
       }
+    },
+    {
+      "id": "EP_DOC_19980308_COASTAL",
+      "winter": "1997–98",
+      "winterEnd": 1998,
+      "start": "1998-03-08",
+      "end": "1998-03-09",
+      "title": "March 8–9, 1998 Delmarva–Long Island coastal storm",
+      "classification": "noreaster",
+      "hazards": [
+        "heavy rain",
+        "flood",
+        "wind"
+      ],
+      "impact": "NOAA documented widespread street and small-stream flooding in the New York City area. Ambrose Light observed seven successive hourly northeast winds of at least 15 kt during the March 9 flooding.",
+      "notes": "NOAA traced the flooding to a two-low system. A coastal wave near Delmarva and a stronger inland low both supplied moisture and forcing. The track shows the analyzed coastal positions and marks a gap in center continuity.",
+      "sources": [
+        {
+          "label": "NOAA Storm Events, New York City-area flooding",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=5637032"
+        },
+        {
+          "label": "NOAA Storm Events, southern Connecticut flash flooding",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=5637045"
+        },
+        {
+          "label": "WPC coded surface positions archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=1998-03-07&edate=1998-03-12&fmt=text&limit=750"
+        },
+        {
+          "label": "NDBC Ambrose Light wind observations",
+          "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/alsn6h1998.txt.gz"
+        }
+      ],
+      "track": {
+        "method": "WPC coded surface analysis, with positions reported to whole degrees. A gap separates the March 8 coastal fixes from a shallow center plotted nearer Delmarva early March 9.",
+        "coverage": "4 timed pressure fixes, 1998-03-08 to 1998-03-09 UTC.",
+        "positionResolutionDegrees": 1.0,
+        "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=1998-03-07&edate=1998-03-12&fmt=text&limit=750",
+        "points": [
+          {
+            "validUtc": "1998-03-08T06:00:00Z",
+            "lat": 37,
+            "lon": -76,
+            "hpa": 1016.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=1998-03-07&edate=1998-03-12&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          },
+          {
+            "validUtc": "1998-03-08T12:00:00Z",
+            "lat": 38,
+            "lon": -73,
+            "hpa": 1016.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=1998-03-07&edate=1998-03-12&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          },
+          {
+            "validUtc": "1998-03-08T18:00:00Z",
+            "lat": 38,
+            "lon": -73,
+            "hpa": 1016.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=1998-03-07&edate=1998-03-12&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          },
+          {
+            "validUtc": "1998-03-09T06:00:00Z",
+            "lat": 38,
+            "lon": -76,
+            "hpa": 1005.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=1998-03-07&edate=1998-03-12&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis",
+            "breakBefore": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_DOC_20151215_COASTAL",
+      "winter": "2015–16",
+      "winterEnd": 2016,
+      "start": "2015-12-15",
+      "end": "2015-12-16",
+      "title": "December 15, 2015 Gulf of Maine coastal secondary",
+      "classification": "noreaster",
+      "hazards": [
+        "snow",
+        "ice",
+        "wind"
+      ],
+      "impact": "NOAA reported generally 5–9 inches of snow and locally up to 11 inches in southeastern Aroostook County. Parts of eastern Maine also received 0.25–0.40 inch of ice. Eastport recorded northeast winds up to 23 kt in the overlapping snowfall window.",
+      "notes": "A secondary became dominant near the Maine coast and moved east into the Maritimes. Eastport measured ten successive qualifying hourly northeast observations through 16Z December 15. NOAA's Aroostook snowfall report began at 11Z.",
+      "sources": [
+        {
+          "label": "NOAA Storm Events, coastal secondary and Maine snowfall",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=610474"
+        },
+        {
+          "label": "NOAA CO-OPS Eastport six-minute wind observations",
+          "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=wind&application=wpc_coastal_research&station=8410140&begin_date=20151214+00%3A00&end_date=20151216+18%3A00&time_zone=gmt&units=english&format=csv"
+        },
+        {
+          "label": "WPC coded surface positions archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2015-12-14&edate=2015-12-17&fmt=text&limit=750"
+        }
+      ],
+      "track": {
+        "method": "Native final ERA5 0.25° sea-level pressure minima, corroborated by WPC surface analyses.",
+        "coverage": "8 timed pressure fixes, 2015-12-15 to 2015-12-16 UTC.",
+        "positionResolutionDegrees": 0.25,
+        "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016433.0.0",
+        "points": [
+          {
+            "validUtc": "2015-12-15T09:00:00Z",
+            "lat": 43,
+            "lon": -70.25,
+            "hpa": 991.8,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016433.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016433.0.0",
+            "dataSha256": "92c06dff722a70f9a8909c52393f7110df612fd860fda5032a2f878806044b86"
+          },
+          {
+            "validUtc": "2015-12-15T12:00:00Z",
+            "lat": 43.5,
+            "lon": -69,
+            "hpa": 988.26,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2015121512.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016436.0.0",
+            "dataSha256": "0f68c030218d6810af764c0c020d86ec1c38778f30601fe3d9172daaa3de76b2"
+          },
+          {
+            "validUtc": "2015-12-15T15:00:00Z",
+            "lat": 44,
+            "lon": -67.75,
+            "hpa": 984.58,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016439.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016439.0.0",
+            "dataSha256": "0cb306be9104d527ada85fa044a088e30d38d7c6f31edf153e249b8d7a4d07d4"
+          },
+          {
+            "validUtc": "2015-12-15T18:00:00Z",
+            "lat": 44.25,
+            "lon": -66.75,
+            "hpa": 980.23,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2015121518.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016442.0.0",
+            "dataSha256": "682f4cfa08d6b297862ec08c2d201ad3ec7a29a250a44bfe9c5317108d066ef0"
+          },
+          {
+            "validUtc": "2015-12-15T21:00:00Z",
+            "lat": 44.25,
+            "lon": -64.25,
+            "hpa": 979.55,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016445.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016445.0.0",
+            "dataSha256": "9e7da6e1155d4d3e3c809af6de4a46c79c8596a99c15e4283206e243b91de7fd"
+          },
+          {
+            "validUtc": "2015-12-16T00:00:00Z",
+            "lat": 44.25,
+            "lon": -63.25,
+            "hpa": 977.56,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2015121600.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016448.0.0",
+            "dataSha256": "9ca35fed2fad233a8c9146433ecef6c2a78eb9b596d8b337c61e86ea705e9c4a"
+          },
+          {
+            "validUtc": "2015-12-16T03:00:00Z",
+            "lat": 43.75,
+            "lon": -62.25,
+            "hpa": 979.52,
+            "sourceUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016451.0.0",
+            "sourceLabel": "ERA5 pressure field",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016451.0.0",
+            "dataSha256": "821110d73ea90f77e90d94588e195f3895a12c521b0971d42e7ec5317e03450e"
+          },
+          {
+            "validUtc": "2015-12-16T06:00:00Z",
+            "lat": 43,
+            "lon": -60.5,
+            "hpa": 982.35,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2015121606.gif",
+            "sourceLabel": "WPC comparison chart",
+            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/1016454.0.0",
+            "dataSha256": "0e98f96f23d87ca3c8a1260fec593f8433f3f8dcac0b6dfd1e2f8d1188298d31"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_DOC_20160109_COASTAL",
+      "winter": "2015–16",
+      "winterEnd": 2016,
+      "start": "2016-01-08",
+      "end": "2016-01-10",
+      "title": "January 8–10, 2016 Mid-Atlantic coastal wave and Long Island flooding",
+      "classification": "noreaster",
+      "hazards": [
+        "coastal flood",
+        "wind"
+      ],
+      "impact": "NOAA documented one to two feet of street inundation in southern Queens and a 6.4 ft MLLW water level at Freeport during the January 10 high tide.",
+      "notes": "A Gulf-origin wave entered the western Atlantic January 9. The coastal wave and southeast Canadian high sustained northeast flow during the water-level buildup. A later east-to-southeast wind phase and astronomical high tide contributed to the flood. A separate Atlantic low later became Hurricane Alex.",
+      "sources": [
+        {
+          "label": "NOAA Storm Events, southern Queens inundation and wind setup",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=615904"
+        },
+        {
+          "label": "Village of Freeport hazard mitigation plan, Long Island coastal flooding",
+          "url": "https://freeportny.com/DocumentCenter/View/10064/2020-ADOPTED-ALL-HAZARD-MITAGATION-PLAN#page=57"
+        },
+        {
+          "label": "WPC coded surface positions archived by Iowa State",
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750"
+        },
+        {
+          "label": "NDBC New York Harbor Entrance wind observations",
+          "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/44065h2016.txt.gz"
+        },
+        {
+          "label": "NHC Hurricane Alex report, separate precursor circulation",
+          "url": "https://www.nhc.noaa.gov/data/tcr/AL012016_Alex.pdf#page=2"
+        }
+      ],
+      "track": {
+        "method": "WPC coded whole-degree fixes follow the Gulf-origin coastal wave. The mapped track ends where the pressure analyses cease to support a continuous center.",
+        "coverage": "9 timed pressure fixes, 2016-01-08 to 2016-01-10 UTC.",
+        "positionResolutionDegrees": 1.0,
+        "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750",
+        "points": [
+          {
+            "validUtc": "2016-01-08T06:00:00Z",
+            "lat": 29,
+            "lon": -86,
+            "hpa": 1010.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          },
+          {
+            "validUtc": "2016-01-08T12:00:00Z",
+            "lat": 29,
+            "lon": -85,
+            "hpa": 1010.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          },
+          {
+            "validUtc": "2016-01-08T18:00:00Z",
+            "lat": 29,
+            "lon": -84,
+            "hpa": 1012.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          },
+          {
+            "validUtc": "2016-01-09T00:00:00Z",
+            "lat": 27,
+            "lon": -81,
+            "hpa": 1011.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          },
+          {
+            "validUtc": "2016-01-09T06:00:00Z",
+            "lat": 28,
+            "lon": -79,
+            "hpa": 1011.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          },
+          {
+            "validUtc": "2016-01-09T12:00:00Z",
+            "lat": 29,
+            "lon": -79,
+            "hpa": 1010.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          },
+          {
+            "validUtc": "2016-01-09T18:00:00Z",
+            "lat": 31,
+            "lon": -79,
+            "hpa": 1011.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          },
+          {
+            "validUtc": "2016-01-10T00:00:00Z",
+            "lat": 33,
+            "lon": -79,
+            "hpa": 1009.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          },
+          {
+            "validUtc": "2016-01-10T03:00:00Z",
+            "lat": 33,
+            "lon": -79,
+            "hpa": 1007.0,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-05&edate=2016-01-15&fmt=text&limit=750",
+            "sourceLabel": "WPC coded surface analysis"
+          }
+        ]
+      }
     }
   ]
 }
