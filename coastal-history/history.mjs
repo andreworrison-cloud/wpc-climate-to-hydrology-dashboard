@@ -265,20 +265,22 @@ async function loadJson(path) {
 function showWinterCoverage(data) {
   const mappedByWinter = new Map();
   for (const storm of cases) {
-    if (!mappedByWinter.has(storm.winterEnd)) mappedByWinter.set(storm.winterEnd, new Set());
-    mappedByWinter.get(storm.winterEnd).add(storm.id);
+    if (!mappedByWinter.has(storm.winterEnd)) mappedByWinter.set(storm.winterEnd, new Map());
+    mappedByWinter.get(storm.winterEnd).set(storm.id, storm.classification);
   }
   if (data.winters?.length !== 45) throw new Error("Expected 45 audited winters");
   let wintersMapped = 0;
   let caseMatches = 0;
   let documented = 0;
+  let noreastersMapped = 0;
   const rows = [...data.winters].reverse().map(({winterEnd, registered, documentedNoreasters, matchedCaseIds})=>{
-    const mapped = mappedByWinter.get(winterEnd) ?? new Set();
+    const mapped = mappedByWinter.get(winterEnd) ?? new Map();
     const matched = matchedCaseIds.filter(id=>mapped.has(id)).length;
-    const pending = documentedNoreasters - matched;
+    const strictCount = [...mapped.values()].filter(classification=>classification==="noreaster").length;
     if (mapped.size) wintersMapped++;
     caseMatches += matched;
     documented += documentedNoreasters;
+    noreastersMapped += strictCount;
     const row = elem("tr","");
     const season = elem("th","");
     season.scope = "row";
@@ -300,15 +302,15 @@ function showWinterCoverage(data) {
     }
     const trackCount = elem("td",mapped.size);
     trackCount.className = mapped.size ? "mapped" : "unmapped";
-    row.append(season,elem("td",registered),elem("td",documentedNoreasters),trackCount,elem("td",pending));
+    row.append(season,elem("td",registered),elem("td",documentedNoreasters),elem("td",strictCount),trackCount);
     return row;
   });
   $("winter-coverage-rows").replaceChildren(...rows);
   $("coverage-table-scroll").hidden = false;
-  $("winter-coverage-status").textContent = `${wintersMapped} of 45 historical winters have public tracks. ${caseMatches} of ${documented} impact-documented nor’easters have matched tracks.`;
+  $("winter-coverage-status").textContent = `${wintersMapped} of 45 historical winters have tracks. ${caseMatches} of ${documented} nor’easters from the November audit are mapped. These winters have ${noreastersMapped} mapped nor’easters.`;
 }
 try {
-  const [data, geography] = await Promise.all([loadJson("./cases.json?v=20261130-2019-20"),loadJson("./geography.json")]);
+  const [data, geography] = await Promise.all([loadJson("./cases.json?v=20261130-winter-coverage"),loadJson("./geography.json")]);
   if (!data.cases?.length || !geography.land?.length) throw new Error("Atlas data empty");
   trackMap = createTrackMap(canvas,geography);
   cases = data.cases.sort((a,b)=>b.start.localeCompare(a.start));
