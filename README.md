@@ -32,6 +32,6 @@ Replace only:
 
 Then rerun `Actions -> Update climate data`.
 
-## Coastal storm research
+## Coastal storm history and research
 
-The unfinished coastal research section has been withdrawn from the public dashboard. Its implementation and dated research snapshot are retained for development. A replacement must explain all four indicators, the target, axes and uncertainty before publication. See [data scope and qualification requirements](docs/COASTAL_RESEARCH.md).
+The [East Coast Storm History atlas](https://andreworrison-cloud.github.io/wpc-climate-to-hydrology-dashboard/coastal-history/) shows source-linked tracks and impacts across the 45 winters from 1979–80 through 2023–24. Its coverage table identifies which counts come from the November 22 audit. [Coastal climate research qualification](docs/COASTAL_RESEARCH.md) describes the separate work on climate relationships and forecast verification.
