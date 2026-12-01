@@ -12073,48 +12073,22 @@
         "flood"
       ],
       "impact": "Parts of southern New Jersey received 2 to 5 inches of rain. Storm Data records roadway and stream flooding, including overflow of the Cooper River at Haddonfield.",
-      "notes": "The earliest reviewed fixes trace a low over the lower Ohio and Tennessee valleys. Center continuity across the Appalachians is uncertain. The eastern low deepened near the Mid-Atlantic coast before moving out over the Atlantic.",
+      "notes": "The dashed track follows the inland parent low through December 5 at 00Z. Grumm and Nicosia identified a separate Virginia low developing by 03Z. It became the dominant low by 06Z, while the parent weakened. The solid track follows the secondary low from the Mid-Atlantic to the western Atlantic.",
       "sources": [
         {
           "label": "NOAA Storm Data, December 5 New Jersey flooding",
           "url": "https://digital.library.unt.edu/ark:/67531/metadc2595553/m1/22/"
+        },
+        {
+          "label": "Grumm and Nicosia (1997), December 5 surface analyses, Figure 10",
+          "url": "https://nwafiles.nwas.org/digest/papers/1997/Vol21No3/Pg10-Grumm.pdf#page=7"
         }
       ],
       "track": {
         "method": "Positions and pressures are selected native 0.25° final ERA5 sea-level pressure minima reviewed against the archived WPC surface analysis at each plotted time.",
-        "coverage": "Two segments show the inland and eastern lows. The break falls between December 5 at 00Z and 06Z.",
+        "coverage": "Eight timed fixes for the secondary low and three fixes for the inland parent.",
         "positionResolutionDegrees": 0.25,
         "points": [
-          {
-            "validUtc": "1993-12-04T12:00:00Z",
-            "lat": 38.5,
-            "lon": -87.75,
-            "hpa": 1006.0,
-            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993120412z.gif",
-            "sourceLabel": "WPC comparison chart",
-            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/823332.0.0",
-            "dataSha256": "bf5cc90e32bfbdc5c1b18fb0b191da756c0d6edbddbb7647473907408566fcbc"
-          },
-          {
-            "validUtc": "1993-12-04T18:00:00Z",
-            "lat": 37.75,
-            "lon": -87,
-            "hpa": 1002.0,
-            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993120418z.gif",
-            "sourceLabel": "WPC comparison chart",
-            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/823338.0.0",
-            "dataSha256": "619047bf8fc7729f20c1abba5d15f4761c2d0a65473e2b346d20a31b4646d3aa"
-          },
-          {
-            "validUtc": "1993-12-05T00:00:00Z",
-            "lat": 36.25,
-            "lon": -86.5,
-            "hpa": 1000.7,
-            "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993120500z.gif",
-            "sourceLabel": "WPC comparison chart",
-            "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/823344.0.0",
-            "dataSha256": "904ce12e4385358ee422304601fff562690e212c6f7e89e9143fee4e120cee1e"
-          },
           {
             "validUtc": "1993-12-05T06:00:00Z",
             "lat": 36.5,
@@ -12123,8 +12097,7 @@
             "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993120506z.gif",
             "sourceLabel": "WPC comparison chart",
             "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/823350.0.0",
-            "dataSha256": "7ae6183617fbc11cd82725b2dcec153806bccccd84082c71c748e973fd12e3c3",
-            "breakBefore": true
+            "dataSha256": "7ae6183617fbc11cd82725b2dcec153806bccccd84082c71c748e973fd12e3c3"
           },
           {
             "validUtc": "1993-12-05T12:00:00Z",
@@ -12140,7 +12113,7 @@
             "validUtc": "1993-12-05T18:00:00Z",
             "lat": 38.25,
             "lon": -75.25,
-            "hpa": 984.0,
+            "hpa": 984,
             "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993120518z.gif",
             "sourceLabel": "WPC comparison chart",
             "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/823362.0.0",
@@ -12190,13 +12163,48 @@
             "validUtc": "1993-12-07T00:00:00Z",
             "lat": 45.5,
             "lon": -57,
-            "hpa": 988.0,
+            "hpa": 988,
             "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993120700z.gif",
             "sourceLabel": "WPC comparison chart",
             "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/823392.0.0",
             "dataSha256": "52dcbe70a3226c98a09a2913f40d30a30d6d26b36dc36bbbc8c681a58b7c84e5"
           }
-        ]
+        ],
+        "parent": {
+          "label": "Inland parent low",
+          "points": [
+            {
+              "validUtc": "1993-12-04T12:00:00Z",
+              "lat": 38.5,
+              "lon": -87.75,
+              "hpa": 1006,
+              "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993120412z.gif",
+              "sourceLabel": "WPC comparison chart",
+              "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/823332.0.0",
+              "dataSha256": "bf5cc90e32bfbdc5c1b18fb0b191da756c0d6edbddbb7647473907408566fcbc"
+            },
+            {
+              "validUtc": "1993-12-04T18:00:00Z",
+              "lat": 37.75,
+              "lon": -87,
+              "hpa": 1002,
+              "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993120418z.gif",
+              "sourceLabel": "WPC comparison chart",
+              "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/823338.0.0",
+              "dataSha256": "619047bf8fc7729f20c1abba5d15f4761c2d0a65473e2b346d20a31b4646d3aa"
+            },
+            {
+              "validUtc": "1993-12-05T00:00:00Z",
+              "lat": 36.25,
+              "lon": -86.5,
+              "hpa": 1000.7,
+              "sourceUrl": "https://www.wpc.ncep.noaa.gov/archives/sfc/1993/sfc1993120500z.gif",
+              "sourceLabel": "WPC comparison chart",
+              "dataUrl": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/mean_sea_level_pressure/823344.0.0",
+              "dataSha256": "904ce12e4385358ee422304601fff562690e212c6f7e89e9143fee4e120cee1e"
+            }
+          ]
+        }
       }
     },
     {
@@ -28266,12 +28274,20 @@
         "snow",
         "wind"
       ],
-      "impact": "NWS documented 4 to 6 inches of snow in parts of Vermont. Nantucket Shoals reported northeast winds as high as 28 kt during the coastal phase.",
-      "notes": "The map starts with the coastal center southeast of Delmarva on April 22. An earlier offshore wave was present around April 21–22, and its connection to this center is uncertain.",
+      "impact": "NWS recorded up to 4 inches of snow in New Hampshire, with the report beginning at 16Z April 22, and 4 to 6 inches in Washington County, Vermont, with the report beginning at 01Z April 23. Nantucket Shoals reported northeast winds as high as 28 kt during the coastal phase.",
+      "notes": "The first mapped coastal center is southeast of Delmarva at 09Z April 22. The Vermont Storm Data report traces the storm from the Mid-Atlantic coast to south of New England. The connection to an earlier April 21–22 offshore wave remains uncertain.",
       "sources": [
         {
           "label": "NOAA Storm Events, Vermont snow",
           "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=5292385"
+        },
+        {
+          "label": "NOAA Storm Data, original New Hampshire snow report",
+          "url": "https://www.weather.gov/media/pub/pdf/sdata/042002.pdf#page=161"
+        },
+        {
+          "label": "NOAA Storm Data, original Vermont snow report",
+          "url": "https://www.weather.gov/media/pub/pdf/sdata/042002.pdf#page=251"
         },
         {
           "label": "NDBC Nantucket Shoals wind observations",
@@ -28642,7 +28658,7 @@
         "wind"
       ],
       "impact": "NWS Wakefield documented flooded roads in Norfolk, Portsmouth and Pasquotank County as rain bands rotated around the slow cyclone. Delaware Bay buoy 44009 measured 22 consecutive northeast wind reports.",
-      "notes": "The solid path follows the nearshore low during April 21. A concurrent low farther south appears on the dashed path. Competing minima prevent assigning the earliest coastal phase to either side of 00Z April 21.",
+      "notes": "NWS Morehead City analyzed a surface low near a coastal-plain convergence zone on April 20 and reported the main low offshore by midmorning April 21. The solid track follows the April 21 nearshore center. The dashed track shows a concurrent low farther south. The first coastal phase still brackets 00Z April 21.",
       "sources": [
         {
           "label": "NOAA Storm Events, Tidewater flood",
@@ -28655,6 +28671,10 @@
         {
           "label": "NOAA Storm Events, northeastern North Carolina flood",
           "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=96447"
+        },
+        {
+          "label": "NWS Morehead City event review, April 20–21 surface evolution",
+          "url": "https://www.weather.gov/mhx/Apr202008EventReview"
         },
         {
           "label": "NDBC Delaware Bay wind observations",
