@@ -51,6 +51,7 @@ jobs:
         with:
           name: animation-review
           path: review/
+          retention-days: 7
       - name: Commit populated animation cache
         run: |
           git config user.name 'github-actions[bot]'

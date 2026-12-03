@@ -20,6 +20,7 @@ jobs:
       - name: Calendar and source contract tests
         run: |
           python -m unittest discover -s tests -p test_reanalyzer.py
+          python -m unittest discover -s tests -p test_regional_context.py
           node --check assets/js/reanalyzer.js
           node --check assets/js/auto-refresh.js
           node --check assets/js/app.js
@@ -36,3 +37,4 @@ jobs:
         with:
           name: reanalyzer-review
           path: review/
+          retention-days: 7

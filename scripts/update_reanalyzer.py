@@ -18,6 +18,10 @@ ATMOS_DOMAINS={'global':'world-wt'}
 REGIONAL_DOMAINS={'north_america':'na-lc','pacific':'pacific-ced','atlantic':'natlan-ced'}
 REGIONAL_FIELDS=['pwtr','pwtr-anomsd','gph500-anomsd']
 VARIABLES=['pwtr','pwtr-anomsd','gph500-anomsd','ws250-mslp']
+REGIONAL_KEYS={(domain,field) for domain in REGIONAL_DOMAINS for field in REGIONAL_FIELDS}
+REGIONAL_JET=('north_america','ws250-mslp')
+REGIONAL_CACHE_NAME=re.compile(r'gfs_(north_america|pacific|atlantic)_(pwtr|pwtr-anomsd|gph500-anomsd|ws250-mslp)_([0-9a-f]{16})\.png')
+REGIONAL_ROLLBACKS=2
 
 def sha(b):return hashlib.sha256(b).hexdigest()
 def atomic(path,b):
@@ -103,6 +107,76 @@ def retained(previous,error,**defaults):
  print('::warning::Climate Reanalyzer: '+str(error))
  return {**defaults,**previous,'status':'retained' if previous else 'unavailable','error':str(error)[:240]}
 
+def regional_cache_file(name):
+ match=REGIONAL_CACHE_NAME.fullmatch(name)
+ return match if match and (match.groups()[:2] in REGIONAL_KEYS or match.groups()[:2]==REGIONAL_JET) else None
+
+def regional_snapshot(atmosphere):
+ """Describe an intact common-cycle regional set, including the jet when available."""
+ rows=[row for row in atmosphere.get('maps',[]) if row.get('alignment_policy')=='common-regional-f000-v1' and row.get('path')]
+ keys={(row['domain'],row['variable']) for row in rows}
+ clocks={row.get('initialization_time') for row in rows}
+ if not REGIONAL_KEYS<=keys or len(keys)!=len(rows) or len(clocks)!=1 or None in clocks:
+  return None
+ cycle=next(iter(clocks))
+ if any(row.get('valid_time')!=cycle or row.get('lead_hours')!=0 for row in rows):
+  return None
+ for row in rows:
+  path=Path(row['path']);match=regional_cache_file(path.name)
+  if not match or match.groups()[:2]!=(row['domain'],row['variable']):
+   return None
+ snapshot={'initialization_time':cycle,'paths':sorted(row['path'] for row in rows)}
+ return snapshot if complete_regional_cache(snapshot) else None
+
+def complete_regional_cache(snapshot):
+ keys=set()
+ for relative in snapshot['paths']:
+  path=Path(relative)
+  match=regional_cache_file(path.name)
+  if path.parent!=Path('data/reanalyzer/maps') or not match:
+   return False
+  key=match.groups()[:2];file=ROOT/path
+  if key in keys or not file.is_file() or sha(file.read_bytes())[:16]!=match[3]:
+   return False
+  keys.add(key)
+ return REGIONAL_KEYS<=keys
+
+def publish_manifest(manifest, old, result, earlier_manifests=()):
+ """Commit references first, then remove only obsolete regional cache files."""
+ previous=old.get('atmosphere',{})
+ atmosphere=result['atmosphere']
+ current=regional_snapshot(atmosphere)
+ rollback_file=manifest.with_name('regional_rollback.json')
+ previous_rollbacks=json.loads(rollback_file.read_text()) if rollback_file.exists() else []
+ candidates=[regional_snapshot(previous),*previous_rollbacks]
+ candidates.extend(regional_snapshot(item['atmosphere']) for item in earlier_manifests)
+ keep=set(current['paths']) if current else set()
+ rollback=[]
+ for snapshot in candidates:
+  if not snapshot:
+   continue
+  paths=set(snapshot['paths'])
+  if paths<=keep or not complete_regional_cache(snapshot):
+   continue
+  rollback.append(snapshot)
+  keep.update(paths)
+  if len(rollback)==REGIONAL_ROLLBACKS:
+   break
+ atomic(manifest,(json.dumps(result,indent=2,ensure_ascii=False,allow_nan=False)+'\n').encode())
+ atomic(rollback_file,(json.dumps(rollback,indent=2)+'\n').encode())
+ if not current or any(row.get('status')!='current' for row in atmosphere['maps'] if row.get('path') in current['paths']):
+  return 0,0
+ keep.update(row['path'] for row in atmosphere['maps'] if row.get('path'))
+ removed=bytes_removed=0
+ for path in (OUT/'maps').glob('gfs_*.png'):
+  if regional_cache_file(path.name) and path.relative_to(ROOT).as_posix() not in keep:
+   bytes_removed+=path.stat().st_size
+   path.unlink()
+   removed+=1
+ if removed:
+  print(f'Pruned {removed} obsolete regional GFS images ({bytes_removed:,} bytes)')
+ return removed,bytes_removed
+
 def regional_context(old,now):
  # Publish the shared regional family together; never mix cycles after partial failure.
  keys=[(d,v) for d in REGIONAL_DOMAINS for v in REGIONAL_FIELDS]
@@ -121,29 +195,36 @@ def regional_context(old,now):
   if not isinstance(names,list) or name not in names:raise ValueError('Common-cycle f000 map absent: '+d+'/'+v)
   payload,headers=get(folder+name);w,h=png_valid(payload);digest=sha(payload)
   relative='data/reanalyzer/maps/gfs_'+d+'_'+v+'_'+digest[:16]+'.png'
-  atomic(ROOT/relative,payload)
   valid=datetime.strptime(cycle,'%Y-%m-%d-%Hz').replace(tzinfo=timezone.utc).isoformat()
   return dict(domain=d,variable=v,native_domain=native,product_kind='forecast_snapshot',alignment_policy='common-regional-f000-v1',
    path=relative,source_url=folder+name,source_page=BASE+'wx/fcst/?mdl_id=gfs&dm_id='+native+'&wm_id='+v,
    sha256=digest,width=w,height=h,retrieved_at=now,status='current',initialization_time=valid,valid_time=valid,lead_hours=0,
-   inventory_sha256=sha(raw),cycle_inventory_sha256=cycle_hash,time_basis='GFS initialization-time snapshot (f000), not a daily average.')
+   inventory_sha256=sha(raw),cycle_inventory_sha256=cycle_hash,time_basis='GFS initialization-time snapshot (f000), not a daily average.'),payload
+ def save_map(record,payload):
+  path=ROOT/record['path']
+  if not path.exists() or sha(path.read_bytes())!=record['sha256']:
+   atomic(path,payload)
+  return record
  try:
   with ThreadPoolExecutor(max_workers=4) as pool:inventories=dict(pool.map(inventory,keys))
   common=set.intersection(*(inventories[k][0] for k in keys))
   if not common:raise ValueError('No common regional GFS cycle')
   cycle=max(common)
-  with ThreadPoolExecutor(max_workers=4) as pool:records=list(pool.map(lambda k:fetch_map(k,cycle,inventories[k][1]),keys))
+  with ThreadPoolExecutor(max_workers=4) as pool:downloaded=list(pool.map(lambda k:fetch_map(k,cycle,inventories[k][1]),keys))
  except Exception as ex:
   prior=[m for m in old.get('atmosphere',{}).get('maps',[]) if m.get('alignment_policy')=='common-regional-f000-v1' and (m['domain'],m['variable']) in keys]
   complete=len(prior)==len(keys) and {(m['domain'],m['variable']) for m in prior}==set(keys) and len({(m['initialization_time'],m['valid_time'],m['lead_hours']) for m in prior})==1
   records=[{**m,'status':'retained','error':str(ex)[:240]} for m in prior] if complete else [dict(domain=d,variable=v,status='unavailable',error=str(ex)[:240]) for d,v in keys]
   cycle=None
+ else:
+  records=[save_map(record,payload) for record,payload in downloaded]
  # Native source does not offer the jet field for these two basin projections.
  for d in ['pacific','atlantic']:
   records.append(dict(domain=d,variable='ws250-mslp',status='unsupported',error='Not offered for this native regional map by Climate Reanalyzer.'))
  if cycle:
-  try:records.append(fetch_map(('north_america','ws250-mslp'),cycle,None))
+  try:jet=fetch_map(REGIONAL_JET,cycle,None)
   except Exception as ex:records.append(dict(domain='north_america',variable='ws250-mslp',status='unavailable',error=str(ex)[:240]))
+  else:records.append(save_map(*jet))
  else:
   records.append(dict(domain='north_america',variable='ws250-mslp',status='unavailable',error='Regional refresh incomplete; jet withheld to preserve common cycle.'))
  return records
@@ -205,7 +286,7 @@ def main():
    except Exception as ex:rec=retained(prior,ex,**rec)
    result['atmosphere']['maps'].append(rec)
  result['atmosphere']['maps'].extend(regional_context(old,now))
- atomic(manifest,(json.dumps(result,indent=2,ensure_ascii=False,allow_nan=False)+'\n').encode())
+ publish_manifest(manifest,old,result)
  # Only prune this collector's dated image cache, after the new manifest is durable.
  keep={f['path'] for product in result['animation']['variables'].values() for group in product['domains'].values() for f in group.get('frames',[])}
  # Grace period for existing open tabs that keep their user-selected animation frame lists.
