@@ -31742,6 +31742,228 @@
           }
         ]
       }
+    },
+    {
+      "id": "EP_DOC_20080415_CHARLESTON",
+      "winter": "2007–08",
+      "winterEnd": 2008,
+      "start": "2008-04-15",
+      "end": "2008-04-15",
+      "title": "April 15, 2008 offshore low and Charleston-area wind",
+      "classification": "coastal",
+      "hazards": [
+        "wind"
+      ],
+      "impact": "NWS Charleston reported a fatal treefall near Ravenel, South Carolina, at 16:30Z. Charleston International Airport reported northerly gusts of 24 to 25 kt immediately before and after the incident.",
+      "notes": "NWS Charleston attributed the winds to the pressure gradient between the developing offshore low and a high building from the west. The plotted center is identifiable from 12Z to 18Z.",
+      "sources": [
+        {
+          "label": "NWS Charleston discussion, April 15 at 14:51Z",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDCHS&e=200804151451"
+        },
+        {
+          "label": "NWS Charleston local storm report",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=LSRCHS&e=200804152236"
+        },
+        {
+          "label": "NOAA Storm Events record for Charleston County",
+          "url": "https://www.ncei.noaa.gov/stormevents/eventdetails.jsp?id=92980"
+        }
+      ],
+      "track": {
+        "method": "WPC coded surface analyses archived by the Iowa Environmental Mesonet.",
+        "coverage": "Three timed pressure fixes, April 15 from 12Z to 18Z.",
+        "positionResolutionDegrees": 1,
+        "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2008-04-14&edate=2008-04-17&fmt=text&limit=550",
+        "points": [
+          {
+            "validUtc": "2008-04-15T12:00:00Z",
+            "lat": 32.0,
+            "lon": -71.0,
+            "hpa": 1008,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=CODSUS&e=200804151328",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2008-04-15T15:00:00Z",
+            "lat": 32.0,
+            "lon": -70.0,
+            "hpa": 1010,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=CODSUS&e=200804151626",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2008-04-15T18:00:00Z",
+            "lat": 33.0,
+            "lon": -69.0,
+            "hpa": 1008,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=CODSUS&e=200804151922",
+            "sourceLabel": "WPC surface analysis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_DOC_20151123_MAINE",
+      "winter": "2015–16",
+      "winterEnd": 2016,
+      "start": "2015-11-22",
+      "end": "2015-11-23",
+      "title": "November 22–23, 2015 Atlantic coastal low and eastern Maine snow",
+      "classification": "coastal",
+      "hazards": [
+        "snow",
+        "travel"
+      ],
+      "impact": "Snow reached 5 inches in Topsfield and 4 inches near Houlton and Presque Isle. On November 23 at 12:09Z, a fatal crash occurred on snowy U.S. Route 1 in Monticello. Maine State Police reported a one-lane restriction for about two hours.",
+      "notes": "The low deepened to 997 hPa southeast of Maine by 12Z. NWS Caribou linked the expanding snow to the approaching Atlantic low. Houlton reported light snow near freezing before and after the crash. Track fixes show the offshore center through the time of the Maine impacts.",
+      "sources": [
+        {
+          "label": "NWS Caribou discussion, November 23 at 05:46Z",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDCAR&e=201511230546"
+        },
+        {
+          "label": "NWS Caribou snowfall reports",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=LSRCAR&e=201511231345"
+        },
+        {
+          "label": "NHTSA fatal crash record, Monticello U.S. Route 1",
+          "url": "https://crashapi.nhtsa.dot.gov/crashes/GetCaseDetails?stateCase=230132&caseYear=2015&state=23&format=json"
+        },
+        {
+          "label": "Bangor Daily News reporting of Maine State Police statement",
+          "url": "https://www.bangordailynews.com/2015/11/23/news/woman-killed-in-crash-on-snowy-route-1-in-monticello/"
+        }
+      ],
+      "track": {
+        "method": "NOAA WPC high-resolution coded surface analyses, archived by Iowa Environmental Mesonet",
+        "positionResolutionDegrees": 0.1,
+        "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2015-11-22&edate=2015-11-24&fmt=text&limit=550",
+        "points": [
+          {
+            "validUtc": "2015-11-22T21:00:00Z",
+            "lat": 37.2,
+            "lon": -72.8,
+            "hpa": 1006,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2015112221.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2015-11-23T00:00:00Z",
+            "lat": 38.0,
+            "lon": -71.1,
+            "hpa": 1003,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2015112300.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2015-11-23T03:00:00Z",
+            "lat": 40.3,
+            "lon": -68.8,
+            "hpa": 1004,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2015112303.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2015-11-23T06:00:00Z",
+            "lat": 41.0,
+            "lon": -68.1,
+            "hpa": 1001,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2015112306.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2015-11-23T09:00:00Z",
+            "lat": 41.0,
+            "lon": -67.5,
+            "hpa": 998,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2015112309.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2015-11-23T12:00:00Z",
+            "lat": 42.9,
+            "lon": -66.3,
+            "hpa": 997,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2015112312.gif",
+            "sourceLabel": "WPC surface analysis"
+          }
+        ],
+        "coverage": "Six timed pressure fixes, November 22 at 21Z to November 23 at 12Z."
+      }
+    },
+    {
+      "id": "EP_DOC_20160105_OUTER_BANKS",
+      "winter": "2015–16",
+      "winterEnd": 2016,
+      "start": "2016-01-05",
+      "end": "2016-01-05",
+      "title": "January 5, 2016 offshore low and northern Outer Banks snow",
+      "classification": "coastal",
+      "hazards": [
+        "snow",
+        "travel"
+      ],
+      "impact": "NWS received a 09Z report of roughly a quarter inch of snow and icy roads from Nags Head to Southern Shores. Dare County Schools closed.",
+      "notes": "NWS Newport/Morehead City diagnosed a snow band that formed as cold northerly winds crossed Chesapeake Bay and nearby coastal waters. The offshore low and a building Arctic high contributed to the pressure gradient. The January 8–10 coastal wave and the precursor to Hurricane Alex were separate lows.",
+      "sources": [
+        {
+          "label": "NWS Newport/Morehead City discussion, January 5 at 07:30Z",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDMHX&e=201601050730"
+        },
+        {
+          "label": "NWS Outer Banks winter weather advisory",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=WSWMHX&e=201601050935"
+        },
+        {
+          "label": "NWS northern Outer Banks local storm report",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=LSRMHX&e=201601051038"
+        },
+        {
+          "label": "Spectrum News report of school closures",
+          "url": "https://spectrumlocalnews.com/tx/austin/weather/2016/01/5/early-morning-snow-causes-slick-roads-along-the-outer-banks-tuesday"
+        }
+      ],
+      "track": {
+        "method": "WPC high-resolution coded surface analyses archived by the Iowa Environmental Mesonet.",
+        "coverage": "Four timed pressure fixes, January 5 from 00Z to 09Z.",
+        "positionResolutionDegrees": 0.1,
+        "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-01-04&edate=2016-01-06&fmt=text&limit=550",
+        "points": [
+          {
+            "validUtc": "2016-01-05T00:00:00Z",
+            "lat": 36.1,
+            "lon": -67.5,
+            "hpa": 1004,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016010500.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2016-01-05T03:00:00Z",
+            "lat": 37.2,
+            "lon": -65.7,
+            "hpa": 1004,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016010503.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2016-01-05T06:00:00Z",
+            "lat": 36.4,
+            "lon": -66.5,
+            "hpa": 1002,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016010506.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2016-01-05T09:00:00Z",
+            "lat": 37.1,
+            "lon": -65.6,
+            "hpa": 1005,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016010509.gif",
+            "sourceLabel": "WPC surface analysis"
+          }
+        ]
+      }
     }
   ]
 }
