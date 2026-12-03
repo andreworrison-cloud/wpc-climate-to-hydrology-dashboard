@@ -31964,6 +31964,156 @@
           }
         ]
       }
+    },
+    {
+      "id": "EP_DOC_20160409_NEW_JERSEY",
+      "winter": "2015–16",
+      "winterEnd": 2016,
+      "start": "2016-04-09",
+      "end": "2016-04-09",
+      "title": "April 9, 2016 coastal low and southern New Jersey snow",
+      "classification": "coastal",
+      "hazards": [
+        "snow",
+        "travel"
+      ],
+      "impact": "New Jersey DOT records include injury crashes on snowy or slushy roads in Cape May, Cumberland, and Atlantic counties during afternoon snow. The first of these reports was at 17:25Z on the Garden State Parkway in Upper Township.",
+      "notes": "NWS Mount Holly observed accumulating snow in southern New Jersey with the surface low offshore. WPC analyzed two offshore centers at 18Z. The plotted track follows the western center during the impacts.",
+      "sources": [
+        {
+          "label": "NWS Mount Holly forecast discussion, April 9 at 20:02Z",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDPHI&e=201604092002"
+        },
+        {
+          "label": "NWS Mount Holly forecast discussion, April 9 at 22:16Z",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDPHI&e=201604092216"
+        },
+        {
+          "label": "New Jersey DOT 2016 Cape May County crash data",
+          "url": "https://www.nj.gov/transportation/refdata/accident/2016/CapeMay2016Accidents.zip"
+        },
+        {
+          "label": "New Jersey DOT 2016 Cumberland County crash data",
+          "url": "https://www.nj.gov/transportation/refdata/accident/2016/Cumberland2016Accidents.zip"
+        },
+        {
+          "label": "New Jersey DOT 2016 Atlantic County crash data",
+          "url": "https://www.nj.gov/transportation/refdata/accident/2016/Atlantic2016Accidents.zip"
+        }
+      ],
+      "track": {
+        "method": "WPC high-resolution coded surface analyses archived by the Iowa Environmental Mesonet.",
+        "coverage": "Four timed pressure fixes, April 9 from 12Z to 21Z.",
+        "positionResolutionDegrees": 0.1,
+        "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-04-06&edate=2016-04-15&fmt=text&limit=750",
+        "points": [
+          {
+            "validUtc": "2016-04-09T12:00:00Z",
+            "lat": 38.7,
+            "lon": -75.7,
+            "hpa": 1004,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016040912.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2016-04-09T15:00:00Z",
+            "lat": 38.9,
+            "lon": -74.9,
+            "hpa": 1003,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016040915.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2016-04-09T18:00:00Z",
+            "lat": 38.8,
+            "lon": -72.8,
+            "hpa": 1001,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016040918.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2016-04-09T21:00:00Z",
+            "lat": 39.4,
+            "lon": -72.2,
+            "hpa": 1001,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016040921.gif",
+            "sourceLabel": "WPC surface analysis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP_DOC_20160426_MAINE",
+      "winter": "2015–16",
+      "winterEnd": 2016,
+      "start": "2016-04-26",
+      "end": "2016-04-27",
+      "title": "April 26–27, 2016 offshore low and southern Maine snow",
+      "classification": "coastal",
+      "hazards": [
+        "snow",
+        "travel"
+      ],
+      "impact": "Wet snow caused vehicles to slide off roads in the Boothbay region and stranded a motorist on Butler Hill Road. NWS Gray reported 4.7 inches near North Windham at 19:08Z.",
+      "notes": "NWS Gray attributed the snow to a fast-moving clipper exiting east. NWS Caribou linked snow in eastern Maine's coastal zones to the low passing to the south. The plotted fixes follow the offshore wave during the impacts.",
+      "sources": [
+        {
+          "label": "NWS Gray forecast discussion, April 26 at 18:33Z",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDGYX&e=201604261833"
+        },
+        {
+          "label": "NWS Caribou forecast discussion, April 26 at 19:41Z",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDCAR&e=201604261941"
+        },
+        {
+          "label": "NWS Gray snowfall reports from April 26",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=LSRGYX&e=201604261915"
+        },
+        {
+          "label": "Boothbay Register report of slick roads and a stranded motorist",
+          "url": "https://www.boothbayregister.com/print_boothbay_register/article/snow-way/69291"
+        }
+      ],
+      "track": {
+        "method": "WPC high-resolution coded surface analyses archived by the Iowa Environmental Mesonet.",
+        "coverage": "Four timed pressure fixes, April 26 at 15Z to April 27 at 00Z.",
+        "positionResolutionDegrees": 0.1,
+        "sourceUrl": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=CODSUS&sdate=2016-04-20&edate=2016-04-29&fmt=text&limit=750",
+        "points": [
+          {
+            "validUtc": "2016-04-26T15:00:00Z",
+            "lat": 41.0,
+            "lon": -69.0,
+            "hpa": 1006,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016042615.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2016-04-26T18:00:00Z",
+            "lat": 41.1,
+            "lon": -69.6,
+            "hpa": 1002,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016042618.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2016-04-26T21:00:00Z",
+            "lat": 41.5,
+            "lon": -64.7,
+            "hpa": 1001,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016042621.gif",
+            "sourceLabel": "WPC surface analysis"
+          },
+          {
+            "validUtc": "2016-04-27T00:00:00Z",
+            "lat": 43.2,
+            "lon": -61.1,
+            "hpa": 1000,
+            "sourceUrl": "https://ftp-wpc.ncep.noaa.gov/sfc/sfcanl_us_bw_2016042700.gif",
+            "sourceLabel": "WPC surface analysis"
+          }
+        ]
+      }
     }
   ]
 }
