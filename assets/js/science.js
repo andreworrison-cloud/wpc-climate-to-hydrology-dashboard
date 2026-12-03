@@ -4,7 +4,7 @@
   const fmt=(v,n=3)=>Number.isFinite(v)?v.toLocaleString('en-US',{maximumFractionDigits:n}):'Not available';
   const gateLabels=['Sample support','Magnitude','Versus climatology','Fold stability','Year stability','Leave-one-fold-out stability','Calibration','Uncertainty','Direction'];
   const reasonLabels={insufficient_sample:'Insufficient sample support',negligible_increment:'Increment below magnitude requirement',nonpositive_vs_climatology:'No improvement over climatology',fold_instability:'Insufficient fold stability',year_instability:'Insufficient year stability',leave_fold_out_instability:'Leave-one-fold-out instability',calibration_failure:'Calibration requirement not met',uncertainty_failure:'Uncertainty requirement not met',direction_unverified:'Direction not qualified',uncertainty_unsupported_empty_resample:'Empty resampled strata prevent complete bootstrap support',parent_season_unqualified:'Parent season does not qualify'};
-  let catalog,history,domain='West Coast',lead='D1_7',rows=[],request=0;
+  let catalog,history,domain='West Coast',lead='D1_7',rows=null,request=0;
   const cache=new Map();
   async function verified(path,m){
     const spec=m.files[path];if(!spec)throw Error('Missing science file identity');
@@ -19,6 +19,7 @@
   }
   const provenance=m=>`<details class="evidence-details science-provenance"><summary>Source identity and limitations</summary><p>Original development evidence · 2017–2025. No current issue time or forecast valid period.</p><ul>${m.limitations.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p>Method SHA-256: <code>${m.methodology_sha256}</code></p>${m.sources.map(s=>`<p><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a><code>${s.sha256}</code></p>`).join('')}</details>`;
   function evidence(){
+    if(!rows)return;
     const type=$('evidencePeriod').value.length===2?'month':'season';
     const r=rows.find(r=>r.window===lead&&r.target===$('precipTarget').value&&r.model===$('evidenceModel').value&&r.stratum_type===type&&r.stratum===$('evidencePeriod').value);
     if(!r){$('regionEvidence').innerHTML='<p>Evidence unavailable for this selection. Guidance remains inactive.</p>';return;}
@@ -46,6 +47,7 @@
   }
   async function selectDomain(name){
     domain=name;const token=++request,source=catalog;
+    rows=null;
     document.querySelectorAll('[data-science-domain]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.scienceDomain===domain)));
     $('regionEvidence').textContent='Loading preserved evidence. No current forecast is issued.';
     try{

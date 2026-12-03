@@ -3,7 +3,13 @@
   const groups=[], intervalMs=5*60*1000;
   let busy=false, timer=null, lastCheck=null;
   const status=()=>document.getElementById('autoRefreshStatus');
-  const stamp=()=>new Date().toISOString().replace('T',' ').slice(0,19)+' UTC';
+  const utcDate=new Intl.DateTimeFormat('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
+  function utc(value){
+    const epoch=Date.parse(value);
+    if(!Number.isFinite(epoch))return 'Unavailable';
+    const date=utcDate.format(epoch);
+    return /^\d{4}-\d\d-\d\d$/.test(value)?date:`${date} · ${new Date(epoch).toISOString().slice(11,16)} UTC`;
+  }
   async function read(path){
     const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),30000);
     try{const r=await fetch(path,{cache:'no-cache',signal:controller.signal});if(!r.ok)throw Error(`${path}: HTTP ${r.status}`);return await r.json();}finally{clearTimeout(timeout);}
@@ -23,12 +29,12 @@
         return {name:group.name};
       }catch(error){console.warn('Background update retained:',group.name,error);return {name:group.name,error:true};}
     }));
-    lastCheck=stamp();const failed=results.filter(r=>r.error).map(r=>r.name),changed=results.filter(r=>r.changed).map(r=>r.name);
-    if(status())status().textContent=`Automatic updates · every 5 minutes · Last check: ${lastCheck} · ${failed.length?'Check incomplete; previous display retained for '+failed.join(', '):changed.length?'Updated '+changed.join(', '):'No new published data'}`;
+    lastCheck=new Date().toISOString();const failed=results.filter(r=>r.error).map(r=>r.name),changed=results.filter(r=>r.changed).map(r=>r.name);
+    if(status())status().textContent=`Page checked ${utc(lastCheck)} · Refreshes every 5 minutes · ${failed.length?'Check incomplete; previous display retained for '+failed.join(', '):changed.length?'New published data loaded':'No new published data'}`;
     document.dispatchEvent(new CustomEvent('dashboard:checked',{detail:{lastCheck,failed}}));
     busy=false;timer=setTimeout(checkNow,intervalMs);
   }
-  window.DashboardRefresh={register(name,paths,apply){groups.push({name,paths,apply,signature:null});},checkNow,versioned,imageReady,intervalMs,get busy(){return busy;},get lastCheck(){return lastCheck;}};
+  window.DashboardRefresh={register(name,paths,apply){groups.push({name,paths,apply,signature:null});},checkNow,versioned,imageReady,utc,intervalMs,get busy(){return busy;},get lastCheck(){return lastCheck;}};
   document.addEventListener('DOMContentLoaded',checkNow,{once:true});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!busy)checkNow();});
 })();

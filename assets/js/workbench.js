@@ -3,10 +3,10 @@
   const $ = id => document.getElementById(id);
   let ocean, provider='sport', product='sst', region='global';
   const title = p => p==='sst'?'Sea surface temperature':'SST anomaly';
-  const utc = value => { const d=new Date(value); return value && Number.isFinite(d.getTime())?d.toISOString().replace('T',' ').slice(0,16)+' UTC':'not supplied'; };
+  const utc = DashboardRefresh.utc;
   let zoom=1, oceanRequest=0;
   const viewport=$('oceanViewport'), stage=$('oceanStage'), mapImage=$('oceanImage');
-  function fitScale(){return Math.min(viewport.clientWidth/mapImage.naturalWidth,viewport.clientHeight/mapImage.naturalHeight);}
+  function fitScale(){return Math.min(1,viewport.clientWidth/mapImage.naturalWidth,viewport.clientHeight/mapImage.naturalHeight);}
   function setZoom(next,focus){
     if(!mapImage.naturalWidth||mapImage.hidden)return;
     const oldW=stage.scrollWidth,oldH=stage.scrollHeight;
@@ -31,6 +31,19 @@
   viewport.addEventListener('pointerup',endDrag);viewport.addEventListener('pointercancel',endDrag);
   viewport.addEventListener('keydown',e=>{const offsets={ArrowLeft:[-80,0],ArrowRight:[80,0],ArrowUp:[0,-80],ArrowDown:[0,80]};if(offsets[e.key]){e.preventDefault();viewport.scrollBy(...offsets[e.key]);}});
   new ResizeObserver(()=>setZoom(zoom)).observe(viewport);
+  function showOceanCycles(rows, row){
+    const notice=$('oceanCycleNote');
+    const valid=Date.parse(row?.valid_time);
+    const alternate=rows.filter(item=>item.provider==='sport'&&item.id!==row?.id&&
+      ['available','stale'].includes(item.status)&&
+      (item.product===product || item.region===region)&&
+      Number.isFinite(Date.parse(item.valid_time))&&Date.parse(item.valid_time)!==valid);
+    notice.hidden=provider!=='sport'||!Number.isFinite(valid)||!alternate.length;
+    if(!notice.hidden){
+      const times=alternate.map(item=>`${item.region_label} ${item.product==='sst'?'SST':'anomaly'} ${utc(item.valid_time)}`);
+      notice.textContent=`Mixed SPoRT cycles · ${times.join(' / ')}`;
+    }
+  }
   function renderOcean({preserve=false,prepared=null}={}){
     const savedZoom=zoom,savedFocus=[(viewport.scrollLeft+viewport.clientWidth/2)/stage.scrollWidth,(viewport.scrollTop+viewport.clientHeight/2)/stage.scrollHeight];
     const request=++oceanRequest;
@@ -44,6 +57,7 @@
     const selectionRegion=region;
     const detail=rows.find(r=>r.provider==='sport'&&r.product===product&&r.region===region);
     const row=rows.find(r=>(r.provider||'noaa')===provider&&r.product===product && r.region===(basin?'global':region));
+    showOceanCycles(rows,row);
     $('oceanDetail').hidden=!(nasaBasin&&detail?.image_path&&['available','stale'].includes(detail.status));
     if(!$('oceanDetail').hidden){$('oceanDetail').href=detail.image_path;$('oceanDetail').textContent=`NASA ${detail.region_label} detail · ${utc(detail.valid_time)} ↗`;}
 
@@ -64,7 +78,7 @@
     const modified=Date.parse(row.source_last_modified);
     const valid=Date.parse(row.valid_time);
     const stale=(Number.isFinite(valid)&&Date.now()-valid>72*3600000)||row.status==='stale'||!Number.isFinite(retrieved)||Date.now()-retrieved>72*3600000||(Number.isFinite(modified)&&Date.now()-modified>72*3600000);
-    $('oceanStatus').textContent=`${stale?'STALE CACHE · ':'Cached '+row.source_name+' image · '}${row.valid_time?'Composite valid '+utc(row.valid_time):'Observation date printed on map'}. Retrieved ${utc(row.retrieved_at)}.`;
+    $('oceanStatus').textContent=`${stale?'Stale cache · ':''}${row.valid_time?'Valid '+utc(row.valid_time)+(basin?' (global crop)':''):'Valid date shown on source map'} · Retrieved ${utc(row.retrieved_at)}`;
     img.alt=`${row.source_name} ${row.region_label} ${title(product)}, degrees Celsius${row.baseline?', baseline '+row.baseline:''}. Observation date and color legend are printed on the map.`;
     img.onload=()=>{if(request!==oceanRequest)return;img.hidden=false;$('oceanEmpty').hidden=true;setZoom(preserve?savedZoom:(basin?1:(row.initial_zoom||1)),preserve?savedFocus:(basin?[.5,.5]:(row.view_focus||[.5,.5])));};
     img.onerror=()=>{img.hidden=true;$('oceanEmpty').hidden=false;$('oceanEmpty').textContent='Cached image could not load. Open the source below.';$('oceanFull').hidden=true;};

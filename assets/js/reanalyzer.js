@@ -62,7 +62,11 @@
     const canvas=document.createElement('canvas');canvas.width=1100;canvas.height=830;const ctx=canvas.getContext('2d');
     ctx.fillStyle='white';ctx.fillRect(0,0,1100,830);
     ctx.drawImage(source,0,0,1100,55,0,0,1100,55);
+    // Double the map at integer scale without blending SST colors or coastlines.
+    ctx.save();
+    ctx.imageSmoothingEnabled=false;
     ctx.drawImage(source,5,65,550,345,0,55,1100,690);
+    ctx.restore();
     ctx.font='16px sans-serif';ctx.fillStyle='#253747';ctx.textAlign='center';ctx.fillText('North Pacific · crop of global source map · original projection retained',550,765);
     ctx.drawImage(source,0,734,1100,60,0,770,1100,60);
     return canvas.toDataURL('image/png');
@@ -78,14 +82,23 @@
     showFrame();
   }
 
-  async function showAtmosphere(){
+  function atmosphereTiming(item){
+    const utc=DashboardRefresh.utc;
+    const valid=item.valid_time?`Valid ${utc(item.valid_time)}`:'Valid date shown on source map';
+    const retrieved=`Retrieved ${utc(item.retrieved_at)}`;
+    const retained=item.status==='current'?'':' · Retained copy';
+    if(item.product_kind==='forecast_snapshot'){
+      return `GFS snapshot · ${valid} · Cycle ${utc(item.initialization_time)} · +${item.lead_hours} h · ${retrieved}${retained}`;
+    }
+    return `${valid} · ${retrieved}${retained}`;
+  }
+  function showAtmosphere(){
     const available=(data.atmosphere?.maps||[]).filter(m=>m.domain===$('crAtmosDomain').value&&m.path);
     for(const option of $('crAtmosVariable').options){option.dataset.sourceLabel ||= option.textContent;option.disabled=!available.some(m=>m.variable===option.value);option.textContent=option.dataset.sourceLabel+(option.disabled?((data.atmosphere.maps.find(m=>m.domain===$('crAtmosDomain').value&&m.variable===option.value)?.status==='unsupported')?' — not offered by source':' — unavailable'):'');}
     if(available.length&&!available.some(m=>m.variable===$('crAtmosVariable').value))$('crAtmosVariable').value=available[0].variable;
     const item=(data.atmosphere?.maps||[]).find(m=>m.domain===$('crAtmosDomain').value&&m.variable===$('crAtmosVariable').value);$('crAtmosImage').hidden=true;
     if(!item?.path){$('crAtmosStatus').textContent='Selected forecast context unavailable.';return;}
-    $('crAtmosStatus').textContent=`${item.status==='current'?'Cached source map':'RETAINED — latest retrieval failed'} · retrieval ${item.retrieved_at}. Valid date is printed on the map; model initialization is not supplied in the verified metadata. Retrieval is not valid time.`;
-    if(item.product_kind==='forecast_snapshot')$('crAtmosStatus').textContent='Regional GFS initialization-time snapshot · cycle '+item.initialization_time+' · valid '+item.valid_time+' · lead '+item.lead_hours+' h · '+(item.status==='current'?'cached source':'retained source')+'. Not a daily average.';
+    $('crAtmosStatus').textContent=atmosphereTiming(item);
     $('crAtmosImage').src=DashboardRefresh.versioned(item.path,item.sha256||item.retrieved_at);$('crAtmosImage').alt=`GFS ${item.product_kind==='forecast_snapshot'?'forecast snapshot':'forecast-based daily'} ${$('crAtmosVariable').selectedOptions[0].text}, ${$('crAtmosDomain').selectedOptions[0].text}`;$('crAtmosImage').hidden=false;
     $('crAtmosImage').onerror=()=>{$('crAtmosImage').hidden=true;$('crAtmosStatus').textContent='Forecast map file unavailable.';};
   }
@@ -101,12 +114,11 @@
       const newFrames=JSON.stringify(data.animation)!==JSON.stringify(next.animation);
       data=next;renderCards();
       $('crAtmosImage').src=image.src;$('crAtmosImage').hidden=false;
-      $('crAtmosStatus').textContent=`${item.status==='current'?'Cached source map':'RETAINED — latest retrieval failed'} · retrieval ${item.retrieved_at}. Valid date is printed on the map; retrieval is not valid time.`;
-      if(item.product_kind==='forecast_snapshot')$('crAtmosStatus').textContent='Regional GFS initialization-time snapshot · cycle '+item.initialization_time+' · valid '+item.valid_time+' · lead '+item.lead_hours+' h · '+(item.status==='current'?'cached source':'RETAINED — regional refresh incomplete')+'. Not a daily average.';
+      $('crAtmosStatus').textContent=atmosphereTiming(item);
       // Keep the selected frame, playback state and frame list until explicit user engagement.
       if(newFrames)$('crMovieRefresh').hidden=false;
     }
-    $('crCatalogStatus').textContent=`Source check: ${data.checked_at} · NOAA OISST via Climate Reanalyzer`;
+    $('crCatalogStatus').textContent=`Source checked ${DashboardRefresh.utc(data.checked_at)} · NOAA OISST via Climate Reanalyzer`;
   });
   $('crMovieRefresh').addEventListener('click',()=>data&&selectMovie());
   $('crHistoryWindow').addEventListener('change',()=>data&&renderCards());['crMovieDomain','crMovieVariable'].forEach(id=>$(id).addEventListener('change',()=>data&&selectMovie({keepDate:true})));$('crSlider').addEventListener('input',()=>{stop();showFrame();});

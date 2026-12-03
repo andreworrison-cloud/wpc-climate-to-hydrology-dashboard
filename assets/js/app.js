@@ -38,19 +38,24 @@ function strengthLegend(d){
 }
 function mjoLegend(){return '<div class="mjo-phase-legend" aria-label="MJO phase colors">'+Object.entries(mjoPhaseColors).map(([phase,color])=>`<span><i style="background:${color}"></i>Phase ${phase}</span>`).join('')+'<span><i style="background:#91a7b7"></i>Weak · amplitude &lt;1</span></div>';}
 
-function driverMarkup(d){
+function driverMarkup(d, source){
   const stateColor=semanticColorForDriver(d);
+  const seasonal=d.id==='roni';
+  const period=seasonal?(d.valid_time||'Unavailable'):DashboardRefresh.utc(d.valid_time);
+  const isLive=source?.status==='live';
+  const checked=isLive?(source.checked_at||d.retrieved_at):d.retrieved_at;
+  const timing=`<dl class="driver-freshness"><div><dt>${seasonal?'Season':'Valid'}</dt><dd>${period}</dd></div><div><dt>${isLive?'Source checked':'Last retrieved'}</dt><dd>${DashboardRefresh.utc(checked)}</dd></div></dl>`;
   if (d.id === 'mjo_rmm' && d.phase && d.amplitude !== null && d.amplitude !== undefined) {
     return `<div class="driver-top"><span class="driver-name">${d.display_name}</span><span class="status-dot"></span></div>
       <div class="driver-value semantic-value" style="--state-color:${stateColor}">Phase ${d.phase} <span style="font-size:.58em;font-weight:700">• Amp ${Number(d.amplitude).toFixed(2)}</span></div>
       <div class="driver-state-key"><span class="state-swatch" style="background:${stateColor}"></span><span>${driverStrength(d)} • ${d.phase_region || ''}</span></div>
-      <div class="driver-meta">RMM1 ${Number(d.rmm1).toFixed(2)} • RMM2 ${Number(d.rmm2).toFixed(2)} • valid ${d.valid_time || '—'}</div>
+      ${timing}<div class="driver-meta">RMM1 ${Number(d.rmm1).toFixed(2)} • RMM2 ${Number(d.rmm2).toFixed(2)}</div>
       <div class="driver-meta">Source: ${d.source_name}</div>${strengthLegend(d)}`;
   }
   return `<div class="driver-top"><span class="driver-name">${d.display_name}</span><span class="status-dot"></span></div>
     <div class="driver-value semantic-value" style="--state-color:${stateColor}">${fmt(d.value, d.units ? ` ${d.units}` : '')}</div>
     <div class="driver-state-key"><span class="state-swatch" style="background:${stateColor}"></span><span>${driverStrength(d)}</span></div>
-    <div class="driver-meta">valid ${d.valid_time || '—'}</div>
+    ${timing}
     <div class="driver-meta">Source: ${d.source_name}</div>
     ${strengthLegend(d)}
     ${d.provisional ? '<div class="driver-meta">Latest value is provisional / subject to CPC revision</div>' : ''}`;
@@ -207,15 +212,15 @@ function forecastCard(product, options={}){
   const live=product?.status==='live' && product.image_path;
   const statusClass=live?'ok':'warn';
   const statusText=live?'LIVE GUIDANCE':'UNAVAILABLE';
-  const issue=product.issue_hint ? `Issue ${product.issue_hint}` : (product.last_modified ? `Source update ${product.last_modified}` : 'Latest available source product');
-  const image=live ? `<a class="forecast-image-link" href="${product.source_page}" target="_blank" rel="noopener"><img class="forecast-image" src="${product.image_path}?v=${encodeURIComponent(product.retrieved_at||'')}" alt="${product.name}" loading="lazy"></a>` : `<div class="forecast-unavailable">Forecast graphic unavailable on the latest source check.</div>`;
+  const issue=product.issue_hint ? `Issue ${product.issue_hint}` : product.last_modified ? `Source updated ${DashboardRefresh.utc(product.last_modified)}` : 'Issue shown on graphic';
+  const image=live ? `<a class="forecast-image-link" href="${product.image_path}" target="_blank" rel="noopener" aria-label="Open full-resolution ${product.name}"><img class="forecast-image" src="${product.image_path}?v=${encodeURIComponent(product.retrieved_at||'')}" alt="${product.name}" loading="lazy"></a>` : `<div class="forecast-unavailable">Forecast graphic unavailable on the latest source check.</div>`;
   const timeline=options.ensoTimeline ? ensoTimeline(product.issue_hint) : '';
   const isEcmwf=String(product.source_name||product.model||'').includes('ECMWF');
   const diagnosticNote=product.id==='nao_context_ecmwf_regimes' ? `<div class="diagnostic-note"><b>Diagnostic distinction:</b> Regime probabilities ≠ standardized NAO index.</div>` : '';
   return `<section class="forecast-card ${options.className||''}">
     <div class="forecast-card-head"><div><b>${product.name||'Forecast guidance'}</b><span>${product.model||'Authoritative source'}</span></div><span class="forecast-status ${statusClass}">${statusText}</span></div>
     ${image}${timeline}
-    <div class="forecast-meta-row"><span>${product.horizon||'—'}</span><span>${issue}</span></div>
+    <div class="forecast-meta-row"><span>${product.horizon||'—'}</span><span>${issue}</span>${live&&product.retrieved_at?`<span>Retrieved ${DashboardRefresh.utc(product.retrieved_at)}</span>`:''}</div>
     <div class="forecast-note">${product.note||''}</div>
     ${diagnosticNote}
     ${product.source_page ? `<a class="source-link ${isEcmwf?'source-link-ecmwf':'source-link-noaa'}" href="${product.source_page}" target="_blank" rel="noopener">${isEcmwf?'ECMWF source':'NOAA/CPC source'} ↗</a>` : ''}
@@ -256,7 +261,8 @@ DashboardRefresh.register('observed drivers',[
   climate.indicators.forEach(d=>{
     const observation = d.id === 'mjo_rmm' && mjo.values.find(row => row.date === d.valid_time && row.phase === d.phase);
     const card = observation && Number.isFinite(observation.amplitude) ? {...d, amplitude: observation.amplitude} : d;
-    const el=document.createElement('div');el.className='driver-card';el.dataset.driver=d.id;el.innerHTML=driverMarkup(card);
+    const source=status.datasets.find(item=>item.name===(d.id==='roni'?'RONI / ENSO':d.display_name));
+    const el=document.createElement('div');el.className='driver-card';el.dataset.driver=d.id;el.innerHTML=driverMarkup(card,source);
     if(el.querySelector('details'))el.querySelector('details').open=expanded.has(d.id);
     const key=d.id==='mjo_rmm'?'mjo':d.id,rows=(histories[key]?.values||[]).slice(d.id==='roni'?-24:-30);
     const mini=document.createElement('div');mini.className='driver-sparkline';mini.innerHTML=driverTimelineSVG(rows,d.id);el.append(mini);fragment.append(el);
@@ -264,7 +270,7 @@ DashboardRefresh.register('observed drivers',[
   const health=document.createDocumentFragment();
   status.datasets.forEach(d=>{const el=document.createElement('div');el.className='health-item';const healthy=['interface_ready','live'].includes(d.status);el.innerHTML=`<span>${d.name}</span><b class="${healthy?'ok':'warn'}">${d.status.replaceAll('_',' ')}</b>`;health.append(el);});
   driverCards.replaceChildren(fragment);document.getElementById('dataHealth').replaceChildren(health);
-  document.getElementById('lastUpdated').textContent=`Last updated: ${status.generated_at||'—'}`;
+  document.getElementById('lastUpdated').textContent=`Driver data published ${DashboardRefresh.utc(status.generated_at)}`;
   const badge=document.getElementById('liveBadge');badge.textContent=status.overall_status==='current'?'DATA INTERFACES ONLINE':'CHECK DATA';badge.className=`badge ${status.overall_status==='current'?'live':'research'}`;
   const alignment=window.ClimateObservation;
   if(alignment)alignment.show(document.getElementById('observationAlignment'),alignment.snapshot(histories));

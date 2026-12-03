@@ -39,7 +39,7 @@
    if(token!==imageTokens.get(host)){URL.revokeObjectURL(url);return;}img.alt=row.title+'. Original dates, units and legend retained.';$(host).replaceChildren(img);$(host).dataset.product=row.id;if(imageUrls.has(host))URL.revokeObjectURL(imageUrls.get(host));imageUrls.set(host,url);
   }catch(error){if(token===imageTokens.get(host))empty(host,'Source image unavailable: '+error.message);}
  }
- function sourceStatus(row){if(!row||row.status==='unavailable')return'UNAVAILABLE · published source could not be verified.';const age=(Date.now()-Date.parse(row.source_last_modified))/86400000,limit=row.id.startsWith('cpc_')&&row.id!=='cpc_3_4'?3:10;return`${row.status!=='available'||age>limit?'STALE / CHECK SOURCE · ':''}${row.title} · graphic dates govern · ${row.retrieved_at?'retrieved '+row.retrieved_at.slice(0,16).replace('T',' ')+' UTC':'retrieval date unavailable'}`;}
+ function sourceStatus(row){if(!row||row.status==='unavailable')return'UNAVAILABLE · published source could not be verified.';const age=(Date.now()-Date.parse(row.source_last_modified))/86400000,limit=row.id.startsWith('cpc_')&&row.id!=='cpc_3_4'?3:10;return`${row.status!=='available'||age>limit?'STALE / CHECK SOURCE · ':''}${row.title} · Valid dates on source graphic · Retrieved ${DashboardRefresh.utc(row.retrieved_at)}`;}
  function pacific(){
   if(!context)return;const selected=$('pacificSelect').value;$('ninoReadout').hidden=selected!=='nino';
   if(selected!=='nino'){const r=context.products.find(r=>r.id===selected);image(r,'pacificCanvas');$('pacificStatus').textContent=sourceStatus(r);$('pacificOriginal').href=r?.source_url||'https://www.cpc.ncep.noaa.gov/';$('pacificOriginal').textContent='Full-resolution source ↗';return;}

@@ -24,7 +24,14 @@
     const ctx=canvas.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,canvas.width,canvas.height);
     ctx.drawImage(source,0,0,1548,100,m,0,p.width,p.headerHeight);
     const top=p.headerHeight+m;let x=m;
-    for(const [start,width] of p.segments){const dw=width*p.width/p.segments.reduce((s,r)=>s+r[1],0);ctx.drawImage(source,start,p.mapY,width,p.sourceHeight,x,top,dw,p.mapHeight);x+=dw;}
+    const sourceWidth=p.segments.reduce((sum,segment)=>sum+segment[1],0);
+    for(const [start,width] of p.segments){
+      const dw=width*p.width/sourceWidth;
+      ctx.imageSmoothingEnabled=dw<=width;
+      ctx.drawImage(source,start,p.mapY,width,p.sourceHeight,x,top,dw,p.mapHeight);
+      x+=dw;
+    }
+    ctx.imageSmoothingEnabled=true;
     ctx.font='12px sans-serif';ctx.fillStyle='#263644';ctx.strokeStyle='rgba(30,50,65,.3)';ctx.lineWidth=.6;ctx.setLineDash([3,4]);
     for(let lon=Math.ceil(b.west/20)*20;lon<=b.east;lon+=20){const xx=m+(lon-b.west)/(b.east-b.west)*p.width;ctx.beginPath();ctx.moveTo(xx,top);ctx.lineTo(xx,top+p.mapHeight);ctx.stroke();ctx.textAlign='center';ctx.fillText(lonLabel(lon),xx,top-10);}
     for(let lat=Math.ceil(b.south/20)*20;lat<=b.north;lat+=20){const yy=top+(b.north-lat)/(b.north-b.south)*p.mapHeight;ctx.beginPath();ctx.moveTo(m,yy);ctx.lineTo(m+p.width,yy);ctx.stroke();ctx.textAlign='right';ctx.fillText(latLabel(lat),m-6,yy+4);ctx.textAlign='left';ctx.fillText(latLabel(lat),m+p.width+6,yy+4);}
@@ -44,7 +51,9 @@
     const c=document.createElement('canvas');c.width=900;c.height=650;const ctx=c.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,900,650);
     ctx.drawImage(source,0,0,1787,65,0,0,900,33);
     const x=50,y=70,w=800,mh=sh*w/sw;
+    ctx.imageSmoothingEnabled=false;
     ctx.drawImage(source,sx,sy,sw,sh,x,y,w,mh);
+    ctx.imageSmoothingEnabled=true;
     ctx.font='14px sans-serif';ctx.fillStyle='#263644';
     for(let lon=-100;lon<=20;lon+=20){const xx=x+(lon-west)/(east-west)*w;ctx.textAlign='center';ctx.fillText(lonLabel(lon),xx,y-12);}
     for(let lat=0;lat<=60;lat+=20){const yy=y+(north-lat)/(north-south)*mh;ctx.textAlign='right';ctx.fillText(latLabel(lat),x-5,yy+4);}

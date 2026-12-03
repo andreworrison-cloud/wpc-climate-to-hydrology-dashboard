@@ -55,7 +55,9 @@ with sync_playwright() as p:
  assert manifest['sst_regions'][0]['rows'][-2]['date'] in readout.inner_text()
  page.locator('#ocean-history').screenshot(path=str(root/'review/sst-readout.png'))
  assert page.locator('#driverCards .strength-legend').count()==4
- assert 'Strong El Niño range' in page.locator('#driverCards').inner_text()
+ roni=next(d for d in json.loads((root/'data/climate_current.json').read_text())['indicators'] if d['id']=='roni')
+ displayed_strength=page.evaluate('(d)=>driverStrength(d)',roni)
+ assert displayed_strength in page.locator('[data-driver=roni] .driver-state-key').inner_text()
  for value,label in [(None,'Strength unavailable'),(0,'ENSO-neutral range'),(.499,'ENSO-neutral range'),(.5,'Weak El Niño range'),(-.5,'Weak La Niña range'),(1,'Moderate El Niño range'),(-1.5,'Strong La Niña range'),(2,'Very strong El Niño range')]:
   assert page.evaluate('(v)=>driverStrength({id:"roni",value:v})',value)==label
  for driver in ['pna','nao']:

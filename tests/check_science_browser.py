@@ -37,6 +37,18 @@ try:
         page.wait_for_function("document.querySelector('#regionEvidence').textContent.includes('Paired climate')")
         assert page.locator('[data-science-domain]').count() == 8
         assert page.locator('#scienceCatalogStatus').inner_text().find('5,120') >= 0
+        deferred = []
+        northeast_source = '**/data/science/evidence_northeast.json*'
+        page.route(northeast_source, lambda route: deferred.append(route))
+        page.locator('[data-science-domain="Northeast"]').click()
+        page.select_option('#evidencePeriod', '01')
+        assert page.locator('#regionEvidence').inner_text().startswith('Loading preserved evidence')
+        assert not page.locator('.science-cell-id').count()
+        assert len(deferred) == 1
+        deferred[0].continue_()
+        page.unroute(northeast_source)
+        page.wait_for_function("document.querySelector('.science-cell-id')?.textContent.includes('Northeast|')")
+        assert '|month|01' in page.locator('.science-cell-id').inner_text()
         page.locator(f'[data-science-domain="{watch["domain"]}"]').click()
         page.wait_for_function('(name) => document.querySelector("#regionEvidence h3")?.textContent===name', arg=watch['domain'])
         page.locator(f'[data-lead="{watch["window"]}"]').click()
