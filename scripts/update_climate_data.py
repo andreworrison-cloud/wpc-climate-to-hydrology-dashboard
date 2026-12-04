@@ -10,7 +10,7 @@ No precipitation or flash-flood prediction is inferred here.
 """
 from __future__ import annotations
 
-from datetime import datetime, timezone, timedelta
+from datetime import date, datetime, timezone, timedelta
 import csv
 import io
 import json
@@ -1032,18 +1032,19 @@ def parse_mjo(text: str) -> list[dict]:
             continue
         try:
             year, month, day = map(int, parts[:3])
+            observation_date = date(year, month, day)
             rmm1 = float(parts[3])
             rmm2 = float(parts[4])
             phase = int(parts[5])
             amplitude = float(parts[6])
         except (ValueError, OverflowError):
             continue
-        if year < 1974 or not (1 <= month <= 12 and 1 <= day <= 31 and 1 <= phase <= 8):
+        if year < 1974 or not 1 <= phase <= 8:
             continue
         if any(abs(v) > 1e20 or not math.isfinite(v) for v in (rmm1, rmm2, amplitude)):
             continue
         rows.append({
-            "date": f"{year:04d}-{month:02d}-{day:02d}",
+            "date": observation_date.isoformat(),
             "year": year,
             "month": month,
             "day": day,
@@ -1054,7 +1055,7 @@ def parse_mjo(text: str) -> list[dict]:
         })
     if not rows:
         raise ValueError("BoM RMM response contained no parseable data rows")
-    return rows
+    return sorted(rows, key=lambda row: row["date"])
 
 
 
@@ -1244,21 +1245,32 @@ def update_roni(climate: dict, status: dict, retrieved_at: str) -> None:
 
 
 def update_mjo(climate: dict, status: dict, retrieved_at: str) -> None:
-    # BoM exposes the same operational RMM series through a direct climate-data
-    # endpoint and a graphics endpoint. The direct endpoint is preferred because
-    # it is designed for data access and is less likely to reject automated clients.
-    source_url = MJO_URL
-    try:
-        text = fetch_text(MJO_URL, referer=MJO_PAGE)
-    except Exception as primary_exc:
-        print(f"MJO primary endpoint failed ({type(primary_exc).__name__}: {primary_exc}); trying fallback...")
-        source_url = MJO_FALLBACK_URL
-        text = fetch_text(MJO_FALLBACK_URL, referer=MJO_PAGE)
-    rows = parse_mjo(text)
+    current = indicator(climate, "mjo_rmm")
+    published_date = current.get("valid_time") or ""
+    if MJO_HISTORY.exists():
+        saved = json.loads(MJO_HISTORY.read_text(encoding="utf-8"))
+        history_date = max((row["date"] for row in saved["values"]), default="")
+        published_date = max(published_date, history_date)
+    checked_date = datetime.fromisoformat(retrieved_at.replace("Z", "+00:00")).astimezone(timezone.utc).date()
+    for source_url in (MJO_URL, MJO_FALLBACK_URL):
+        try:
+            rows = parse_mjo(fetch_text(source_url, referer=MJO_PAGE))
+            latest_date = date.fromisoformat(rows[-1]["date"])
+            if latest_date > checked_date:
+                raise ValueError(f"BoM RMM observation {latest_date} is after UTC check date {checked_date}")
+            if latest_date.isoformat() < published_date:
+                raise ValueError(f"BoM RMM ends {latest_date}, before the published observation {published_date}")
+            if source_url == MJO_FALLBACK_URL and (checked_date - latest_date).days > 3:
+                raise ValueError(f"BoM RMM fallback ends {latest_date}, outside the 72-hour freshness window")
+            break
+        except Exception as exc:
+            if source_url == MJO_FALLBACK_URL:
+                raise
+            print(f"MJO primary endpoint failed ({type(exc).__name__}: {exc}); trying fallback...")
     if observed_unchanged(MJO_HISTORY, rows, source_url, status, 'MJO / RMM'):
         return
     latest = rows[-1]
-    indicator(climate, "mjo_rmm").update({
+    current.update({
         "value": round(latest["amplitude"], 2),
         "units": None,
         "state": f'Phase {latest["phase"]} — {mjo_region(latest["phase"])}',
