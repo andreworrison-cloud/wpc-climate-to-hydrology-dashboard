@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "phase": "2B.2",
-  "generated_at": "2026-12-09T21:35:43Z",
+  "generated_at": "2026-12-10T21:35:42Z",
   "overall_status": "current",
   "science_guardrail": "Authoritative climate-driver forecasts only; no precipitation or flash-flood inference is enabled.",
   "products": [
@@ -14,10 +14,10 @@
       "source_name": "NOAA Climate Prediction Center",
       "source_page": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
       "image_path": "data/forecasts/enso_probabilities.png",
-      "image_source": "https://www.cpc.ncep.noaa.gov/archives/enso/roni/images/2026/enso-probs-112026.png",
-      "issue_hint": "2026-11",
-      "retrieved_at": "2026-12-09T21:35:43Z",
-      "last_modified": "Thu, 12 Nov 2026 14:00:08 GMT",
+      "image_source": "https://www.cpc.ncep.noaa.gov/archives/enso/roni/images/2026/enso-probs-122026.png",
+      "issue_hint": "2026-12",
+      "retrieved_at": "2026-12-10T21:35:42Z",
+      "last_modified": "Thu, 10 Dec 2026 14:00:21 GMT",
       "note": "Official CPC ENSO probabilities based on ERSSTv6 RONI thresholds."
     },
     {
@@ -30,8 +30,8 @@
       "source_page": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/MJO/foregfs.shtml",
       "image_path": "data/forecasts/mjo_gefs.png",
       "image_source": "https://www.cpc.ncep.noaa.gov/products/precip/mjo/img/GEFS_BC.png",
-      "retrieved_at": "2026-12-09T21:35:43Z",
-      "last_modified": "Wed, 09 Dec 2026 14:21:03 GMT",
+      "retrieved_at": "2026-12-10T21:35:42Z",
+      "last_modified": "Thu, 10 Dec 2026 14:23:38 GMT",
       "note": "CPC Wheeler-Hendon RMM ensemble forecast."
     },
     {
@@ -44,8 +44,8 @@
       "source_page": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/pna/pna_index_ensm.shtml",
       "image_path": "data/forecasts/pna_gefs.png",
       "image_source": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/pna/pna.gefs.sprd2.png",
-      "retrieved_at": "2026-12-09T21:35:43Z",
-      "last_modified": "Wed, 09 Dec 2026 14:06:59 GMT",
+      "retrieved_at": "2026-12-10T21:35:42Z",
+      "last_modified": "Thu, 10 Dec 2026 14:06:46 GMT",
       "note": "CPC standardized PNA ensemble outlook with 3-day running mean."
     },
     {
@@ -58,8 +58,8 @@
       "source_page": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/pna/nao_index_ensm.shtml",
       "image_path": "data/forecasts/nao_gefs.png",
       "image_source": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/pna/nao.gefs.sprd2.png",
-      "retrieved_at": "2026-12-09T21:35:43Z",
-      "last_modified": "Wed, 09 Dec 2026 14:06:59 GMT",
+      "retrieved_at": "2026-12-10T21:35:42Z",
+      "last_modified": "Thu, 10 Dec 2026 14:06:46 GMT",
       "note": "CPC standardized NAO ensemble outlook with 3-day running mean."
     },
     {
@@ -71,9 +71,9 @@
       "source_name": "ECMWF OpenCharts",
       "source_page": "https://charts.ecmwf.int/products/mofc_multi_mjo_family_index",
       "image_path": "data/forecasts/mjo_ecmwf_ifs_subseasonal_ens.png",
-      "image_source": "https://charts.ecmwf.int/content/20261209211504-835a4c12014d6cbdd1d0e7c8b5b7efefcdbf5537.png",
-      "retrieved_at": "2026-12-09T21:35:43Z",
-      "last_modified": "Wed, 09 Dec 2026 21:15:05 GMT",
+      "image_source": "https://charts.ecmwf.int/content/20261210200135-a18f437509beec57d76550255ea0231b7f9ad402.png",
+      "retrieved_at": "2026-12-10T21:35:42Z",
+      "last_modified": "Thu, 10 Dec 2026 20:01:35 GMT",
       "issue_hint": null,
       "note": "ECMWF Wheeler\u2013Hendon MJO guidance from the IFS sub-seasonal ensemble. This is probabilistic ensemble guidance, not the standalone IFS Control Forecast."
     },
@@ -86,10 +86,10 @@
       "source_name": "ECMWF OpenCharts",
       "source_page": "https://charts.ecmwf.int/products/extended-anomaly-z500?projection=opencharts_pacific",
       "image_path": "data/forecasts/pna_context_ecmwf_z500_pacific.png",
-      "image_source": "https://charts.ecmwf.int/content/20261209213613-14e3ed5b42c45ba22bcf0bf55c574ac963f2be77.png",
-      "retrieved_at": "2026-12-09T21:35:43Z",
-      "last_modified": "Wed, 09 Dec 2026 21:36:13 GMT",
-      "issue_hint": "Base time: Wed 09 Dec 2026 Valid time: Mon 14 Dec 2026 - Mon 21 Dec 2026 (+288h) Area : Pacific",
+      "image_source": "https://charts.ecmwf.int/content/20261210213551-d85806c7e110b00a6bfb462b34d8ac095ae3a478.png",
+      "retrieved_at": "2026-12-10T21:35:42Z",
+      "last_modified": "Thu, 10 Dec 2026 21:35:53 GMT",
+      "issue_hint": "Base time: Thu 10 Dec 2026 Valid time: Mon 14 Dec 2026 - Mon 21 Dec 2026 (+264h) Area : Pacific",
       "note": "ECMWF weekly-mean 500-hPa height anomalies over the Pacific sector. This provides circulation context for PNA evolution; it is not a standardized ECMWF PNA-index forecast."
     },
     {
@@ -101,9 +101,9 @@
       "source_name": "ECMWF OpenCharts",
       "source_page": "https://charts.ecmwf.int/products/extended-regime-probabilities",
       "image_path": "data/forecasts/nao_context_ecmwf_regime_probabilities.png",
-      "image_source": "https://charts.ecmwf.int/content/20261209211018-1cea54b6bf495449f97cf21279ff9169f6d6bbb8.png",
-      "retrieved_at": "2026-12-09T21:35:43Z",
-      "last_modified": "Wed, 09 Dec 2026 21:10:18 GMT",
+      "image_source": "https://charts.ecmwf.int/content/20261210200509-a5171f0cf8c8966db6153bc90d722550ce0c794b.png",
+      "retrieved_at": "2026-12-10T21:35:42Z",
+      "last_modified": "Thu, 10 Dec 2026 20:05:09 GMT",
       "issue_hint": null,
       "note": "ECMWF ensemble probabilities for NAO+, NAO\u2212, Scandinavian Blocking, Atlantic Ridge, and no clear regime. This is regime guidance, not a standardized ECMWF NAO-index forecast."
     }
