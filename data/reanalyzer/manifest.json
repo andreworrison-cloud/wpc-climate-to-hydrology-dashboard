@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T21:36:40.328074+00:00",
+  "checked_at": "2026-12-24T21:36:29.245258+00:00",
   "attribution": "ClimateReanalyzer.org / Climate Change Institute, University of Maine; NOAA OISST v2.1 and NOAA/NCEP GFS",
   "license": "CC BY 4.0",
   "science_role": "display_context_only",
@@ -5141,8 +5141,9 @@
       "source_url": "https://climatereanalyzer.org/clim/sst_daily/json_2clim/oisst2.1_world2_sst_day.json",
       "source_sha256": "2a5e35e44453a45f750121411e344aaf32717aab7c9818b9673cd793d4d0f37c",
       "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-      "status": "current",
-      "preliminary_year": 2026
+      "status": "retained",
+      "preliminary_year": 2026,
+      "error": "<urlopen error [Errno 111] Connection refused>"
     },
     {
       "id": "nino3.4",
@@ -10279,8 +10280,9 @@
       "source_url": "https://climatereanalyzer.org/clim/sst_daily/json_2clim/oisst2.1_nino3.4_sst_day.json",
       "source_sha256": "18f9ce71d6630f52e96d7a76ad8e21a5630f8fc6eb35bb6d29de75f09cdb02ec",
       "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-      "status": "current",
-      "preliminary_year": 2026
+      "status": "retained",
+      "preliminary_year": 2026,
+      "error": "<urlopen error [Errno 111] Connection refused>"
     },
     {
       "id": "natlan",
@@ -15417,8 +15419,9 @@
       "source_url": "https://climatereanalyzer.org/clim/sst_daily/json_2clim/oisst2.1_natlan_sst_day.json",
       "source_sha256": "323d5dade0af87ced07900565af3ee92be8f1467bad6ce0985e5b127a7e9db7a",
       "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-      "status": "current",
-      "preliminary_year": 2026
+      "status": "retained",
+      "preliminary_year": 2026,
+      "error": "<urlopen error [Errno 111] Connection refused>"
     },
     {
       "id": "gomex",
@@ -20555,8 +20558,9 @@
       "source_url": "https://climatereanalyzer.org/clim/sst_daily/json_2clim/oisst2.1_gomex_sst_day.json",
       "source_sha256": "ae4675140e4a82d465ec53c524f8ba7b20993bcbddee9f570fa0c17dcef88da5",
       "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-      "status": "current",
-      "preliminary_year": 2026
+      "status": "retained",
+      "preliminary_year": 2026,
+      "error": "<urlopen error [Errno 111] Connection refused>"
     }
   ],
   "animation": {
@@ -20949,11 +20953,12 @@
             "valid_date": "2026-12-22"
           }
         ],
-        "status": "current",
+        "status": "retained",
         "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=world-wt3",
         "baseline": "1991–2020",
         "units": "°C",
-        "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea"
+        "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "north_atlantic": {
         "frames": [
@@ -21343,11 +21348,12 @@
             "valid_date": "2026-12-22"
           }
         ],
-        "status": "current",
+        "status": "retained",
         "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=natlan-ced",
         "baseline": "1991–2020",
         "units": "°C",
-        "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea"
+        "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       "north_pacific": {
         "frames": [
@@ -21737,11 +21743,12 @@
             "valid_date": "2026-12-22"
           }
         ],
-        "status": "current",
+        "status": "retained",
         "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=world-wt3",
         "baseline": "1991–2020",
         "units": "°C",
         "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea",
+        "error": "<urlopen error [Errno 111] Connection refused>",
         "render_view": "north_pacific_crop",
         "view_note": "Display crop of the global source map; original projection retained. Not a separately computed regional field."
       }
@@ -22137,11 +22144,12 @@
                 "valid_date": "2026-12-22"
               }
             ],
-            "status": "current",
+            "status": "retained",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sst&dm_id=world-wt3",
             "baseline": null,
             "units": "°C",
-            "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea"
+            "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea",
+            "error": "<urlopen error [Errno 111] Connection refused>"
           },
           "north_atlantic": {
             "frames": [
@@ -22531,11 +22539,12 @@
                 "valid_date": "2026-12-22"
               }
             ],
-            "status": "current",
+            "status": "retained",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sst&dm_id=natlan-ced",
             "baseline": null,
             "units": "°C",
-            "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea"
+            "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea",
+            "error": "<urlopen error [Errno 111] Connection refused>"
           },
           "north_pacific": {
             "frames": [
@@ -22925,11 +22934,12 @@
                 "valid_date": "2026-12-22"
               }
             ],
-            "status": "current",
+            "status": "retained",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sst&dm_id=world-wt3",
             "baseline": null,
             "units": "°C",
             "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea",
+            "error": "<urlopen error [Errno 111] Connection refused>",
             "render_view": "north_pacific_crop",
             "view_note": "Display crop of the global source map; original projection retained. Not a separately computed regional field."
           }
@@ -23325,11 +23335,12 @@
                 "valid_date": "2026-12-22"
               }
             ],
-            "status": "current",
+            "status": "retained",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=world-wt3",
             "baseline": "1991–2020",
             "units": "°C",
-            "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea"
+            "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea",
+            "error": "<urlopen error [Errno 111] Connection refused>"
           },
           "north_atlantic": {
             "frames": [
@@ -23719,11 +23730,12 @@
                 "valid_date": "2026-12-22"
               }
             ],
-            "status": "current",
+            "status": "retained",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=natlan-ced",
             "baseline": "1991–2020",
             "units": "°C",
-            "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea"
+            "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea",
+            "error": "<urlopen error [Errno 111] Connection refused>"
           },
           "north_pacific": {
             "frames": [
@@ -24113,11 +24125,12 @@
                 "valid_date": "2026-12-22"
               }
             ],
-            "status": "current",
+            "status": "retained",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=world-wt3",
             "baseline": "1991–2020",
             "units": "°C",
             "inventory_sha256": "04b4de6e8aa8e4ceedefbde759b99852defb298dd26314126ccab08c69e332ea",
+            "error": "<urlopen error [Errno 111] Connection refused>",
             "render_view": "north_pacific_crop",
             "view_note": "Display crop of the global source map; original projection retained. Not a separately computed regional field."
           }
@@ -24143,7 +24156,8 @@
         "etag": "\"28949-663463e1e31d7\"",
         "last_modified": "Wed, 23 Dec 2026 05:20:01 GMT",
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current"
+        "status": "retained",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "global",
@@ -24161,7 +24175,8 @@
         "etag": "\"22f8f-6634642ea59e4\"",
         "last_modified": "Wed, 23 Dec 2026 05:21:21 GMT",
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current"
+        "status": "retained",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "global",
@@ -24179,7 +24194,8 @@
         "etag": "\"235b8-66346536f1332\"",
         "last_modified": "Wed, 23 Dec 2026 05:25:58 GMT",
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current"
+        "status": "retained",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "global",
@@ -24197,7 +24213,8 @@
         "etag": "\"3b48b-66346571335a6\"",
         "last_modified": "Wed, 23 Dec 2026 05:27:00 GMT",
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current"
+        "status": "retained",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "north_america",
@@ -24212,13 +24229,14 @@
         "width": 1024,
         "height": 829,
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current",
+        "status": "retained",
         "initialization_time": "2026-12-23T12:00:00+00:00",
         "valid_time": "2026-12-23T12:00:00+00:00",
         "lead_hours": 0,
         "inventory_sha256": "35624a5e4eb15e3aa0fff57cc4ee5addab2449f1099a545b10d67b0e94e596f3",
         "cycle_inventory_sha256": "a2f72db5471e9822a7d963118b82f948eb8700defcc3d6e578b874222e178fbb",
-        "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
+        "time_basis": "GFS initialization-time snapshot (f000), not a daily average.",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "north_america",
@@ -24233,13 +24251,14 @@
         "width": 1024,
         "height": 830,
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current",
+        "status": "retained",
         "initialization_time": "2026-12-23T12:00:00+00:00",
         "valid_time": "2026-12-23T12:00:00+00:00",
         "lead_hours": 0,
         "inventory_sha256": "5077f2ddb46fcb5dab4e85a2f371aff2baa9f9e68458bd52eb894d8988a8b0ee",
         "cycle_inventory_sha256": "274ae658acf0dbae35494f34770eae8e08018c57c9e66c4d08bc39ef9c268bdb",
-        "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
+        "time_basis": "GFS initialization-time snapshot (f000), not a daily average.",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "north_america",
@@ -24254,13 +24273,14 @@
         "width": 1024,
         "height": 830,
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current",
+        "status": "retained",
         "initialization_time": "2026-12-23T12:00:00+00:00",
         "valid_time": "2026-12-23T12:00:00+00:00",
         "lead_hours": 0,
         "inventory_sha256": "e715ddec81cff7acadcd5b205134ca063dcf5279e655f85894a6cd748fcb6b3e",
         "cycle_inventory_sha256": "342b845ec3291588054453bdace0671f97fcd4aace53ab2f6eb46b41c0139e24",
-        "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
+        "time_basis": "GFS initialization-time snapshot (f000), not a daily average.",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "pacific",
@@ -24275,13 +24295,14 @@
         "width": 1101,
         "height": 862,
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current",
+        "status": "retained",
         "initialization_time": "2026-12-23T12:00:00+00:00",
         "valid_time": "2026-12-23T12:00:00+00:00",
         "lead_hours": 0,
         "inventory_sha256": "dc54d219dfcbe5a26b550ad785ea1967a303593462f2c68afd290ed9a558a8a7",
         "cycle_inventory_sha256": "1090c705d77bfef57cf201aeefb339d16c180c69f246c316c66175c33ea44d83",
-        "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
+        "time_basis": "GFS initialization-time snapshot (f000), not a daily average.",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "pacific",
@@ -24296,13 +24317,14 @@
         "width": 1101,
         "height": 864,
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current",
+        "status": "retained",
         "initialization_time": "2026-12-23T12:00:00+00:00",
         "valid_time": "2026-12-23T12:00:00+00:00",
         "lead_hours": 0,
         "inventory_sha256": "4734614a894114a67bbe2d5335b9de1c93a847fa2f70e1f21fc368df36acce46",
         "cycle_inventory_sha256": "60c9eab4d0f803e34a692afc85837b038fc014dd7cc503768b4d879f7560ac74",
-        "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
+        "time_basis": "GFS initialization-time snapshot (f000), not a daily average.",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "pacific",
@@ -24317,13 +24339,14 @@
         "width": 1101,
         "height": 864,
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current",
+        "status": "retained",
         "initialization_time": "2026-12-23T12:00:00+00:00",
         "valid_time": "2026-12-23T12:00:00+00:00",
         "lead_hours": 0,
         "inventory_sha256": "52196e218edc6a432f486e6135379b3f0a0514074c9b57f12e439d7d53ed24e1",
         "cycle_inventory_sha256": "60c9eab4d0f803e34a692afc85837b038fc014dd7cc503768b4d879f7560ac74",
-        "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
+        "time_basis": "GFS initialization-time snapshot (f000), not a daily average.",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "atlantic",
@@ -24338,13 +24361,14 @@
         "width": 1024,
         "height": 788,
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current",
+        "status": "retained",
         "initialization_time": "2026-12-23T12:00:00+00:00",
         "valid_time": "2026-12-23T12:00:00+00:00",
         "lead_hours": 0,
         "inventory_sha256": "e4aff822ac4bbf74f4249df89ac3d2ccfd25d65e632a5c23e23c26e3c6be3f34",
         "cycle_inventory_sha256": "93033d3a6f39c8d118f1f8907c32e720f845e7ff4e8d1d7fc8b2f47890c1601c",
-        "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
+        "time_basis": "GFS initialization-time snapshot (f000), not a daily average.",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "atlantic",
@@ -24359,13 +24383,14 @@
         "width": 1024,
         "height": 789,
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current",
+        "status": "retained",
         "initialization_time": "2026-12-23T12:00:00+00:00",
         "valid_time": "2026-12-23T12:00:00+00:00",
         "lead_hours": 0,
         "inventory_sha256": "b03fd4c8f255df9dddafaa527c84876c427d4ca097d046ca8e80817621a9eb5c",
         "cycle_inventory_sha256": "93033d3a6f39c8d118f1f8907c32e720f845e7ff4e8d1d7fc8b2f47890c1601c",
-        "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
+        "time_basis": "GFS initialization-time snapshot (f000), not a daily average.",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "atlantic",
@@ -24380,13 +24405,14 @@
         "width": 1024,
         "height": 789,
         "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current",
+        "status": "retained",
         "initialization_time": "2026-12-23T12:00:00+00:00",
         "valid_time": "2026-12-23T12:00:00+00:00",
         "lead_hours": 0,
         "inventory_sha256": "95f52ac3c4c85ea5b2432a393bd226cb8964e57181932212428da5a8d6c182ab",
         "cycle_inventory_sha256": "93033d3a6f39c8d118f1f8907c32e720f845e7ff4e8d1d7fc8b2f47890c1601c",
-        "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
+        "time_basis": "GFS initialization-time snapshot (f000), not a daily average.",
+        "error": "<urlopen error [Errno 111] Connection refused>"
       },
       {
         "domain": "pacific",
@@ -24403,23 +24429,8 @@
       {
         "domain": "north_america",
         "variable": "ws250-mslp",
-        "native_domain": "na-lc",
-        "product_kind": "forecast_snapshot",
-        "alignment_policy": "common-regional-f000-v1",
-        "path": "data/reanalyzer/maps/gfs_north_america_ws250-mslp_5e2832b39311135c.png",
-        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-23-12z/na-lc/ws250-mslp/gfs_na-lc_ws250-mslp_2026122312_000.png",
-        "source_page": "https://climatereanalyzer.org/wx/fcst/?mdl_id=gfs&dm_id=na-lc&wm_id=ws250-mslp",
-        "sha256": "5e2832b39311135cc776fb2e61e1e2826be0535b51afe3b638a76816a3a00abd",
-        "width": 1024,
-        "height": 830,
-        "retrieved_at": "2026-12-23T21:36:40.328074+00:00",
-        "status": "current",
-        "initialization_time": "2026-12-23T12:00:00+00:00",
-        "valid_time": "2026-12-23T12:00:00+00:00",
-        "lead_hours": 0,
-        "inventory_sha256": "3322ac08ffbd74721b63bde00048690818fefe8974bf93f6c5c31e6b0edd99fa",
-        "cycle_inventory_sha256": null,
-        "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
+        "status": "unavailable",
+        "error": "Regional refresh incomplete; jet withheld to preserve common cycle."
       }
     ]
   }
