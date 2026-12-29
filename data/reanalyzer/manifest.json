@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T21:36:31.885886+00:00",
+  "checked_at": "2026-12-29T21:36:50.917535+00:00",
   "attribution": "ClimateReanalyzer.org / Climate Change Institute, University of Maine; NOAA OISST v2.1 and NOAA/NCEP GFS",
   "license": "CC BY 4.0",
   "science_role": "display_context_only",
@@ -13,13 +13,6 @@
       "source_page": "https://climatereanalyzer.org/clim/sst_daily/?dm_id=world2",
       "baseline": "1991–2020; source 5-day smoothed daily climatology",
       "rows": [
-        {
-          "date": "2024-12-26",
-          "sst_c": 20.661,
-          "climatology_c": 20.241,
-          "anomaly_c": 0.42,
-          "preliminary": false
-        },
         {
           "date": "2024-12-27",
           "sst_c": 20.681,
@@ -5034,10 +5027,10 @@
         },
         {
           "date": "2026-12-13",
-          "sst_c": 21.092,
+          "sst_c": 21.084,
           "climatology_c": 20.184,
-          "anomaly_c": 0.908,
-          "preliminary": true
+          "anomaly_c": 0.9,
+          "preliminary": false
         },
         {
           "date": "2026-12-14",
@@ -5136,11 +5129,18 @@
           "climatology_c": 20.245,
           "anomaly_c": 0.845,
           "preliminary": true
+        },
+        {
+          "date": "2026-12-28",
+          "sst_c": 21.097,
+          "climatology_c": 20.248,
+          "anomaly_c": 0.849,
+          "preliminary": true
         }
       ],
       "source_url": "https://climatereanalyzer.org/clim/sst_daily/json_2clim/oisst2.1_world2_sst_day.json",
-      "source_sha256": "de22eeba6950a53e34d19be1d8120eafa99cd3a63e198d046384e33cc4395f2d",
-      "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+      "source_sha256": "c3ab8ae9adfeb187f3273ff84a02405146d53e93969515fc5c3c46391539c4f8",
+      "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
       "status": "current",
       "preliminary_year": 2026
     },
@@ -5151,13 +5151,6 @@
       "source_page": "https://climatereanalyzer.org/clim/sst_daily/?dm_id=nino3.4",
       "baseline": "1991–2020; source 5-day smoothed daily climatology",
       "rows": [
-        {
-          "date": "2024-12-26",
-          "sst_c": 25.349,
-          "climatology_c": 26.486,
-          "anomaly_c": -1.137,
-          "preliminary": false
-        },
         {
           "date": "2024-12-27",
           "sst_c": 25.454,
@@ -10172,10 +10165,10 @@
         },
         {
           "date": "2026-12-13",
-          "sst_c": 30.239,
+          "sst_c": 30.219,
           "climatology_c": 26.589,
-          "anomaly_c": 3.65,
-          "preliminary": true
+          "anomaly_c": 3.63,
+          "preliminary": false
         },
         {
           "date": "2026-12-14",
@@ -10274,11 +10267,18 @@
           "climatology_c": 26.462,
           "anomaly_c": 3.803,
           "preliminary": true
+        },
+        {
+          "date": "2026-12-28",
+          "sst_c": 30.277,
+          "climatology_c": 26.44,
+          "anomaly_c": 3.837,
+          "preliminary": true
         }
       ],
       "source_url": "https://climatereanalyzer.org/clim/sst_daily/json_2clim/oisst2.1_nino3.4_sst_day.json",
-      "source_sha256": "07fccfdd1ef245e1778f05621896ab64a0cda55423d8aa431e0bdf8f6f528060",
-      "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+      "source_sha256": "74b6dd264045f045f9d3f3b7aa868326a2d50a323828ba07c07005ae62c2e1a4",
+      "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
       "status": "current",
       "preliminary_year": 2026
     },
@@ -10289,13 +10289,6 @@
       "source_page": "https://climatereanalyzer.org/clim/sst_daily/?dm_id=natlan",
       "baseline": "1991–2020; source 5-day smoothed daily climatology",
       "rows": [
-        {
-          "date": "2024-12-26",
-          "sst_c": 21.313,
-          "climatology_c": 20.495,
-          "anomaly_c": 0.818,
-          "preliminary": false
-        },
         {
           "date": "2024-12-27",
           "sst_c": 21.278,
@@ -15310,10 +15303,10 @@
         },
         {
           "date": "2026-12-13",
-          "sst_c": 21.918,
+          "sst_c": 21.933,
           "climatology_c": 20.925,
-          "anomaly_c": 0.993,
-          "preliminary": true
+          "anomaly_c": 1.008,
+          "preliminary": false
         },
         {
           "date": "2026-12-14",
@@ -15412,11 +15405,18 @@
           "climatology_c": 20.461,
           "anomaly_c": 0.933,
           "preliminary": true
+        },
+        {
+          "date": "2026-12-28",
+          "sst_c": 21.385,
+          "climatology_c": 20.429,
+          "anomaly_c": 0.956,
+          "preliminary": true
         }
       ],
       "source_url": "https://climatereanalyzer.org/clim/sst_daily/json_2clim/oisst2.1_natlan_sst_day.json",
-      "source_sha256": "e2ebffab9e43330c26561fa2a625ea2b76f4ec0376ffa1d5a5db5fc202ace103",
-      "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+      "source_sha256": "19ba6b981d4e53aa31776debb51de7d8ed302c7d9bf7f77323cb702f13ec84ae",
+      "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
       "status": "current",
       "preliminary_year": 2026
     },
@@ -15427,13 +15427,6 @@
       "source_page": "https://climatereanalyzer.org/clim/sst_daily/?dm_id=gomex",
       "baseline": "1991–2020; source 5-day smoothed daily climatology",
       "rows": [
-        {
-          "date": "2024-12-26",
-          "sst_c": 24.723,
-          "climatology_c": 23.795,
-          "anomaly_c": 0.928,
-          "preliminary": false
-        },
         {
           "date": "2024-12-27",
           "sst_c": 24.783,
@@ -20448,10 +20441,10 @@
         },
         {
           "date": "2026-12-13",
-          "sst_c": 25.432,
+          "sst_c": 25.434,
           "climatology_c": 24.381,
-          "anomaly_c": 1.051,
-          "preliminary": true
+          "anomaly_c": 1.053,
+          "preliminary": false
         },
         {
           "date": "2026-12-14",
@@ -20550,11 +20543,18 @@
           "climatology_c": 23.767,
           "anomaly_c": 0.304,
           "preliminary": true
+        },
+        {
+          "date": "2026-12-28",
+          "sst_c": 23.858,
+          "climatology_c": 23.742,
+          "anomaly_c": 0.116,
+          "preliminary": true
         }
       ],
       "source_url": "https://climatereanalyzer.org/clim/sst_daily/json_2clim/oisst2.1_gomex_sst_day.json",
-      "source_sha256": "15c6b7496141b0f1ae6bcab4a35b1043a80a596dd81fb2b1306ce77d87bdda6c",
-      "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+      "source_sha256": "e5871813b3b5483e814d1b8f42387ef3d9378e939f27c7c43573d80c28eb0537",
+      "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
       "status": "current",
       "preliminary_year": 2026
     }
@@ -20563,19 +20563,6 @@
     "domains": {
       "global": {
         "frames": [
-          {
-            "path": "data/reanalyzer/maps/ssta_global_2026-11-28.png",
-            "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d332.png",
-            "sha256": "b810aa5a70d5a12f42a4fd0cf2fa79fa462719e42f2d9ea4e37cd1a3699e10ca",
-            "width": 1100,
-            "height": 794,
-            "etag": "\"28ce1-66364e0e4ba79\"",
-            "last_modified": "Thu, 24 Dec 2026 17:53:01 GMT",
-            "retrieved_at": "2026-12-25T21:36:34.832223+00:00",
-            "status": "current",
-            "valid_date": "2026-11-28",
-            "error": null
-          },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-11-29.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d333.png",
@@ -20755,32 +20742,32 @@
             "last_modified": "Mon, 28 Dec 2026 16:02:06 GMT",
             "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
             "status": "current",
-            "valid_date": "2026-12-12"
+            "valid_date": "2026-12-12",
+            "error": null
           },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-12-13.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d347.png",
-            "sha256": "278f50115fad38b30a87f8b1cfb1ef96bd62232cd5c789df197efc50eb5ce58f",
+            "sha256": "6ad51fe6dc0a1a761b3824674f57edd0dafba2fa5dc87c15130610649c8e9b9d",
             "width": 1100,
             "height": 794,
-            "etag": "\"29887-663b3cbf37cc2\"",
-            "last_modified": "Mon, 28 Dec 2026 16:02:12 GMT",
-            "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+            "etag": "\"28e3b-663c7e9783b3f\"",
+            "last_modified": "Tue, 29 Dec 2026 16:02:06 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
             "valid_date": "2026-12-13"
           },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-12-14.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d348.png",
-            "sha256": "4e194527e12c7645a79208437eb7824388a93ceda2d5e52343b3a4900f8d50d5",
+            "sha256": "3b0b06880200de7ee1bc17ea2ff85da8850006c715ade5100906c4bb79a2288e",
             "width": 1100,
             "height": 794,
-            "etag": "\"29a6d-662d67fcd42ce\"",
-            "last_modified": "Thu, 17 Dec 2026 16:01:06 GMT",
-            "retrieved_at": "2026-12-17T21:36:53.542378+00:00",
+            "etag": "\"29a6d-663c7e9cc0890\"",
+            "last_modified": "Tue, 29 Dec 2026 16:02:12 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
-            "valid_date": "2026-12-14",
-            "error": null
+            "valid_date": "2026-12-14"
           },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-12-15.png",
@@ -20922,54 +20909,54 @@
             "last_modified": "Mon, 28 Dec 2026 16:01:07 GMT",
             "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
             "status": "current",
-            "valid_date": "2026-12-25"
+            "valid_date": "2026-12-25",
+            "error": null
           },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-12-26.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d360.png",
-            "sha256": "4b14138cb1ee250d488c9d650c78c0685fa4a8af751876490cb309e7135fc53c",
+            "sha256": "f82cd727317a140d6cec2adc845926eb4c4af17f0908d0f14e0be7e064eb7085",
             "width": 1100,
             "height": 794,
-            "etag": "\"29d37-663b3c865ff21\"",
-            "last_modified": "Mon, 28 Dec 2026 16:01:12 GMT",
-            "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+            "etag": "\"29d37-663c7e5f626e9\"",
+            "last_modified": "Tue, 29 Dec 2026 16:01:08 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
             "valid_date": "2026-12-26"
           },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-12-27.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d361.png",
-            "sha256": "dddd3142bcfa4f98b0c6ce721fd7d2ca32365298519fc9cd9dd8081272c057dc",
+            "sha256": "caf0261d243e0316642767c8bfbc4629066d632df4153768b7ecd4f86bb33484",
             "width": 1100,
             "height": 794,
-            "etag": "\"29db8-663b3c8afd980\"",
-            "last_modified": "Mon, 28 Dec 2026 16:01:17 GMT",
-            "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+            "etag": "\"29db8-663c7e63daf93\"",
+            "last_modified": "Tue, 29 Dec 2026 16:01:12 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
             "valid_date": "2026-12-27"
+          },
+          {
+            "path": "data/reanalyzer/maps/ssta_global_2026-12-28.png",
+            "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d362.png",
+            "sha256": "ab36afd4c767b9850d7537045a22b67f3f9faac1e756cffbef15313dbc603fa8",
+            "width": 1100,
+            "height": 794,
+            "etag": "\"29e1a-663c7e6878a00\"",
+            "last_modified": "Tue, 29 Dec 2026 16:01:17 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
+            "status": "current",
+            "valid_date": "2026-12-28"
           }
         ],
         "status": "current",
         "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=world-wt3",
         "baseline": "1991–2020",
         "units": "°C",
-        "inventory_sha256": "30a4cee0f8904964834520416e06a34ff08ae9b4665060d189fdf198b62d9399"
+        "inventory_sha256": "fd1ed475aaf2ce533ef35aa49336379dba84c4500bdec039a29c9a091539a713"
       },
       "north_atlantic": {
         "frames": [
-          {
-            "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-11-28.png",
-            "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d332.png",
-            "sha256": "eb179bd43756ceaacb9cddb88e00787058464267d72bdfeafde7100231a8308f",
-            "width": 1024,
-            "height": 788,
-            "etag": "\"184cd-66364e41e3c4a\"",
-            "last_modified": "Thu, 24 Dec 2026 17:53:55 GMT",
-            "retrieved_at": "2026-12-25T21:36:34.832223+00:00",
-            "status": "current",
-            "valid_date": "2026-11-28",
-            "error": null
-          },
           {
             "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-11-29.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d333.png",
@@ -21149,32 +21136,32 @@
             "last_modified": "Mon, 28 Dec 2026 16:02:16 GMT",
             "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
             "status": "current",
-            "valid_date": "2026-12-12"
+            "valid_date": "2026-12-12",
+            "error": null
           },
           {
             "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-13.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d347.png",
-            "sha256": "49524e33162176b8296e3337cade9de61831fb5a67ea7fc0da95c3cb8e744127",
+            "sha256": "72047f6c8f2acc98ef12b29ea43429513783a9d8364a44a91ee2169df324a07a",
             "width": 1024,
             "height": 788,
-            "etag": "\"18754-663b3cc696875\"",
-            "last_modified": "Mon, 28 Dec 2026 16:02:20 GMT",
-            "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+            "etag": "\"181c2-663c7ea03f131\"",
+            "last_modified": "Tue, 29 Dec 2026 16:02:16 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
             "valid_date": "2026-12-13"
           },
           {
             "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-14.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d348.png",
-            "sha256": "83675fcf0a290e475ac88cd766a470c6ac4c3f1585eed8dd811eb8673ae4766b",
+            "sha256": "bafae5a33ccb9e4b7041d7a5cef0c9ba455aae14a789bc27c19e78563de5ffed",
             "width": 1024,
             "height": 788,
-            "etag": "\"18767-662d68099da2b\"",
-            "last_modified": "Thu, 17 Dec 2026 16:01:20 GMT",
-            "retrieved_at": "2026-12-17T21:36:53.542378+00:00",
+            "etag": "\"18767-663c7ea3dbe33\"",
+            "last_modified": "Tue, 29 Dec 2026 16:02:19 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
-            "valid_date": "2026-12-14",
-            "error": null
+            "valid_date": "2026-12-14"
           },
           {
             "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-15.png",
@@ -21316,54 +21303,54 @@
             "last_modified": "Mon, 28 Dec 2026 16:01:21 GMT",
             "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
             "status": "current",
-            "valid_date": "2026-12-25"
+            "valid_date": "2026-12-25",
+            "error": null
           },
           {
             "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-26.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d360.png",
-            "sha256": "63b2fe2c158bf8c010f15fe05417e3a85ba3156ce0d14861cd8913cbcf61cfc9",
+            "sha256": "c4e8959d413ccc0506a97064bf59a8543593efa8ff80ad2d479950ab5c00fcec",
             "width": 1024,
             "height": 788,
-            "etag": "\"192be-663b3c91ae7ed\"",
-            "last_modified": "Mon, 28 Dec 2026 16:01:24 GMT",
-            "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+            "etag": "\"192be-663c7e6c3f6e4\"",
+            "last_modified": "Tue, 29 Dec 2026 16:01:21 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
             "valid_date": "2026-12-26"
           },
           {
             "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-27.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d361.png",
-            "sha256": "07e29b9505cf89e0d747065e0c951881ceb2f49f1c8fbbb0d1c7dc6c6e5bfad5",
+            "sha256": "169870e0c07c5681d7797069524c1d02fad419134702c4b51ece018098efc886",
             "width": 1024,
             "height": 788,
-            "etag": "\"18b66-663b3c9488f80\"",
-            "last_modified": "Mon, 28 Dec 2026 16:01:27 GMT",
-            "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+            "etag": "\"18b66-663c7e6f18edf\"",
+            "last_modified": "Tue, 29 Dec 2026 16:01:24 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
             "valid_date": "2026-12-27"
+          },
+          {
+            "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-28.png",
+            "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d362.png",
+            "sha256": "4932e7ebff34e45432d4c99b889341262249a0a6f85a57798cee9ade1b518524",
+            "width": 1024,
+            "height": 788,
+            "etag": "\"18ca4-663c7e720113b\"",
+            "last_modified": "Tue, 29 Dec 2026 16:01:27 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
+            "status": "current",
+            "valid_date": "2026-12-28"
           }
         ],
         "status": "current",
         "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=natlan-ced",
         "baseline": "1991–2020",
         "units": "°C",
-        "inventory_sha256": "30a4cee0f8904964834520416e06a34ff08ae9b4665060d189fdf198b62d9399"
+        "inventory_sha256": "fd1ed475aaf2ce533ef35aa49336379dba84c4500bdec039a29c9a091539a713"
       },
       "north_pacific": {
         "frames": [
-          {
-            "path": "data/reanalyzer/maps/ssta_global_2026-11-28.png",
-            "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d332.png",
-            "sha256": "b810aa5a70d5a12f42a4fd0cf2fa79fa462719e42f2d9ea4e37cd1a3699e10ca",
-            "width": 1100,
-            "height": 794,
-            "etag": "\"28ce1-66364e0e4ba79\"",
-            "last_modified": "Thu, 24 Dec 2026 17:53:01 GMT",
-            "retrieved_at": "2026-12-25T21:36:34.832223+00:00",
-            "status": "current",
-            "valid_date": "2026-11-28",
-            "error": null
-          },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-11-29.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d333.png",
@@ -21543,32 +21530,32 @@
             "last_modified": "Mon, 28 Dec 2026 16:02:06 GMT",
             "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
             "status": "current",
-            "valid_date": "2026-12-12"
+            "valid_date": "2026-12-12",
+            "error": null
           },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-12-13.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d347.png",
-            "sha256": "278f50115fad38b30a87f8b1cfb1ef96bd62232cd5c789df197efc50eb5ce58f",
+            "sha256": "6ad51fe6dc0a1a761b3824674f57edd0dafba2fa5dc87c15130610649c8e9b9d",
             "width": 1100,
             "height": 794,
-            "etag": "\"29887-663b3cbf37cc2\"",
-            "last_modified": "Mon, 28 Dec 2026 16:02:12 GMT",
-            "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+            "etag": "\"28e3b-663c7e9783b3f\"",
+            "last_modified": "Tue, 29 Dec 2026 16:02:06 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
             "valid_date": "2026-12-13"
           },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-12-14.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d348.png",
-            "sha256": "4e194527e12c7645a79208437eb7824388a93ceda2d5e52343b3a4900f8d50d5",
+            "sha256": "3b0b06880200de7ee1bc17ea2ff85da8850006c715ade5100906c4bb79a2288e",
             "width": 1100,
             "height": 794,
-            "etag": "\"29a6d-662d67fcd42ce\"",
-            "last_modified": "Thu, 17 Dec 2026 16:01:06 GMT",
-            "retrieved_at": "2026-12-17T21:36:53.542378+00:00",
+            "etag": "\"29a6d-663c7e9cc0890\"",
+            "last_modified": "Tue, 29 Dec 2026 16:02:12 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
-            "valid_date": "2026-12-14",
-            "error": null
+            "valid_date": "2026-12-14"
           },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-12-15.png",
@@ -21710,38 +21697,51 @@
             "last_modified": "Mon, 28 Dec 2026 16:01:07 GMT",
             "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
             "status": "current",
-            "valid_date": "2026-12-25"
+            "valid_date": "2026-12-25",
+            "error": null
           },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-12-26.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d360.png",
-            "sha256": "4b14138cb1ee250d488c9d650c78c0685fa4a8af751876490cb309e7135fc53c",
+            "sha256": "f82cd727317a140d6cec2adc845926eb4c4af17f0908d0f14e0be7e064eb7085",
             "width": 1100,
             "height": 794,
-            "etag": "\"29d37-663b3c865ff21\"",
-            "last_modified": "Mon, 28 Dec 2026 16:01:12 GMT",
-            "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+            "etag": "\"29d37-663c7e5f626e9\"",
+            "last_modified": "Tue, 29 Dec 2026 16:01:08 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
             "valid_date": "2026-12-26"
           },
           {
             "path": "data/reanalyzer/maps/ssta_global_2026-12-27.png",
             "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d361.png",
-            "sha256": "dddd3142bcfa4f98b0c6ce721fd7d2ca32365298519fc9cd9dd8081272c057dc",
+            "sha256": "caf0261d243e0316642767c8bfbc4629066d632df4153768b7ecd4f86bb33484",
             "width": 1100,
             "height": 794,
-            "etag": "\"29db8-663b3c8afd980\"",
-            "last_modified": "Mon, 28 Dec 2026 16:01:17 GMT",
-            "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+            "etag": "\"29db8-663c7e63daf93\"",
+            "last_modified": "Tue, 29 Dec 2026 16:01:12 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
             "status": "current",
             "valid_date": "2026-12-27"
+          },
+          {
+            "path": "data/reanalyzer/maps/ssta_global_2026-12-28.png",
+            "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d362.png",
+            "sha256": "ab36afd4c767b9850d7537045a22b67f3f9faac1e756cffbef15313dbc603fa8",
+            "width": 1100,
+            "height": 794,
+            "etag": "\"29e1a-663c7e6878a00\"",
+            "last_modified": "Tue, 29 Dec 2026 16:01:17 GMT",
+            "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
+            "status": "current",
+            "valid_date": "2026-12-28"
           }
         ],
         "status": "current",
         "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=world-wt3",
         "baseline": "1991–2020",
         "units": "°C",
-        "inventory_sha256": "30a4cee0f8904964834520416e06a34ff08ae9b4665060d189fdf198b62d9399",
+        "inventory_sha256": "fd1ed475aaf2ce533ef35aa49336379dba84c4500bdec039a29c9a091539a713",
         "render_view": "north_pacific_crop",
         "view_note": "Display crop of the global source map; original projection retained. Not a separately computed regional field."
       }
@@ -21751,19 +21751,6 @@
         "domains": {
           "global": {
             "frames": [
-              {
-                "path": "data/reanalyzer/maps/sst_global_2026-11-28.png",
-                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d332.png",
-                "sha256": "cedc95a9f9350f319d9495eed980022bb9d495a33d593cf018391ac605b49948",
-                "width": 1100,
-                "height": 794,
-                "etag": "\"26dbb-66364e0e333d8\"",
-                "last_modified": "Thu, 24 Dec 2026 17:53:01 GMT",
-                "retrieved_at": "2026-12-25T21:36:34.832223+00:00",
-                "status": "current",
-                "valid_date": "2026-11-28",
-                "error": null
-              },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-11-29.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d333.png",
@@ -21943,32 +21930,32 @@
                 "last_modified": "Mon, 28 Dec 2026 16:02:06 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-12"
+                "valid_date": "2026-12-12",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-12-13.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d347.png",
-                "sha256": "68479cac1d8f02703093365f1eefe1e03fa535674b2999bf31d372f3863a258d",
+                "sha256": "db2be4cb9d2428b9c2c49b170c891b517cbd42ccbc99cd490e59fce9f0949247",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"28221-663b3cbf699a3\"",
-                "last_modified": "Mon, 28 Dec 2026 16:02:12 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"27e23-663c7e977319e\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:06 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-13"
               },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-12-14.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d348.png",
-                "sha256": "4e57e07cf66eabef7da1c9c241e5d7d04f5f3d11a4eb09b064cda4adefb61457",
+                "sha256": "d3ebc5b137e9525c1fe40b8c9ac40483a010a2413ff0c316c57dbc6497b36ef7",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"27e12-662d67fcf948f\"",
-                "last_modified": "Thu, 17 Dec 2026 16:01:07 GMT",
-                "retrieved_at": "2026-12-17T21:36:53.542378+00:00",
+                "etag": "\"27e12-663c7e9cc27d0\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:12 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
-                "valid_date": "2026-12-14",
-                "error": null
+                "valid_date": "2026-12-14"
               },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-12-15.png",
@@ -22110,54 +22097,54 @@
                 "last_modified": "Mon, 28 Dec 2026 16:01:07 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-25"
+                "valid_date": "2026-12-25",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-12-26.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d360.png",
-                "sha256": "ee0d04e40805eabb45dc9e9549d797aa7585e44da88f9f15e824525c75d0b9e4",
+                "sha256": "36b26991831cab253d7e45319dc48aa1bf7a2b11f7872165a9930549eacd71ab",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"28172-663b3c867f322\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:12 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"28172-663c7e5f67509\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:08 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-26"
               },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-12-27.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d361.png",
-                "sha256": "2bdfca22e88b1f313e8f54d5d6ef58550da080fcdc558a26577f25151f704ec1",
+                "sha256": "5c33bf40a3313a3ed9c153459db5ae0ace6cb90b1d918f27b9b6bc241e17510e",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"27f5d-663b3c8b05680\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:17 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"27f5d-663c7e63f3634\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:12 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-27"
+              },
+              {
+                "path": "data/reanalyzer/maps/sst_global_2026-12-28.png",
+                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d362.png",
+                "sha256": "85b8d4ca3dfca3e623055af9d1099b754ecc55f38505b19823c5fde9012b29d5",
+                "width": 1100,
+                "height": 794,
+                "etag": "\"282cc-663c7e6898da1\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:17 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
+                "status": "current",
+                "valid_date": "2026-12-28"
               }
             ],
             "status": "current",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sst&dm_id=world-wt3",
             "baseline": null,
             "units": "°C",
-            "inventory_sha256": "30a4cee0f8904964834520416e06a34ff08ae9b4665060d189fdf198b62d9399"
+            "inventory_sha256": "fd1ed475aaf2ce533ef35aa49336379dba84c4500bdec039a29c9a091539a713"
           },
           "north_atlantic": {
             "frames": [
-              {
-                "path": "data/reanalyzer/maps/sst_north_atlantic_2026-11-28.png",
-                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/natlan-ced/2026/sst_natlan-ced_2026_d332.png",
-                "sha256": "2d478226faba76349e81cc8bc7100bd0a5297e16f66d6c9e3a33813ce5eb00f5",
-                "width": 1024,
-                "height": 789,
-                "etag": "\"17b8f-66364e41f846a\"",
-                "last_modified": "Thu, 24 Dec 2026 17:53:55 GMT",
-                "retrieved_at": "2026-12-25T21:36:34.832223+00:00",
-                "status": "current",
-                "valid_date": "2026-11-28",
-                "error": null
-              },
               {
                 "path": "data/reanalyzer/maps/sst_north_atlantic_2026-11-29.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/natlan-ced/2026/sst_natlan-ced_2026_d333.png",
@@ -22337,32 +22324,32 @@
                 "last_modified": "Mon, 28 Dec 2026 16:02:16 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-12"
+                "valid_date": "2026-12-12",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/sst_north_atlantic_2026-12-13.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/natlan-ced/2026/sst_natlan-ced_2026_d347.png",
-                "sha256": "4b08317ecf9179dfbc66dd03933c6995c22152281b56394bfaba55cd86b66491",
+                "sha256": "4605518a3a7ca69e059a3e9ce1b322da44e2748a9cc79e3c1ea39321dbbd9e63",
                 "width": 1024,
                 "height": 789,
-                "etag": "\"18056-663b3cc6a3395\"",
-                "last_modified": "Mon, 28 Dec 2026 16:02:20 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"17e4b-663c7ea047dd2\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:16 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-13"
               },
               {
                 "path": "data/reanalyzer/maps/sst_north_atlantic_2026-12-14.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/natlan-ced/2026/sst_natlan-ced_2026_d348.png",
-                "sha256": "b6ab4199501c50fd92f0b4e90cb9c9df7e8bc106b5e5c8b2e652d1b5f759c616",
+                "sha256": "b80465f83a1a6674015de5c983a8983300a7dc9c7c8ead80702f69b856a145f2",
                 "width": 1024,
                 "height": 789,
-                "etag": "\"1861e-662d6809b12ac\"",
-                "last_modified": "Thu, 17 Dec 2026 16:01:20 GMT",
-                "retrieved_at": "2026-12-17T21:36:53.542378+00:00",
+                "etag": "\"1861e-663c7ea3c9553\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:19 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
-                "valid_date": "2026-12-14",
-                "error": null
+                "valid_date": "2026-12-14"
               },
               {
                 "path": "data/reanalyzer/maps/sst_north_atlantic_2026-12-15.png",
@@ -22504,54 +22491,54 @@
                 "last_modified": "Mon, 28 Dec 2026 16:01:21 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-25"
+                "valid_date": "2026-12-25",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/sst_north_atlantic_2026-12-26.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/natlan-ced/2026/sst_natlan-ced_2026_d360.png",
-                "sha256": "3657e6256224888ac9e2adc8379f27e97aee40dcf2f20a140f749a5a2f852415",
+                "sha256": "5c5258da51da165f7cc5b4305dad84fdceb1251a96fb22b5c5f5e02255dcbe84",
                 "width": 1024,
                 "height": 789,
-                "etag": "\"18a0f-663b3c91c9d6e\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:24 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"18a0f-663c7e6c30c83\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:21 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-26"
               },
               {
                 "path": "data/reanalyzer/maps/sst_north_atlantic_2026-12-27.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/natlan-ced/2026/sst_natlan-ced_2026_d361.png",
-                "sha256": "8677d72555915e543d1b4c02c72c983fc3f9e9cce9fe3b21c4a72ba93fc54899",
+                "sha256": "e3d63669588218ca610a9a83b0e535301c56124e5e7cfaec3d55c660d32844c4",
                 "width": 1024,
                 "height": 789,
-                "etag": "\"18413-663b3c949e741\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:27 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"18413-663c7e6f0c3be\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:24 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-27"
+              },
+              {
+                "path": "data/reanalyzer/maps/sst_north_atlantic_2026-12-28.png",
+                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/natlan-ced/2026/sst_natlan-ced_2026_d362.png",
+                "sha256": "7e11df1bc3458b9b59955ad58de97764f37781c00fcb50977a7a403867863bac",
+                "width": 1024,
+                "height": 789,
+                "etag": "\"18246-663c7e71f74fa\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:27 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
+                "status": "current",
+                "valid_date": "2026-12-28"
               }
             ],
             "status": "current",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sst&dm_id=natlan-ced",
             "baseline": null,
             "units": "°C",
-            "inventory_sha256": "30a4cee0f8904964834520416e06a34ff08ae9b4665060d189fdf198b62d9399"
+            "inventory_sha256": "fd1ed475aaf2ce533ef35aa49336379dba84c4500bdec039a29c9a091539a713"
           },
           "north_pacific": {
             "frames": [
-              {
-                "path": "data/reanalyzer/maps/sst_global_2026-11-28.png",
-                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d332.png",
-                "sha256": "cedc95a9f9350f319d9495eed980022bb9d495a33d593cf018391ac605b49948",
-                "width": 1100,
-                "height": 794,
-                "etag": "\"26dbb-66364e0e333d8\"",
-                "last_modified": "Thu, 24 Dec 2026 17:53:01 GMT",
-                "retrieved_at": "2026-12-25T21:36:34.832223+00:00",
-                "status": "current",
-                "valid_date": "2026-11-28",
-                "error": null
-              },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-11-29.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d333.png",
@@ -22731,32 +22718,32 @@
                 "last_modified": "Mon, 28 Dec 2026 16:02:06 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-12"
+                "valid_date": "2026-12-12",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-12-13.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d347.png",
-                "sha256": "68479cac1d8f02703093365f1eefe1e03fa535674b2999bf31d372f3863a258d",
+                "sha256": "db2be4cb9d2428b9c2c49b170c891b517cbd42ccbc99cd490e59fce9f0949247",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"28221-663b3cbf699a3\"",
-                "last_modified": "Mon, 28 Dec 2026 16:02:12 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"27e23-663c7e977319e\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:06 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-13"
               },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-12-14.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d348.png",
-                "sha256": "4e57e07cf66eabef7da1c9c241e5d7d04f5f3d11a4eb09b064cda4adefb61457",
+                "sha256": "d3ebc5b137e9525c1fe40b8c9ac40483a010a2413ff0c316c57dbc6497b36ef7",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"27e12-662d67fcf948f\"",
-                "last_modified": "Thu, 17 Dec 2026 16:01:07 GMT",
-                "retrieved_at": "2026-12-17T21:36:53.542378+00:00",
+                "etag": "\"27e12-663c7e9cc27d0\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:12 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
-                "valid_date": "2026-12-14",
-                "error": null
+                "valid_date": "2026-12-14"
               },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-12-15.png",
@@ -22898,38 +22885,51 @@
                 "last_modified": "Mon, 28 Dec 2026 16:01:07 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-25"
+                "valid_date": "2026-12-25",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-12-26.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d360.png",
-                "sha256": "ee0d04e40805eabb45dc9e9549d797aa7585e44da88f9f15e824525c75d0b9e4",
+                "sha256": "36b26991831cab253d7e45319dc48aa1bf7a2b11f7872165a9930549eacd71ab",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"28172-663b3c867f322\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:12 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"28172-663c7e5f67509\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:08 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-26"
               },
               {
                 "path": "data/reanalyzer/maps/sst_global_2026-12-27.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d361.png",
-                "sha256": "2bdfca22e88b1f313e8f54d5d6ef58550da080fcdc558a26577f25151f704ec1",
+                "sha256": "5c33bf40a3313a3ed9c153459db5ae0ace6cb90b1d918f27b9b6bc241e17510e",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"27f5d-663b3c8b05680\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:17 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"27f5d-663c7e63f3634\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:12 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-27"
+              },
+              {
+                "path": "data/reanalyzer/maps/sst_global_2026-12-28.png",
+                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sst/world-wt3/2026/sst_world-wt3_2026_d362.png",
+                "sha256": "85b8d4ca3dfca3e623055af9d1099b754ecc55f38505b19823c5fde9012b29d5",
+                "width": 1100,
+                "height": 794,
+                "etag": "\"282cc-663c7e6898da1\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:17 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
+                "status": "current",
+                "valid_date": "2026-12-28"
               }
             ],
             "status": "current",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sst&dm_id=world-wt3",
             "baseline": null,
             "units": "°C",
-            "inventory_sha256": "30a4cee0f8904964834520416e06a34ff08ae9b4665060d189fdf198b62d9399",
+            "inventory_sha256": "fd1ed475aaf2ce533ef35aa49336379dba84c4500bdec039a29c9a091539a713",
             "render_view": "north_pacific_crop",
             "view_note": "Display crop of the global source map; original projection retained. Not a separately computed regional field."
           }
@@ -22939,19 +22939,6 @@
         "domains": {
           "global": {
             "frames": [
-              {
-                "path": "data/reanalyzer/maps/ssta_global_2026-11-28.png",
-                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d332.png",
-                "sha256": "b810aa5a70d5a12f42a4fd0cf2fa79fa462719e42f2d9ea4e37cd1a3699e10ca",
-                "width": 1100,
-                "height": 794,
-                "etag": "\"28ce1-66364e0e4ba79\"",
-                "last_modified": "Thu, 24 Dec 2026 17:53:01 GMT",
-                "retrieved_at": "2026-12-25T21:36:34.832223+00:00",
-                "status": "current",
-                "valid_date": "2026-11-28",
-                "error": null
-              },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-11-29.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d333.png",
@@ -23131,32 +23118,32 @@
                 "last_modified": "Mon, 28 Dec 2026 16:02:06 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-12"
+                "valid_date": "2026-12-12",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-12-13.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d347.png",
-                "sha256": "278f50115fad38b30a87f8b1cfb1ef96bd62232cd5c789df197efc50eb5ce58f",
+                "sha256": "6ad51fe6dc0a1a761b3824674f57edd0dafba2fa5dc87c15130610649c8e9b9d",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"29887-663b3cbf37cc2\"",
-                "last_modified": "Mon, 28 Dec 2026 16:02:12 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"28e3b-663c7e9783b3f\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:06 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-13"
               },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-12-14.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d348.png",
-                "sha256": "4e194527e12c7645a79208437eb7824388a93ceda2d5e52343b3a4900f8d50d5",
+                "sha256": "3b0b06880200de7ee1bc17ea2ff85da8850006c715ade5100906c4bb79a2288e",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"29a6d-662d67fcd42ce\"",
-                "last_modified": "Thu, 17 Dec 2026 16:01:06 GMT",
-                "retrieved_at": "2026-12-17T21:36:53.542378+00:00",
+                "etag": "\"29a6d-663c7e9cc0890\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:12 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
-                "valid_date": "2026-12-14",
-                "error": null
+                "valid_date": "2026-12-14"
               },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-12-15.png",
@@ -23298,54 +23285,54 @@
                 "last_modified": "Mon, 28 Dec 2026 16:01:07 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-25"
+                "valid_date": "2026-12-25",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-12-26.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d360.png",
-                "sha256": "4b14138cb1ee250d488c9d650c78c0685fa4a8af751876490cb309e7135fc53c",
+                "sha256": "f82cd727317a140d6cec2adc845926eb4c4af17f0908d0f14e0be7e064eb7085",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"29d37-663b3c865ff21\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:12 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"29d37-663c7e5f626e9\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:08 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-26"
               },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-12-27.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d361.png",
-                "sha256": "dddd3142bcfa4f98b0c6ce721fd7d2ca32365298519fc9cd9dd8081272c057dc",
+                "sha256": "caf0261d243e0316642767c8bfbc4629066d632df4153768b7ecd4f86bb33484",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"29db8-663b3c8afd980\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:17 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"29db8-663c7e63daf93\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:12 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-27"
+              },
+              {
+                "path": "data/reanalyzer/maps/ssta_global_2026-12-28.png",
+                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d362.png",
+                "sha256": "ab36afd4c767b9850d7537045a22b67f3f9faac1e756cffbef15313dbc603fa8",
+                "width": 1100,
+                "height": 794,
+                "etag": "\"29e1a-663c7e6878a00\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:17 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
+                "status": "current",
+                "valid_date": "2026-12-28"
               }
             ],
             "status": "current",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=world-wt3",
             "baseline": "1991–2020",
             "units": "°C",
-            "inventory_sha256": "30a4cee0f8904964834520416e06a34ff08ae9b4665060d189fdf198b62d9399"
+            "inventory_sha256": "fd1ed475aaf2ce533ef35aa49336379dba84c4500bdec039a29c9a091539a713"
           },
           "north_atlantic": {
             "frames": [
-              {
-                "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-11-28.png",
-                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d332.png",
-                "sha256": "eb179bd43756ceaacb9cddb88e00787058464267d72bdfeafde7100231a8308f",
-                "width": 1024,
-                "height": 788,
-                "etag": "\"184cd-66364e41e3c4a\"",
-                "last_modified": "Thu, 24 Dec 2026 17:53:55 GMT",
-                "retrieved_at": "2026-12-25T21:36:34.832223+00:00",
-                "status": "current",
-                "valid_date": "2026-11-28",
-                "error": null
-              },
               {
                 "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-11-29.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d333.png",
@@ -23525,32 +23512,32 @@
                 "last_modified": "Mon, 28 Dec 2026 16:02:16 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-12"
+                "valid_date": "2026-12-12",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-13.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d347.png",
-                "sha256": "49524e33162176b8296e3337cade9de61831fb5a67ea7fc0da95c3cb8e744127",
+                "sha256": "72047f6c8f2acc98ef12b29ea43429513783a9d8364a44a91ee2169df324a07a",
                 "width": 1024,
                 "height": 788,
-                "etag": "\"18754-663b3cc696875\"",
-                "last_modified": "Mon, 28 Dec 2026 16:02:20 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"181c2-663c7ea03f131\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:16 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-13"
               },
               {
                 "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-14.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d348.png",
-                "sha256": "83675fcf0a290e475ac88cd766a470c6ac4c3f1585eed8dd811eb8673ae4766b",
+                "sha256": "bafae5a33ccb9e4b7041d7a5cef0c9ba455aae14a789bc27c19e78563de5ffed",
                 "width": 1024,
                 "height": 788,
-                "etag": "\"18767-662d68099da2b\"",
-                "last_modified": "Thu, 17 Dec 2026 16:01:20 GMT",
-                "retrieved_at": "2026-12-17T21:36:53.542378+00:00",
+                "etag": "\"18767-663c7ea3dbe33\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:19 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
-                "valid_date": "2026-12-14",
-                "error": null
+                "valid_date": "2026-12-14"
               },
               {
                 "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-15.png",
@@ -23692,54 +23679,54 @@
                 "last_modified": "Mon, 28 Dec 2026 16:01:21 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-25"
+                "valid_date": "2026-12-25",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-26.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d360.png",
-                "sha256": "63b2fe2c158bf8c010f15fe05417e3a85ba3156ce0d14861cd8913cbcf61cfc9",
+                "sha256": "c4e8959d413ccc0506a97064bf59a8543593efa8ff80ad2d479950ab5c00fcec",
                 "width": 1024,
                 "height": 788,
-                "etag": "\"192be-663b3c91ae7ed\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:24 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"192be-663c7e6c3f6e4\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:21 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-26"
               },
               {
                 "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-27.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d361.png",
-                "sha256": "07e29b9505cf89e0d747065e0c951881ceb2f49f1c8fbbb0d1c7dc6c6e5bfad5",
+                "sha256": "169870e0c07c5681d7797069524c1d02fad419134702c4b51ece018098efc886",
                 "width": 1024,
                 "height": 788,
-                "etag": "\"18b66-663b3c9488f80\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:27 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"18b66-663c7e6f18edf\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:24 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-27"
+              },
+              {
+                "path": "data/reanalyzer/maps/ssta_north_atlantic_2026-12-28.png",
+                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/natlan-ced/2026/sstanom_natlan-ced_2026_d362.png",
+                "sha256": "4932e7ebff34e45432d4c99b889341262249a0a6f85a57798cee9ade1b518524",
+                "width": 1024,
+                "height": 788,
+                "etag": "\"18ca4-663c7e720113b\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:27 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
+                "status": "current",
+                "valid_date": "2026-12-28"
               }
             ],
             "status": "current",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=natlan-ced",
             "baseline": "1991–2020",
             "units": "°C",
-            "inventory_sha256": "30a4cee0f8904964834520416e06a34ff08ae9b4665060d189fdf198b62d9399"
+            "inventory_sha256": "fd1ed475aaf2ce533ef35aa49336379dba84c4500bdec039a29c9a091539a713"
           },
           "north_pacific": {
             "frames": [
-              {
-                "path": "data/reanalyzer/maps/ssta_global_2026-11-28.png",
-                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d332.png",
-                "sha256": "b810aa5a70d5a12f42a4fd0cf2fa79fa462719e42f2d9ea4e37cd1a3699e10ca",
-                "width": 1100,
-                "height": 794,
-                "etag": "\"28ce1-66364e0e4ba79\"",
-                "last_modified": "Thu, 24 Dec 2026 17:53:01 GMT",
-                "retrieved_at": "2026-12-25T21:36:34.832223+00:00",
-                "status": "current",
-                "valid_date": "2026-11-28",
-                "error": null
-              },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-11-29.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d333.png",
@@ -23919,32 +23906,32 @@
                 "last_modified": "Mon, 28 Dec 2026 16:02:06 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-12"
+                "valid_date": "2026-12-12",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-12-13.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d347.png",
-                "sha256": "278f50115fad38b30a87f8b1cfb1ef96bd62232cd5c789df197efc50eb5ce58f",
+                "sha256": "6ad51fe6dc0a1a761b3824674f57edd0dafba2fa5dc87c15130610649c8e9b9d",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"29887-663b3cbf37cc2\"",
-                "last_modified": "Mon, 28 Dec 2026 16:02:12 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"28e3b-663c7e9783b3f\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:06 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-13"
               },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-12-14.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d348.png",
-                "sha256": "4e194527e12c7645a79208437eb7824388a93ceda2d5e52343b3a4900f8d50d5",
+                "sha256": "3b0b06880200de7ee1bc17ea2ff85da8850006c715ade5100906c4bb79a2288e",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"29a6d-662d67fcd42ce\"",
-                "last_modified": "Thu, 17 Dec 2026 16:01:06 GMT",
-                "retrieved_at": "2026-12-17T21:36:53.542378+00:00",
+                "etag": "\"29a6d-663c7e9cc0890\"",
+                "last_modified": "Tue, 29 Dec 2026 16:02:12 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
-                "valid_date": "2026-12-14",
-                "error": null
+                "valid_date": "2026-12-14"
               },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-12-15.png",
@@ -24086,38 +24073,51 @@
                 "last_modified": "Mon, 28 Dec 2026 16:01:07 GMT",
                 "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
                 "status": "current",
-                "valid_date": "2026-12-25"
+                "valid_date": "2026-12-25",
+                "error": null
               },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-12-26.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d360.png",
-                "sha256": "4b14138cb1ee250d488c9d650c78c0685fa4a8af751876490cb309e7135fc53c",
+                "sha256": "f82cd727317a140d6cec2adc845926eb4c4af17f0908d0f14e0be7e064eb7085",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"29d37-663b3c865ff21\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:12 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"29d37-663c7e5f626e9\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:08 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-26"
               },
               {
                 "path": "data/reanalyzer/maps/ssta_global_2026-12-27.png",
                 "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d361.png",
-                "sha256": "dddd3142bcfa4f98b0c6ce721fd7d2ca32365298519fc9cd9dd8081272c057dc",
+                "sha256": "caf0261d243e0316642767c8bfbc4629066d632df4153768b7ecd4f86bb33484",
                 "width": 1100,
                 "height": 794,
-                "etag": "\"29db8-663b3c8afd980\"",
-                "last_modified": "Mon, 28 Dec 2026 16:01:17 GMT",
-                "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+                "etag": "\"29db8-663c7e63daf93\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:12 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
                 "status": "current",
                 "valid_date": "2026-12-27"
+              },
+              {
+                "path": "data/reanalyzer/maps/ssta_global_2026-12-28.png",
+                "source_url": "https://climatereanalyzer.org/clim/daily_maps/maps/sstanom_1991-2020/world-wt3/2026/sstanom_world-wt3_2026_d362.png",
+                "sha256": "ab36afd4c767b9850d7537045a22b67f3f9faac1e756cffbef15313dbc603fa8",
+                "width": 1100,
+                "height": 794,
+                "etag": "\"29e1a-663c7e6878a00\"",
+                "last_modified": "Tue, 29 Dec 2026 16:01:17 GMT",
+                "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
+                "status": "current",
+                "valid_date": "2026-12-28"
               }
             ],
             "status": "current",
             "source_page": "https://climatereanalyzer.org/clim/daily_maps/?wm_id=sstanom&dm_id=world-wt3",
             "baseline": "1991–2020",
             "units": "°C",
-            "inventory_sha256": "30a4cee0f8904964834520416e06a34ff08ae9b4665060d189fdf198b62d9399",
+            "inventory_sha256": "fd1ed475aaf2ce533ef35aa49336379dba84c4500bdec039a29c9a091539a713",
             "render_view": "north_pacific_crop",
             "view_note": "Display crop of the global source map; original projection retained. Not a separately computed regional field."
           }
@@ -24137,12 +24137,12 @@
         "source_page": "https://climatereanalyzer.org/wx/todays-weather/?var_id=pwtr",
         "path": "data/reanalyzer/maps/gfs_global_pwtr.png",
         "source_url": "https://climatereanalyzer.org/wx/todays-weather/maps/gfs_world-wt_pwtr_d1.png",
-        "sha256": "9c7c574b2c387db130564745054156fbd822db84f3ad716a69a58f305b983340",
+        "sha256": "d1c9f98906b00083e041ee4bbf2ff4c96fce6a16aa1fae3e139db56ee954e477",
         "width": 1100,
         "height": 795,
-        "etag": "\"289d3-663aad3860bc7\"",
-        "last_modified": "Mon, 28 Dec 2026 05:20:04 GMT",
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "etag": "\"290ba-663bef1071328\"",
+        "last_modified": "Tue, 29 Dec 2026 05:19:58 GMT",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current"
       },
       {
@@ -24155,12 +24155,12 @@
         "source_page": "https://climatereanalyzer.org/wx/todays-weather/?var_id=pwtr-anomsd",
         "path": "data/reanalyzer/maps/gfs_global_pwtr-anomsd.png",
         "source_url": "https://climatereanalyzer.org/wx/todays-weather/maps/gfs_world-wt_pwtr-anomsd_d1.png",
-        "sha256": "38fe5767dc5a9d660ca62e5e1d0d38bfcd1a4d2726fa9b350d6c1d656f31c3de",
+        "sha256": "df99e1d641695ebc5a9560b2cbbc7d22d026ede671bbaf0df91cce6d7b449be8",
         "width": 1100,
         "height": 796,
-        "etag": "\"242fa-663aad8c159bd\"",
-        "last_modified": "Mon, 28 Dec 2026 05:21:32 GMT",
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "etag": "\"234db-663bef682e522\"",
+        "last_modified": "Tue, 29 Dec 2026 05:21:30 GMT",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current"
       },
       {
@@ -24173,12 +24173,12 @@
         "source_page": "https://climatereanalyzer.org/wx/todays-weather/?var_id=gph500-anomsd",
         "path": "data/reanalyzer/maps/gfs_global_gph500-anomsd.png",
         "source_url": "https://climatereanalyzer.org/wx/todays-weather/maps/gfs_world-wt_gph500-anomsd_d1.png",
-        "sha256": "5ed430adf8964f6a37f36f2312968f7b4a3e2b9bc5158d0588874a800764a380",
+        "sha256": "d88e3eaebdd31a639fbddba5ce120a6959a568884736c29d3233ca86ec51413c",
         "width": 1100,
         "height": 796,
-        "etag": "\"23c91-663aae96f4788\"",
-        "last_modified": "Mon, 28 Dec 2026 05:26:12 GMT",
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "etag": "\"2407a-663bf0735a63d\"",
+        "last_modified": "Tue, 29 Dec 2026 05:26:11 GMT",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current"
       },
       {
@@ -24191,12 +24191,12 @@
         "source_page": "https://climatereanalyzer.org/wx/todays-weather/?var_id=ws250-mslp",
         "path": "data/reanalyzer/maps/gfs_global_ws250-mslp.png",
         "source_url": "https://climatereanalyzer.org/wx/todays-weather/maps/gfs_world-wt_ws250-mslp_d1.png",
-        "sha256": "2980e4fb4ae71f29859d048b402a16a147049a067b4eefa90696d6a908078c22",
+        "sha256": "b7ff60766af279f4e88d652678cbd4674403c39ffc68028bbe7f3955f9b78797",
         "width": 1100,
         "height": 796,
-        "etag": "\"3b781-663aaed0bc91d\"",
-        "last_modified": "Mon, 28 Dec 2026 05:27:12 GMT",
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "etag": "\"3bf60-663bf0ace4fa9\"",
+        "last_modified": "Tue, 29 Dec 2026 05:27:11 GMT",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current"
       },
       {
@@ -24205,19 +24205,19 @@
         "native_domain": "na-lc",
         "product_kind": "forecast_snapshot",
         "alignment_policy": "common-regional-f000-v1",
-        "path": "data/reanalyzer/maps/gfs_north_america_pwtr_7c2b6a36da3e0bfe.png",
-        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-28-12z/na-lc/pwtr/gfs_na-lc_pwtr_2026122812_000.png",
+        "path": "data/reanalyzer/maps/gfs_north_america_pwtr_692e3e635a41e760.png",
+        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-29-12z/na-lc/pwtr/gfs_na-lc_pwtr_2026122912_000.png",
         "source_page": "https://climatereanalyzer.org/wx/fcst/?mdl_id=gfs&dm_id=na-lc&wm_id=pwtr",
-        "sha256": "7c2b6a36da3e0bfe5cc79ddf07b0f92820c75130e288605befbddc4e26b96f63",
+        "sha256": "692e3e635a41e760c26b025abc84ced7a1e24756248795691215cfe63bfe6a8a",
         "width": 1024,
         "height": 829,
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current",
-        "initialization_time": "2026-12-28T12:00:00+00:00",
-        "valid_time": "2026-12-28T12:00:00+00:00",
+        "initialization_time": "2026-12-29T12:00:00+00:00",
+        "valid_time": "2026-12-29T12:00:00+00:00",
         "lead_hours": 0,
-        "inventory_sha256": "5869fa00a52914d8074e1ce0ae4e13e5f7cbcfa9c40822f42a56e7b9e7a3692f",
-        "cycle_inventory_sha256": "bbfa69211de766ff39ea768554197ce636993b39cdfcd666a146c8a214bd3768",
+        "inventory_sha256": "af4c7c4e9093b3aebf3ac35859ef4b1261a55c41a7e8e8903cec871fbfe4ba89",
+        "cycle_inventory_sha256": "c8b41c419c5fd7fb0d9c09c564c7ce29dc11e584e66a2fbcb76e1f74cba83fa0",
         "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
       },
       {
@@ -24226,19 +24226,19 @@
         "native_domain": "na-lc",
         "product_kind": "forecast_snapshot",
         "alignment_policy": "common-regional-f000-v1",
-        "path": "data/reanalyzer/maps/gfs_north_america_pwtr-anomsd_7c6c05d2d2ab62f5.png",
-        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-28-12z/na-lc/pwtr-anomsd/gfs_na-lc_pwtr-anomsd_2026122812_000.png",
+        "path": "data/reanalyzer/maps/gfs_north_america_pwtr-anomsd_d76106a30b533ca4.png",
+        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-29-12z/na-lc/pwtr-anomsd/gfs_na-lc_pwtr-anomsd_2026122912_000.png",
         "source_page": "https://climatereanalyzer.org/wx/fcst/?mdl_id=gfs&dm_id=na-lc&wm_id=pwtr-anomsd",
-        "sha256": "7c6c05d2d2ab62f530414710d346cd420f8808e2118cc4a630fd204bcb9fbcc4",
+        "sha256": "d76106a30b533ca488c39561bf982f30bfe70e05f0c46881a6e435900ffed7d2",
         "width": 1024,
         "height": 830,
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current",
-        "initialization_time": "2026-12-28T12:00:00+00:00",
-        "valid_time": "2026-12-28T12:00:00+00:00",
+        "initialization_time": "2026-12-29T12:00:00+00:00",
+        "valid_time": "2026-12-29T12:00:00+00:00",
         "lead_hours": 0,
-        "inventory_sha256": "92f671ff9717101863dc767ea82e9aad22cf78887a9a714a47cd5baacb530271",
-        "cycle_inventory_sha256": "28f1383a0ef5a4c1c4bcc699f91cddc1ab8c9eba53cd28d21bf6e08ca2c5fd93",
+        "inventory_sha256": "82fa16afc8d09a9cde4ccfb5ac250e976c3655b62f8d168fe7170930625e88f5",
+        "cycle_inventory_sha256": "2ad65a6ea28dc1882898834fe1127e58fbc17d42a1fa72e5e48e2e89883748ba",
         "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
       },
       {
@@ -24247,19 +24247,19 @@
         "native_domain": "na-lc",
         "product_kind": "forecast_snapshot",
         "alignment_policy": "common-regional-f000-v1",
-        "path": "data/reanalyzer/maps/gfs_north_america_gph500-anomsd_6482dcef798c3ae8.png",
-        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-28-12z/na-lc/gph500-anomsd/gfs_na-lc_gph500-anomsd_2026122812_000.png",
+        "path": "data/reanalyzer/maps/gfs_north_america_gph500-anomsd_b5dfb68f28fdeef7.png",
+        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-29-12z/na-lc/gph500-anomsd/gfs_na-lc_gph500-anomsd_2026122912_000.png",
         "source_page": "https://climatereanalyzer.org/wx/fcst/?mdl_id=gfs&dm_id=na-lc&wm_id=gph500-anomsd",
-        "sha256": "6482dcef798c3ae8ff3e3f6c691126f3c85e239b8d5cdfb250278b21932dc800",
+        "sha256": "b5dfb68f28fdeef71e7df1f88f4bdf904a18711b82394c9fa57186ca74ca1c53",
         "width": 1024,
         "height": 830,
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current",
-        "initialization_time": "2026-12-28T12:00:00+00:00",
-        "valid_time": "2026-12-28T12:00:00+00:00",
+        "initialization_time": "2026-12-29T12:00:00+00:00",
+        "valid_time": "2026-12-29T12:00:00+00:00",
         "lead_hours": 0,
-        "inventory_sha256": "31d9cb06adf3ddf8183a034726941996fbe9d2babbf8d3f829ad4db6f9c0662c",
-        "cycle_inventory_sha256": "bef2f12cde9818f2b21a39d9db117b5bf45b965ff95d9699df5def96e3a06c5d",
+        "inventory_sha256": "29c540372a906b1f1139efbaad44df3a45b37474e0e94ad558909fe4daca65fb",
+        "cycle_inventory_sha256": "e373345491b0da0ba2df0e40ef5e322c7ddc34896a8418cbee81b2ebdd8534d7",
         "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
       },
       {
@@ -24268,19 +24268,19 @@
         "native_domain": "pacific-ced",
         "product_kind": "forecast_snapshot",
         "alignment_policy": "common-regional-f000-v1",
-        "path": "data/reanalyzer/maps/gfs_pacific_pwtr_389b7ec56122ead2.png",
-        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-28-12z/pacific-ced/pwtr/gfs_pacific-ced_pwtr_2026122812_000.png",
+        "path": "data/reanalyzer/maps/gfs_pacific_pwtr_c0307163f35332fa.png",
+        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-29-12z/pacific-ced/pwtr/gfs_pacific-ced_pwtr_2026122912_000.png",
         "source_page": "https://climatereanalyzer.org/wx/fcst/?mdl_id=gfs&dm_id=pacific-ced&wm_id=pwtr",
-        "sha256": "389b7ec56122ead239966a194e30c088379cf882f9b979f0b91cb465679fa8b9",
+        "sha256": "c0307163f35332fa4d4fdc2633987816afe50b76edacfde2c298d029b31beb61",
         "width": 1101,
         "height": 862,
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current",
-        "initialization_time": "2026-12-28T12:00:00+00:00",
-        "valid_time": "2026-12-28T12:00:00+00:00",
+        "initialization_time": "2026-12-29T12:00:00+00:00",
+        "valid_time": "2026-12-29T12:00:00+00:00",
         "lead_hours": 0,
-        "inventory_sha256": "ddc1354eabb9e3abd4f443d3963a544869df320086b980b234d97a1366cded93",
-        "cycle_inventory_sha256": "9c5f15a04182598fa82c85a06b5251a30648d8cc9edd659a91f34d22e6bb1ea1",
+        "inventory_sha256": "7bd17ddfa0170a8648f20f680985b4b824496669ac5a5501f33717cf01a5e360",
+        "cycle_inventory_sha256": "8cd829b10e68b20f3a4afe9d8d653f11735cd5fff8dd92507009df2e8f33f315",
         "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
       },
       {
@@ -24289,19 +24289,19 @@
         "native_domain": "pacific-ced",
         "product_kind": "forecast_snapshot",
         "alignment_policy": "common-regional-f000-v1",
-        "path": "data/reanalyzer/maps/gfs_pacific_pwtr-anomsd_b6d14ec88802e183.png",
-        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-28-12z/pacific-ced/pwtr-anomsd/gfs_pacific-ced_pwtr-anomsd_2026122812_000.png",
+        "path": "data/reanalyzer/maps/gfs_pacific_pwtr-anomsd_2739f9a97ca57519.png",
+        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-29-12z/pacific-ced/pwtr-anomsd/gfs_pacific-ced_pwtr-anomsd_2026122912_000.png",
         "source_page": "https://climatereanalyzer.org/wx/fcst/?mdl_id=gfs&dm_id=pacific-ced&wm_id=pwtr-anomsd",
-        "sha256": "b6d14ec88802e183a546c5b6dd0140cd5c73eb906eee258649e4f9d59f32cd2a",
+        "sha256": "2739f9a97ca575195ad89f41c5b5d2ae4631a6695da0d4e3eedc30e5769aac72",
         "width": 1101,
         "height": 864,
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current",
-        "initialization_time": "2026-12-28T12:00:00+00:00",
-        "valid_time": "2026-12-28T12:00:00+00:00",
+        "initialization_time": "2026-12-29T12:00:00+00:00",
+        "valid_time": "2026-12-29T12:00:00+00:00",
         "lead_hours": 0,
-        "inventory_sha256": "9762890b1552633d213d633a32d76eb500a0766c60ca0737bdaf188e337cf51c",
-        "cycle_inventory_sha256": "6ffa745f3587d0b1a7332e4ab0639cdde7099e35ac73e7292c58f5b681b79132",
+        "inventory_sha256": "7b2ac4258001fa079df77f63e4f14902133a42bf9d492e24676e78114f3dc184",
+        "cycle_inventory_sha256": "cfbee311e15a0223c77c472f520e30f43cd57cd36d1ada6d721f50484ad538d6",
         "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
       },
       {
@@ -24310,19 +24310,19 @@
         "native_domain": "pacific-ced",
         "product_kind": "forecast_snapshot",
         "alignment_policy": "common-regional-f000-v1",
-        "path": "data/reanalyzer/maps/gfs_pacific_gph500-anomsd_112840dd4c28c67d.png",
-        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-28-12z/pacific-ced/gph500-anomsd/gfs_pacific-ced_gph500-anomsd_2026122812_000.png",
+        "path": "data/reanalyzer/maps/gfs_pacific_gph500-anomsd_d11a70e3fe0a97b5.png",
+        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-29-12z/pacific-ced/gph500-anomsd/gfs_pacific-ced_gph500-anomsd_2026122912_000.png",
         "source_page": "https://climatereanalyzer.org/wx/fcst/?mdl_id=gfs&dm_id=pacific-ced&wm_id=gph500-anomsd",
-        "sha256": "112840dd4c28c67d756f7df2d085a4cc9b6c6faec3b8acd6ae32e51da9fb4cde",
+        "sha256": "d11a70e3fe0a97b54ee6f5f5b6bb24e57fd52cdc6be1f63ee8594889eaec04ce",
         "width": 1101,
         "height": 864,
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current",
-        "initialization_time": "2026-12-28T12:00:00+00:00",
-        "valid_time": "2026-12-28T12:00:00+00:00",
+        "initialization_time": "2026-12-29T12:00:00+00:00",
+        "valid_time": "2026-12-29T12:00:00+00:00",
         "lead_hours": 0,
-        "inventory_sha256": "9a3a4f05b96bb087cd3635d49c68903da7817cb750d48d514dacd79c0d38c522",
-        "cycle_inventory_sha256": "6ffa745f3587d0b1a7332e4ab0639cdde7099e35ac73e7292c58f5b681b79132",
+        "inventory_sha256": "0c8c9a7620a55643a75b1a341f2b6b5d0b722623ea798f9a0850ce9d1380599e",
+        "cycle_inventory_sha256": "cfbee311e15a0223c77c472f520e30f43cd57cd36d1ada6d721f50484ad538d6",
         "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
       },
       {
@@ -24331,19 +24331,19 @@
         "native_domain": "natlan-ced",
         "product_kind": "forecast_snapshot",
         "alignment_policy": "common-regional-f000-v1",
-        "path": "data/reanalyzer/maps/gfs_atlantic_pwtr_d0d8e48fd4e860fa.png",
-        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-28-12z/natlan-ced/pwtr/gfs_natlan-ced_pwtr_2026122812_000.png",
+        "path": "data/reanalyzer/maps/gfs_atlantic_pwtr_9bc7873ec87c7fed.png",
+        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-29-12z/natlan-ced/pwtr/gfs_natlan-ced_pwtr_2026122912_000.png",
         "source_page": "https://climatereanalyzer.org/wx/fcst/?mdl_id=gfs&dm_id=natlan-ced&wm_id=pwtr",
-        "sha256": "d0d8e48fd4e860fa222caf08b51f2d3e71bd8fadb38e195f1a7f361111419450",
+        "sha256": "9bc7873ec87c7fedf4d6bf05b6ab299142adc7e263831a0dfc33518307bacb34",
         "width": 1024,
         "height": 788,
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current",
-        "initialization_time": "2026-12-28T12:00:00+00:00",
-        "valid_time": "2026-12-28T12:00:00+00:00",
+        "initialization_time": "2026-12-29T12:00:00+00:00",
+        "valid_time": "2026-12-29T12:00:00+00:00",
         "lead_hours": 0,
-        "inventory_sha256": "070e0dba2d3cbeaeca58c4f1cbc2965b840220f418998f689ec42d84911dd8f9",
-        "cycle_inventory_sha256": "75e68f1822fd7b94dad6da3b86bc0eaf517b3a99d28b71995717dafce012250b",
+        "inventory_sha256": "e08f3775cd023c9476c4aa49c02a1bed21977e68b570f79de6fd5aea66184d9f",
+        "cycle_inventory_sha256": "ca5965c358cf15f09999aea258ff93d1a3a0157539da06a6496956eabf670147",
         "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
       },
       {
@@ -24352,19 +24352,19 @@
         "native_domain": "natlan-ced",
         "product_kind": "forecast_snapshot",
         "alignment_policy": "common-regional-f000-v1",
-        "path": "data/reanalyzer/maps/gfs_atlantic_pwtr-anomsd_8c4e7e3fc82fb53c.png",
-        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-28-12z/natlan-ced/pwtr-anomsd/gfs_natlan-ced_pwtr-anomsd_2026122812_000.png",
+        "path": "data/reanalyzer/maps/gfs_atlantic_pwtr-anomsd_372f9ee9f8f394a4.png",
+        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-29-12z/natlan-ced/pwtr-anomsd/gfs_natlan-ced_pwtr-anomsd_2026122912_000.png",
         "source_page": "https://climatereanalyzer.org/wx/fcst/?mdl_id=gfs&dm_id=natlan-ced&wm_id=pwtr-anomsd",
-        "sha256": "8c4e7e3fc82fb53ca7cc355467e5c29a44a44d8866e51ea864ae42d28bc6a578",
+        "sha256": "372f9ee9f8f394a445629202832c88938de2618ea8abf3bcdad9627e125a020b",
         "width": 1024,
         "height": 789,
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current",
-        "initialization_time": "2026-12-28T12:00:00+00:00",
-        "valid_time": "2026-12-28T12:00:00+00:00",
+        "initialization_time": "2026-12-29T12:00:00+00:00",
+        "valid_time": "2026-12-29T12:00:00+00:00",
         "lead_hours": 0,
-        "inventory_sha256": "5e7026d4405c4a66813f793b98314889cd3eb1316e54aac1fc38571487216642",
-        "cycle_inventory_sha256": "75e68f1822fd7b94dad6da3b86bc0eaf517b3a99d28b71995717dafce012250b",
+        "inventory_sha256": "a978efce72bbe1bb18f7558d5f5fc9e631d2d342043a75506b9be9c41fd63c14",
+        "cycle_inventory_sha256": "ca5965c358cf15f09999aea258ff93d1a3a0157539da06a6496956eabf670147",
         "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
       },
       {
@@ -24373,19 +24373,19 @@
         "native_domain": "natlan-ced",
         "product_kind": "forecast_snapshot",
         "alignment_policy": "common-regional-f000-v1",
-        "path": "data/reanalyzer/maps/gfs_atlantic_gph500-anomsd_846551a8b787011e.png",
-        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-28-12z/natlan-ced/gph500-anomsd/gfs_natlan-ced_gph500-anomsd_2026122812_000.png",
+        "path": "data/reanalyzer/maps/gfs_atlantic_gph500-anomsd_de4dbe6229a7a407.png",
+        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-29-12z/natlan-ced/gph500-anomsd/gfs_natlan-ced_gph500-anomsd_2026122912_000.png",
         "source_page": "https://climatereanalyzer.org/wx/fcst/?mdl_id=gfs&dm_id=natlan-ced&wm_id=gph500-anomsd",
-        "sha256": "846551a8b787011e271de2ae212cea76abb0b39c293e3892fbe18ade45a4047d",
+        "sha256": "de4dbe6229a7a40755af2ca002ebd9ff1cc1a93f64c7d763cf459a783a7588c1",
         "width": 1024,
         "height": 789,
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current",
-        "initialization_time": "2026-12-28T12:00:00+00:00",
-        "valid_time": "2026-12-28T12:00:00+00:00",
+        "initialization_time": "2026-12-29T12:00:00+00:00",
+        "valid_time": "2026-12-29T12:00:00+00:00",
         "lead_hours": 0,
-        "inventory_sha256": "8306d7dd801cd220ea17980369342b282debbc3305376030fbb71d19d68957c4",
-        "cycle_inventory_sha256": "75e68f1822fd7b94dad6da3b86bc0eaf517b3a99d28b71995717dafce012250b",
+        "inventory_sha256": "e716f5a456371bc7048eb46519a1f4f09f92036ec5983a7714918a450eca61cf",
+        "cycle_inventory_sha256": "ca5965c358cf15f09999aea258ff93d1a3a0157539da06a6496956eabf670147",
         "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
       },
       {
@@ -24406,18 +24406,18 @@
         "native_domain": "na-lc",
         "product_kind": "forecast_snapshot",
         "alignment_policy": "common-regional-f000-v1",
-        "path": "data/reanalyzer/maps/gfs_north_america_ws250-mslp_11e0eb00c23ca460.png",
-        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-28-12z/na-lc/ws250-mslp/gfs_na-lc_ws250-mslp_2026122812_000.png",
+        "path": "data/reanalyzer/maps/gfs_north_america_ws250-mslp_c84e2bcad50019d0.png",
+        "source_url": "https://climatereanalyzer.org/wx/fcst/maps/gfs/2026-12-29-12z/na-lc/ws250-mslp/gfs_na-lc_ws250-mslp_2026122912_000.png",
         "source_page": "https://climatereanalyzer.org/wx/fcst/?mdl_id=gfs&dm_id=na-lc&wm_id=ws250-mslp",
-        "sha256": "11e0eb00c23ca4602852af361701b5b83f73c98dead0240a0d8a96c16ce68614",
+        "sha256": "c84e2bcad50019d0f2bb083c9c87a5621b5f9f2d8dd7f493b2194927927d16f6",
         "width": 1024,
         "height": 830,
-        "retrieved_at": "2026-12-28T21:36:31.885886+00:00",
+        "retrieved_at": "2026-12-29T21:36:50.917535+00:00",
         "status": "current",
-        "initialization_time": "2026-12-28T12:00:00+00:00",
-        "valid_time": "2026-12-28T12:00:00+00:00",
+        "initialization_time": "2026-12-29T12:00:00+00:00",
+        "valid_time": "2026-12-29T12:00:00+00:00",
         "lead_hours": 0,
-        "inventory_sha256": "3f0638e619f86da186151ee3f39ce43c853418a822fee65fc2cefd6ec9c18965",
+        "inventory_sha256": "519092f3ba71e558fdcc65892add4af481852fbe7f2f1f76f30e40b43d9e6712",
         "cycle_inventory_sha256": null,
         "time_basis": "GFS initialization-time snapshot (f000), not a daily average."
       }
